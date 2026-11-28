@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-11-28T07:59Z",
+ "generated": "2026-11-28T20:16Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,10 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-28T07:59Z",
-   "ok": true,
+   "checked": "2026-11-28T20:16Z",
+   "ok": false,
+   "error": "HTTP Error 404: Not Found",
    "new": 0,
-   "seen": 1,
+   "seen": 0,
    "lastOk": "2026-11-28T07:59Z"
   },
   {
@@ -19,8 +20,9 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-28T07:59Z",
-   "ok": true,
+   "checked": "2026-11-28T20:16Z",
+   "ok": false,
+   "error": "HTTP Error 404: Not Found",
    "new": 0,
    "seen": 0,
    "lastOk": "2026-11-28T07:59Z"
@@ -31,10 +33,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T07:59Z",
-   "ok": true,
+   "checked": "2026-11-28T20:16Z",
+   "ok": false,
+   "error": "HTTP Error 404: Not Found",
    "new": 0,
-   "seen": 2,
+   "seen": 0,
    "lastOk": "2026-11-28T07:59Z"
   },
   {
@@ -43,11 +46,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +58,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "fierce",
@@ -67,7 +70,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +83,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
-   "new": 89,
-   "seen": 92,
-   "lastOk": "2026-11-28T07:59Z"
+   "new": 164,
+   "seen": 194,
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "fda-recalls",
@@ -92,10 +95,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T07:59Z",
-   "ok": true,
+   "checked": "2026-11-28T20:16Z",
+   "ok": false,
+   "error": "HTTP Error 404: Not Found",
    "new": 0,
-   "seen": 1,
+   "seen": 0,
    "lastOk": "2026-11-28T07:59Z"
   },
   {
@@ -104,7 +108,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +120,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +132,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "doj",
@@ -140,11 +144,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "usada",
@@ -152,11 +156,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "mhra",
@@ -164,11 +168,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +180,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 0,
-   "seen": 10,
-   "lastOk": "2026-11-28T07:59Z"
+   "seen": 13,
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +192,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   }
  ],
  "items": [
@@ -365,11 +369,11 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "HHS peptide compounding pathway could curb gray market but broaden demand - Nutrition Insight",
+   "t": "peptide compounding may curb gray market but broaden demand - Nutrition Insight",
    "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEw3MUxickJoSlNpYWJjcTdvRVo5U2NOUFpCNkZYVHZuRFdSdG0tNnBYLUdUcTlSOTZidG5JbTFBRzVQTUk5ZUN1d2diVVVTWHNMNHlKUnpvUVRTVmFicHlpeGdzODViVlQwM01pUmUtTTY2eEtvaTR0bjE2QTkxT0h3RUpXUnZvUEVNN2RkRQ?oc=5",
    "d": "2026-11-19",
    "s": "gnews",
-   "x": "HHS peptide compounding pathway could curb gray market but broaden demand Nutrition Insight",
+   "x": "peptide compounding may curb gray market but broaden demand Nutrition Insight",
    "c": "Industry"
   },
   {
@@ -405,11 +409,11 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "Compounded GLP-1 Sellers Face Dozens of FDA Warning Letters Over Claims Their Drugs Match Wegovy and Zepbound - Medical Daily",
+   "t": "FDA warning letters target telehealth sellers claiming compounded GLP-1 drugs are the same as Wegovy and Zepbound - Medical Daily",
    "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2NkMVV6dll1cHEwb0VxOFd2NUlCdDdwMlNVYURPWmJxRkZISnBMVUpoWkVfMFNtbTFad2xiNlRhTHMtY2thRHNnTjhDalE2WXdpQWdadmZWRk5pVGxDalNPMVRLMEZ1Y2VJRUdVMWplUjVoSGR3WkNBcU1CbXYzMHhwY1BXRXUzR3pTUFEzallJWHc?oc=5",
    "d": "2026-11-18",
    "s": "gnews",
-   "x": "Compounded GLP-1 Sellers Face Dozens of FDA Warning Letters Over Claims Their Drugs Match Wegovy and Zepbound Medical Daily",
+   "x": "FDA warning letters target telehealth sellers claiming compounded GLP-1 drugs are the same as Wegovy and Zepbound Medical Daily",
    "c": "Industry"
   },
   {
@@ -450,6 +454,14 @@ window.FEED={
    "d": "2026-11-18",
    "s": "gnews",
    "x": "AMA opposes HHS proposal to expand access to unapproved peptides American Medical Association | AMA",
+   "c": "Industry"
+  },
+  {
+   "t": "Hims & Hers is launching five compounded peptide treatments not approved by the FDA - Quartz",
+   "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uSDhyQVB2MkNPMXV5MzNuSWdKV1U0NlFDOVZYWU94ejk3NnhiSGZZT1RpajZNaGZNdGc3eFE2aDJ5UXl2b3ZjN3BpVXBkekNDckE1eFVEaUR0eTQ4ZWpNeG1qamlrckdsaTVSeUI3WDRST08xdnFNdEo5WQ?oc=5",
+   "d": "2026-11-18",
+   "s": "gnews",
+   "x": "Hims & Hers is launching five compounded peptide treatments not approved by the FDA Quartz",
    "c": "Industry"
   },
   {
@@ -594,6 +606,14 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means شبكة تواصل الإخبارية",
+   "c": "Industry"
+  },
+  {
+   "t": "Are peptides legal now? What the new HHS policy really means - Carroll County News",
+   "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkt3S1FEcWRWeUw5N1Roajd6YjFDaWxhcjF2dE1PYnJVbFllYlNBQi0xTzhCRUIwSEF4ZVo4ZXpQQi1vTGVEMThTLTQ2STM2c0dHRVk2bEFpTzdFREQyTHFxNzM5R3cyMmRra0pYR0NtMENabm5iNjFKYkhuVllVV2NjWkU0QWc1eVpjdWZTZXBFdDRUSFRhZ2dXU0NxbExtQXpJbldyUzN5UFA4RnY5NF9vUW5vMDBiWEV3?oc=5",
+   "d": "2026-11-16",
+   "s": "gnews",
+   "x": "Are peptides legal now? What the new HHS policy really means Carroll County News",
    "c": "Industry"
   },
   {
@@ -885,6 +905,14 @@ window.FEED={
    "c": "Regulation"
   },
   {
+   "t": "HHS Announces Draft Enforcement Discretion Policy Paving Way For Pharmacies To Compound Certain Peptides While FDA Rulemaking Is Pending - Legal 500",
+   "l": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNM3kwQngtOWxUNW1aeGpoVHlXM0d3OF82M2tCZ3VjSi1IOEdiZmtWTXlfY3BhV2FqY0Q3RkFVT2Fyb0V3V3NfbDFPTXZwdTBtQmE2YlpPSGFNS3hERDhMZm9xc1l1ZEw3djdaeE1uanZXTFhJWHVIZmdyMVF5ZTFnbFJMcV9YU1BWYmdGQkN0bUFnVnJSYzhnR2wtT3pOSU5kNjd5YnFtbnVEWDhMbHQ3emNBRzRwWklBS0FSSEgtZGZKZVlwNERWVDdZV292Yk5kcnV3M3EzQ0hXMHBCWXVKNS1vdkg2dDR3Wm9uOTlwdVlwRWRVVWJxc0hXYjI0YXFQV0tEdUFleFYxTzdGM0kzUXRQT1hLVzlfdWtRSU9SVmV3V1hqVF9memZVUFZKbkViY2ZqXzlmNjcyZFBfS25ENzEtakNYdmc?oc=5",
+   "d": "2026-11-05",
+   "s": "gnews",
+   "x": "HHS Announces Draft Enforcement Discretion Policy Paving Way For Pharmacies To Compound Certain Peptides While FDA Rulemaking Is Pending Legal 500",
+   "c": "Industry"
+  },
+  {
    "t": "Peptides At A Crossroads: What Wellness Providers Need To Know About HHS And FDA Actions - Legal 500",
    "l": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVkRqWUotaThYa0xaZE5qeEpKZkswcFlFUHdnLVFoMTRCRHRlUmFZOTN1ZlBLT3dDWXJuUzBPRGx6UnBYb0FCMkx2RDZFcUpYVkwwTkV2NzY4dUdaLW9XMjJ4ZEFqQXNIRDcxWUlkaUZybVNrY2VFSG9WR0JRUHdReWJPWUtnb1hjZGdwSlFyRU84MVFYVm9tUDg0ZnlHSjc3amEwYldIUFhTQ3pheWRjVXZ5c3M4X1NXcmNSQ0F4ZEVyNFNhXzd3eDhfWmFfemdZM2dYeUJUazR6NENQZko1QXc1aFVZUEFXU3RlYmowc2xJSEh4clFXYzFzellXVzU5VjR2RUJn?oc=5",
    "d": "2026-11-04",
@@ -915,28 +943,6 @@ window.FEED={
    "s": "fr-fda",
    "x": "The Food and Drug Administration (FDA or we) proposes to amend the regulations on nutrient specifications and labeling for infant formula as part of its phased, comprehensive review of infant formula nutrients. This action, if finalized, would amend the minimum and/or maximum…",
    "c": "Regulation"
-  },
-  {
-   "t": "Compounding Peptides: What Compounding Pharmacies Need to Know About the HHS Interim Enforcement Discretion Policy for Six Peptides - Buchanan Ingersoll & Rooney PC",
-   "l": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMGdHNUpPTndqS19NZGtQZ0U0UmtFODZzZWRWbnU0a3BwZzR3NG1KbXJjRW5oWERWaHpQMXVHUW5FT0VweVk3WEg3bHhuX3Z2a016VzNwek1kUGRoTzIzZ3A3UjJueGN4WUF5em0yTG1LRFRBQVR4UEJYQ3JRS3NxOEhXYzY1ZFpObUhUNnRmM2lTNlgzLUZ4bFZaaW11UUMzMF9Nb1hHWHM1eVJQdk5JZ2ZWazJpc2VtMXVTQXpKVENVSGU2bGhabVhLRHROVEt3S3RRbnlsZ1hIZ3RFOXpybkZEc2szUQ?oc=5",
-   "d": "2026-11-02",
-   "s": "gnews",
-   "x": "Compounding Peptides: What Compounding Pharmacies Need to Know About the HHS Interim Enforcement Discretion Policy for Six Peptides Buchanan Ingersoll & Rooney PC",
-   "c": "Industry"
-  },
-  {
-   "t": "DataMEDS AI Enters Into Agreement for Commercial Supply of Six Peptides Recommended by FDA Advisory Committee - The Courier-Journal",
-   "l": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNS25zaGRNSTdyS1Foc2NlYlBkZDZ5SDNmY3RkQ3o2c0lFTjZYWTBfa3dhb2NwTldsTXppOTVTSi0tbE1LQ1lqMGgwUWloa0FweGRWS09hUmd5UDJSbklqQWF3cWYwa2g2dnU2LV9XNDNqZ0FHZWNjQk9XbW8ya25YN25aUDluSFJ5amlJV2t5dEJQa21KaVIxaG9zRnRXeEk5NXlLNDBRWDNNREdBTGJfLUVSUUV1cnN1a1hTTHVZUmVaU0RjZjZfNVA3SGh1QVRLUlZsdFd5bThXOGdweUZZZUdyNnVIczV5R21ONXRZRFhqYllYenliTkJxdHFMQQ?oc=5",
-   "d": "2026-11-02",
-   "s": "gnews",
-   "x": "DataMEDS AI Enters Into Agreement for Commercial Supply of Six Peptides Recommended by FDA Advisory Committee The Courier-Journal"
-  },
-  {
-   "t": "A pharmacy plans to start dispensing six compounded drugs in November. They are not FDA-approved. - Stock Titan",
-   "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeXNxR0tlaHo0SlhNc3RkRUNoRl9DVDUyeWRKaHpNY0hjOEdNN25KcFlmWTF3bFFMekczTzg5eDlVYUhCWlhISmN0Z2pyT3dmSEFvRkk1VmNMVUtVd3VvRUE4NkFubTJ0QUhnMlVBUXJickMxcE1LSEd0bm5tZ0dZak9XT2xYSEVoT281dDBqWm9hUjZIVlB0dFFlcV9DcklxRlgxc1BaY3ZodUIycC1vVzkzd3VJWFhzZGc?oc=5",
-   "d": "2026-11-02",
-   "s": "gnews",
-   "x": "A pharmacy plans to start dispensing six compounded drugs in November. They are not FDA-approved. Stock Titan"
   },
   {
    "t": "Illegal Drug Factory Busted in Zirakpur Residential Area; Banned Injections, Steroids, and Lakhs of Unpacked Pills Seized - drugscontrol.org",
@@ -1040,14 +1046,6 @@ window.FEED={
    "d": "2026-10-29",
    "s": "gnews-state",
    "x": "RFK Jr. eases restrictions on six peptides not approved by FDA CBS News",
-   "c": "Regulation"
-  },
-  {
-   "t": "HHS gave 6 peptides permission without proof - https://www.celinegounder.com/",
-   "l": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zbkVoel9VSHFkc3llNm5uTHpmWlBOXzBwb25XcW5yQmM3X013aHBuZjdYMFp4cGkyelVCT3NHU1plZGhkM0otbW03TzJxcnBxbnZlWU9jRVhXS29BMWc3MzRFWWpNaUJEZmV4WnlRRzA5NVgxQjNvdg?oc=5",
-   "d": "2026-10-29",
-   "s": "gnews-state",
-   "x": "HHS gave 6 peptides permission without proof https://www.celinegounder.com/",
    "c": "Regulation"
   },
   {

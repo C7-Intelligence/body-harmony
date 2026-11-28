@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-11-28T07:59Z",
+ "generated": "2026-11-28T20:16Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
-   "new": 40,
-   "seen": 64,
-   "lastOk": "2026-11-28T07:59Z"
+   "new": 99,
+   "seen": 124,
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 30,
    "seen": 45,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T07:59Z",
+   "checked": "2026-11-28T20:16Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-11-28T07:59Z"
+   "lastOk": "2026-11-28T20:16Z"
   }
  ],
  "items": [
@@ -645,14 +645,6 @@ window.FEED_ART={
    "d": "2026-11-16",
    "s": "gnews-gh",
    "x": "Are peptides legal now? What the new HHS policy really means Building Indiana Business",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Coastal Breeze News",
-   "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY0tIcHprUU42N1BfM21lOS12dVJNSFZRV0trT2VnQ1U3cVJORW91UTNudnZacnVIWXJrczBWbUtmMldoUDlwT1pEX2hFZm9QNEFOakZOQzE4QUtUbzFfS1VjbklkWTFwRVAyMDQtWWVhSk8wbDBRdDJYcFpYcllVeXBsc1dNbWRVeG1wRWZiSUZ4ejhOZFZIVlRpUU1oUkk5X3JBX2JoWWV0ZXJwYTdjdEJmMjAzcG96eHZTSUlmZkk?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews-gh",
-   "x": "Are peptides legal now? What the new HHS policy really means Coastal Breeze News",
    "c": "Industry"
   },
   {
