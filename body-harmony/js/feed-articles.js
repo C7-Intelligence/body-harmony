@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-11-29T07:39Z",
+ "generated": "2026-11-29T20:40Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-29T07:39Z",
+   "checked": "2026-11-29T20:40Z",
    "ok": true,
-   "new": 121,
-   "seen": 147,
-   "lastOk": "2026-11-29T07:39Z"
+   "new": 116,
+   "seen": 146,
+   "lastOk": "2026-11-29T20:40Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-11-29T07:39Z",
+   "checked": "2026-11-29T20:40Z",
    "ok": true,
    "new": 31,
    "seen": 45,
-   "lastOk": "2026-11-29T07:39Z"
+   "lastOk": "2026-11-29T20:40Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-29T07:39Z",
+   "checked": "2026-11-29T20:40Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-11-29T07:39Z"
+   "lastOk": "2026-11-29T20:40Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-29T07:39Z",
+   "checked": "2026-11-29T20:40Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-11-29T07:39Z"
+   "lastOk": "2026-11-29T20:40Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-29T07:39Z",
+   "checked": "2026-11-29T20:40Z",
    "ok": true,
-   "new": 1,
-   "seen": 6,
-   "lastOk": "2026-11-29T07:39Z"
+   "new": 0,
+   "seen": 5,
+   "lastOk": "2026-11-29T20:40Z"
   }
  ],
  "items": [
@@ -96,6 +96,22 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "Is my compounded semaglutide or tirzepatide recalled? Greenwich Rx recalls 261 lots of injectables - Nacionale",
+   "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPemI3Z0tyX3ZuMUU5amdESzVKVldyVjhuaWljNG5EY3NMeTBBVmVZU2d0TEh6OGRSUWNTM0RBczZKaVJNMEFid0YwaDhJTkd0ZFktM0d1TDBpTE96X2R1S29UamxLb2M2M1BrdjR2LURjaTlDQjJ0dDFQX1hIbW9NaWlYTnl5Q0dyV3JZMURqNUZZN2dka3R4R3I1elY1dFdXTUJPaERYd0RIWFhGZkpwd1ZhUDlVd183YTN4TFBmT29rN3VSNnVZ?oc=5",
+   "d": "2026-11-29",
+   "s": "gnews-a",
+   "x": "Is my compounded semaglutide or tirzepatide recalled? Greenwich Rx recalls 261 lots of injectables Nacionale",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Peptide Weight Loss: Realistic Outcomes and Key Considerations - Comité Asesor de Vacunas de la AEP",
+   "l": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQd0pJMnRnb3BuUEdUTDlIa3l4LXkyMFV3Y2RtMFRvRWxYMGZMa180WTJjOFZ4anZpUDBGMVBFRkJabkVmS1hyZHRGRVdPdkhUSnJVOVZBc1JHdldWbmxhSnZzQUZLaS1qUmROTmg5X1pfLWpJWC1uLXBZNWJBcnhPRHVSR2lvMktaZWhBWWxWNGFEMlpjeWZHa2JHZ2ltdmdUNVZNVW5vX25jX19PSEhwX2g2a2RCZHBpRV9SMmpNRk5uREpMQ2kxWjNkbzhqQkRlR0tvQlgtNkFoMTBkQlgxcXVtZTJFUU4tMWpPRjlCdWRsZw?oc=5",
+   "d": "2026-11-29",
+   "s": "gnews-a",
+   "x": "Retatrutide Peptide Weight Loss: Realistic Outcomes and Key Considerations Comité Asesor de Vacunas de la AEP",
+   "c": "Industry"
+  },
+  {
    "t": "Opinion | Our Patients May Already Be Using Peptides. Counseling Matters. - MedPage Today",
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RcTA0X0NYejBoZnRzWGsydXItMjBWZnl1eVcxSlEtcTd6NDlFN0JtZ1Jqb0tNMXpiMldFcnowNmZFRDVGQVJaQzU0Nm1BSXJldjNpdFdVTFFOWnVWMHU3cnQ4RG5zVVYwaDc4?oc=5",
    "d": "2026-11-28",
@@ -109,6 +125,14 @@ window.FEED_ART={
    "d": "2026-11-28",
    "s": "gnews-a",
    "x": "Designed Salivary Peptides Match Benchmark Enamel Binding Through Acidic Composition Alone Bioengineer.org",
+   "c": "Industry"
+  },
+  {
+   "t": "The Wolverine effect hits cycling: peptides promise faster recovery but come under suspicion - Brujulabike.com",
+   "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT3FGdGVwWXpoVFhDZFlfMkh0ZjVneWtLMk5kU1BKOW1TRFpvT1BPbTJ5NmhUT2I3c2ZFWVFHdFhyUTZJaDc0RXVYRzVwSkx2ZE0zZUhyYS1GTkxtTG0yVFdNR3UxTkdzVWphVWlmd2ZnRWhEaGx0WE5VTjBMcGx3SnZJMVZCRXlvUXVxXzU2d2k2R2JlZWtTN3BpV0Y0X2tkUmdBbkgtaTdoNEpSMVd4aXZMRnFSb1pGMHdr?oc=5",
+   "d": "2026-11-28",
+   "s": "gnews-a",
+   "x": "The Wolverine effect hits cycling: peptides promise faster recovery but come under suspicion Brujulabike.com",
    "c": "Industry"
   },
   {
@@ -176,14 +200,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "How BPC-157 and the Wolverine Stack Became Podcast and Gym Talking Points - The Hype Magazine",
-   "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTkMxUW9sNElDeFFjN05hVDljUG5LU25VNnBsbnJtaVlUZFYwdmtIdW9RTGJTaG14ZXdiWjA0TTZUeFA2TkVjWTN0bDlnSjJ2TDFMMVBsWXFlbFlnMFZ6REZpb240Z1V5eUR5aEEyT3p6cmktNUt5cHJBYW5QSWt1RWtR?oc=5",
-   "d": "2026-11-26",
-   "s": "gnews-a",
-   "x": "How BPC-157 and the Wolverine Stack Became Podcast and Gym Talking Points The Hype Magazine",
-   "c": "Industry"
-  },
-  {
    "t": "Nuritas and 10X Health draw the line between food-derived and compounded peptides - Nutrition Insight",
    "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWFhyeW5tVWF1RmFxdEcwVUVjLTUxaXlvaThFMXBmTE1XU1huV2h0aTdlY1g1QkM0bjNianlHaDQ1NzRiaXdteW9hc3JsTEdXNjcwbjFjU0ZaeG0tU29fX1BqaFVGendqdXI4NnhrTVBkaHRpWWFFdWRiZzZiRS0xSVJ1alhrcW1FYXBTZ1g2UHBxTzNVSklGeXFn?oc=5",
    "d": "2026-11-26",
@@ -205,6 +221,22 @@ window.FEED_ART={
    "d": "2026-11-26",
    "s": "gnews-a",
    "x": "Peptides Are All Over Social Media. Are They Prohibited In Tennis? Legal 500",
+   "c": "Industry"
+  },
+  {
+   "t": "The Peptide Boom Comes to New Orleans: What “Research Use Only” Means and How to Judge Peptide Quality in 2026 - Big Easy Magazine",
+   "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1BhaUc1Z3Y2anpfcDdOd3Z5U0Vxak5DdDZFSTFHSDBjM0lmQndLV0ZLNDQ4dGJ2bEs0WlRrUkJYRGxfc0RrOXpDWUdkS3NmaFQ1aVNXak5vSUk5cEJxUUFrUThrZnpTcXZGbEMwMERiZVFPMC1yd012NldObVdYbTlIWTBiT1llUVRGdlVxYnQ4ODZibmtyckpGZ0w1R3V3NWx5YnRISjZ2akJrQWV6R0wtVjdGSjZsNjdodVlzdTRvYWlPWEVESUQwR0hXa2x0QnBSSDRvcDJnM21VaFJaQw?oc=5",
+   "d": "2026-11-26",
+   "s": "gnews-a",
+   "x": "The Peptide Boom Comes to New Orleans: What “Research Use Only” Means and How to Judge Peptide Quality in 2026 Big Easy Magazine",
+   "c": "Industry"
+  },
+  {
+   "t": "Regulators close in on unapproved peptides: the evolving regulatory landscape - Maddocks",
+   "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVHU3bVU4c29PeHVic3dVVWkwUDYtMGNpOFZlb0p4VW5wQk9hcDEzU2RTNThYOVNYTzlRZTBQeEE4UE1Ub2JBZlZLUC1zV2xVSVQtTFNEcldwRXM4WDM3RVVRTkpsR3VPX3FleV9teGlBSW5TOVotZzNzMklzQVZzZjFMNlR4NWJoaGNBajNOS2w5QTlEaGRmd1FhZnNjZno2UHpxdjJEV2M3N3ZVSmExVlZ5RQ?oc=5",
+   "d": "2026-11-26",
+   "s": "gnews-a",
+   "x": "Regulators close in on unapproved peptides: the evolving regulatory landscape Maddocks",
    "c": "Industry"
   },
   {
@@ -445,38 +477,6 @@ window.FEED_ART={
    "d": "2026-11-24",
    "s": "gnews-a",
    "x": "The Ozempic phenomenon: Health Canada seizes unauthorized peptides in Toronto elcentronews.net",
-   "c": "Industry"
-  },
-  {
-   "t": "Watch A Current Affair - Season 2026 - Ali took peptides in a bid to regain strength. It almost killed her - 9Now",
-   "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0NSbVBzb2pVd3g3UzFEcS0taFdnR1cyVmJCSno4RDlhM0Y2U2lpeWV5THRob1l1Z1g4VGZKOTZXazU5blFKWmo5Q0twQ1NEWWhaMXNteWItTnNhNkJzT2ZOc1p2NTdHbXJFM1RRbHRYWGlzcWlZRW5VaHlBLXBvb0hJd3FmbVA3ZHZj?oc=5",
-   "d": "2026-11-23",
-   "s": "gnews-a",
-   "x": "Watch A Current Affair - Season 2026 - Ali took peptides in a bid to regain strength. It almost killed her 9Now",
-   "c": "Industry"
-  },
-  {
-   "t": "Health Canada seizes nearly 4,000 vials of unauthorized injectable peptides from New Brunswick company - ThinkPol",
-   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbmIwS0ZoU2ZlRlZDdFk4YWoyT0hPUVRKYi1zWHV3cXNTdnQ4UlB1MWhseHAzU3JLMFpwbGpyMDNjQnRwM1ZjSTdyVWM4bmxJZTNNdkdKcHpyN1YxTHJKTmcxQ3ctZ1JOTFEzWUtfWHRUTC0tSEFtd19FZXJaV1U1UEFJcGtaN0Q3dTgyWGQxY0N0anFQa2lrTUxHNTRZOU03WkRObXJzRGFEZllOSUdKZFgxRXVSQzZOMEwySHJoNTJVaXZhamZrVlE5WmpDWFU?oc=5",
-   "d": "2026-11-23",
-   "s": "gnews-a",
-   "x": "Health Canada seizes nearly 4,000 vials of unauthorized injectable peptides from New Brunswick company ThinkPol",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide Reduces Pain, Body Weight in Knee OA With Obesity - Clinical Pain Advisor",
-   "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVp5TnJuUXFHNldvRlNkOE1LUWF1ZUFHeDFJeUZGN0lxYTZnQXNRRzZJSmJzV1RoTERXdjV0UVp5ZVlrWFQ0bjZQOEJOY1EycXVhMDFlRVJUNUtSbm5wZGZxbThESTNpWXBDSlVXTU5iYmFLTWNyaGF4WnVvQzNDemE5SWppVFlXUGwtOGlzWHpNb0p6X2hoVmk3N29xOV90MWN2TTV6QjVXQQ?oc=5",
-   "d": "2026-11-23",
-   "s": "gnews-a",
-   "x": "Retatrutide Reduces Pain, Body Weight in Knee OA With Obesity Clinical Pain Advisor",
-   "c": "Industry"
-  },
-  {
-   "t": "Ozari Health Launches Prescription Peptides Online: BPC-157 Capsules and Injection, MOTS-C, Epithalon, TB-500 and Semax Nasal Spray From $209 a Month - WBOC TV",
-   "l": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPMmIyVFBEWWQyekRYd0FwN1hjaXdvYVZTMkhRdTlyNF8wUTVwTmREM3YzdVoyaE03bmtYOFRMcHFnbXlTLXBYcHJFc3BXckMxMmswYW1XX0g5OFVHVi1qeHJhbl9OLUhtaGRkUGdpeGlxVWs2YVctSEV5cWNEbVdjVDNDNldLMzcwNk4wVEpPckdRYlhicl9sdXVocWs2Z2VrNDNvMW5GQ1c3a1pHdGwySjV0Z3U3dnpKSVM2enA0dElCb1RZRG1DV1JvUllvTVJPYlBXN0Jhc1NGc1hhTEppck5oWlQzdnlFOFRQS1JVU2hqLXRZekluN0FYeDR5T0UzSUpKWDJlMWc0b0RfaWhuUFBWU25CMUNEUjBkMjkxSC1fcjdDbDFWMzFCMA?oc=5",
-   "d": "2026-11-23",
-   "s": "gnews-a",
-   "x": "Ozari Health Launches Prescription Peptides Online: BPC-157 Capsules and Injection, MOTS-C, Epithalon, TB-500 and Semax Nasal Spray From $209 a Month WBOC TV",
    "c": "Industry"
   },
   {
