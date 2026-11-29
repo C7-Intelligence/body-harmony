@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-11-28T20:16Z",
+ "generated": "2026-11-29T07:39Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
-   "new": 99,
-   "seen": 124,
-   "lastOk": "2026-11-28T20:16Z"
+   "new": 121,
+   "seen": 147,
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
-   "new": 30,
+   "new": 31,
    "seen": 45,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "gnews-gh",
@@ -55,18 +55,18 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
-   "new": 0,
-   "seen": 3,
-   "lastOk": "2026-11-28T20:16Z"
+   "new": 1,
+   "seen": 6,
+   "lastOk": "2026-11-29T07:39Z"
   }
  ],
  "items": [
   {
    "t": "Detection and Excretion Profile of Retatrutide in Human Plasma and Urine by LC-HRMS: Implications for Antidoping Analysis.",
    "l": "https://doi.org/10.1002/rcm.70179",
-   "d": "2026-11-28",
+   "d": "2026-11-29",
    "s": "epmc",
    "x": "Rapid Commun Mass Spectrom · Carneiro GRA, da Costa Nunes IK, Dos Santos Cardoso GR, Dos Santos PF, Padilha MC, Nogueira FCS, Pereira HMG.",
    "c": "Research"
@@ -74,7 +74,7 @@ window.FEED_ART={
   {
    "t": "Microglial Labeling in Mouse Spinal Cord Injury: A Review of Timing, Efficacy, and Specificity.",
    "l": "https://doi.org/10.1002/glia.70240",
-   "d": "2026-11-28",
+   "d": "2026-11-29",
    "s": "epmc",
    "x": "Glia · Colbert R, Di Stefano J, Dooley D.",
    "c": "Research"
@@ -82,7 +82,7 @@ window.FEED_ART={
   {
    "t": "Semaglutide-Induced Weight Loss Does Not Impair Muscle Function and Improves Endurance Running Capacity in Obese Mice.",
    "l": "https://doi.org/10.1002/jcsm.70427",
-   "d": "2026-11-28",
+   "d": "2026-11-29",
    "s": "epmc",
    "x": "J Cachexia Sarcopenia Muscle · Minderis P, Cesanelli L, Sviderskis M, Venckunas T, Gray SR, Ratkevicius A.",
    "c": "Research"
@@ -90,7 +90,7 @@ window.FEED_ART={
   {
    "t": "Reduction in T-Cell Mitochondrial Respiratory Capacity After Reaching a Weight Loss Plateau.",
    "l": "https://doi.org/10.2337/db26-0304",
-   "d": "2026-11-28",
+   "d": "2026-11-29",
    "s": "epmc",
    "x": "Diabetes · Valencia AP, Brandao AF, Melhorn SJ, De Leon MRB, Marcinek DJ, Schur EA.",
    "c": "Research"
@@ -101,6 +101,14 @@ window.FEED_ART={
    "d": "2026-11-28",
    "s": "gnews-a",
    "x": "Opinion | Our Patients May Already Be Using Peptides. Counseling Matters. MedPage Today",
+   "c": "Industry"
+  },
+  {
+   "t": "Designed Salivary Peptides Match Benchmark Enamel Binding Through Acidic Composition Alone - Bioengineer.org",
+   "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSGtkNHNQbi1XYmd4Tjl5bVZqc21aN3BkT2F6eVA5SWZlQVZMMzJNcC1jakZIa3E3UEhuTDdZcFltZFNTWG44cGhrNDUzRndqTmhxZGliMG0ycGpxZHpSMWJCa3hzLUNaV19SSW9fUGVpVTJZdnNoQ29fWW02dDlrSVZtdEowaEhPdVJBWnl5c3FTXy1Dc0lUMExqRkdNd3RuVEJ3eXdKTWtreUc5R0t0OHE1a3dMQQ?oc=5",
+   "d": "2026-11-28",
+   "s": "gnews-a",
+   "x": "Designed Salivary Peptides Match Benchmark Enamel Binding Through Acidic Composition Alone Bioengineer.org",
    "c": "Industry"
   },
   {
@@ -190,6 +198,14 @@ window.FEED_ART={
    "s": "epmc",
    "x": "J ISAKOS · Ebert JR, Edwards PK, Malik SS, D'Alessandro PA.",
    "c": "Research"
+  },
+  {
+   "t": "Peptides Are All Over Social Media. Are They Prohibited In Tennis? - Legal 500",
+   "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQm1aenh1Nnh4MlBTQjRFQWFraUxvVkdCdmZqN3p6c0N0V2g1TlFQUFFESU16cGYxZXYwcFNCczhaUU1ZMUpUT3BCb0haQ3lUQXpLTlA4RGZwZHFJUDJBaDJJNWJHbVpISTVQaURvYlk0LXRPbV9kdlhUZDM0U1JYbGMzQWZaaHRHV08zclQxQTRQRTJZZzBDanhxa25WVWZvNFRyc3ZMRXNZRlRUcXk5YmVMTU5ibzYxQUpZcUxR?oc=5",
+   "d": "2026-11-26",
+   "s": "gnews-a",
+   "x": "Peptides Are All Over Social Media. Are They Prohibited In Tennis? Legal 500",
+   "c": "Industry"
   },
   {
    "t": "Fears US “peptide party” craze could spread to Britain amid safety concerns - Deadline News",
@@ -464,22 +480,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Weekly Recap: 28.7% retatrutide weight loss and $88B drug sales forecast - TradingView",
-   "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONlRFbWlURmE3T2RqZ0FiakRQWXd0X2lQYm93cTZWWDUwMGg3WFpLM1hBNFNRWXVWaU0xdXItZlhwZGhRWWEya2RnVHlERy1BdFBzTVZPdTJ4SVhHTlk4ZDc0VUd1VFR3dUcxa1VEUDdBUGJEQzJXd2VCcW5wSkx6WFJGYkJLaktDSk5mbHRzdWdwQkdmN1BuZ0laTHctTUxqdF9MdnIxaFFWb1pfeWZHbWxuWFgwTHFuZEI0NmQtUVYxMXpfcGxGR1p0NA?oc=5",
-   "d": "2026-11-23",
-   "s": "gnews-a",
-   "x": "Weekly Recap: 28.7% retatrutide weight loss and $88B drug sales forecast TradingView",
-   "c": "Industry"
-  },
-  {
-   "t": "MetaVia’s DA-1726 matches retatrutide in mouse study - Longevity.Technology",
-   "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS3Z0UHlXQjZKWHZlYjdueExiM1VMR21mX25oXzdRQWVUWkU5bk1oNGExR0w4QU43WWtYWllLaW15bTRxcmhtcG5haVhkd1FtV1lIT3dEM2ZvUXhQR045Y2Y5YmxnSG1RaEhIM3lHT2RhSHIwNDZSNnFrRFBwTHJpN1pDYWJfYTVwVTZqSEpNaw?oc=5",
-   "d": "2026-11-23",
-   "s": "gnews-a",
-   "x": "MetaVia’s DA-1726 matches retatrutide in mouse study Longevity.Technology",
-   "c": "Industry"
-  },
-  {
    "t": "Humanaut Health Plans Six Longevity Clinics in U.S., Mexico - L’Express Franchise",
    "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3lNRE9QVUpQVi0tZERnaHVrc3JuUFdsTmlZcUc2NWJ3SVoxLVdGVVktWlpYOHpKZWpqbWV2SGZoQ2Q0b3hxMm1WSC1tNGExTDczX1ZQcXJRUENKWjc2WFB6SnBHQTQ2RGI3dkNITDJQa0tqNmdIdXk1aloxWmgzdlhINklXcUdNenVCX0I2ZDNSbzlLUzR2VWs4UQ?oc=5",
    "d": "2026-11-23",
@@ -645,6 +645,14 @@ window.FEED_ART={
    "d": "2026-11-16",
    "s": "gnews-gh",
    "x": "Are peptides legal now? What the new HHS policy really means Building Indiana Business",
+   "c": "Industry"
+  },
+  {
+   "t": "Are peptides legal now? What the new HHS policy really means - Coastal Breeze News",
+   "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY0tIcHprUU42N1BfM21lOS12dVJNSFZRV0trT2VnQ1U3cVJORW91UTNudnZacnVIWXJrczBWbUtmMldoUDlwT1pEX2hFZm9QNEFOakZOQzE4QUtUbzFfS1VjbklkWTFwRVAyMDQtWWVhSk8wbDBRdDJYcFpYcllVeXBsc1dNbWRVeG1wRWZiSUZ4ejhOZFZIVlRpUU1oUkk5X3JBX2JoWWV0ZXJwYTdjdEJmMjAzcG96eHZTSUlmZkk?oc=5",
+   "d": "2026-11-16",
+   "s": "gnews-gh",
+   "x": "Are peptides legal now? What the new HHS policy really means Coastal Breeze News",
    "c": "Industry"
   },
   {

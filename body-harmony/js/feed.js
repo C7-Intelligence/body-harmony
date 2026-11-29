@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-11-28T20:16Z",
+ "generated": "2026-11-29T07:39Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,9 +7,9 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
    "seen": 0,
    "lastOk": "2026-11-28T07:59Z"
@@ -20,9 +20,9 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
    "seen": 0,
    "lastOk": "2026-11-28T07:59Z"
@@ -33,9 +33,9 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
    "seen": 0,
    "lastOk": "2026-11-28T07:59Z"
@@ -46,11 +46,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "fr-cbp",
@@ -58,11 +58,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "fierce",
@@ -70,7 +70,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -83,11 +83,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
-   "new": 164,
-   "seen": 194,
-   "lastOk": "2026-11-28T20:16Z"
+   "new": 141,
+   "seen": 147,
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "fda-recalls",
@@ -95,9 +95,9 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
    "seen": 0,
    "lastOk": "2026-11-28T07:59Z"
@@ -108,9 +108,9 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
    "seen": 0
   },
@@ -120,11 +120,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "fr-hhs",
@@ -132,11 +132,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "doj",
@@ -144,11 +144,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "usada",
@@ -156,11 +156,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "mhra",
@@ -168,11 +168,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "gnews-state",
@@ -180,11 +180,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 0,
    "seen": 13,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   },
   {
    "id": "gnews-anab",
@@ -192,11 +192,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-28T20:16Z",
+   "checked": "2026-11-29T07:39Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-11-28T20:16Z"
+   "lastOk": "2026-11-29T07:39Z"
   }
  ],
  "items": [
@@ -409,11 +409,11 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "FDA warning letters target telehealth sellers claiming compounded GLP-1 drugs are the same as Wegovy and Zepbound - Medical Daily",
+   "t": "Compounded GLP-1 Sellers Face Dozens of FDA Warning Letters Over Claims Their Drugs Match Wegovy and Zepbound - Medical Daily",
    "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2NkMVV6dll1cHEwb0VxOFd2NUlCdDdwMlNVYURPWmJxRkZISnBMVUpoWkVfMFNtbTFad2xiNlRhTHMtY2thRHNnTjhDalE2WXdpQWdadmZWRk5pVGxDalNPMVRLMEZ1Y2VJRUdVMWplUjVoSGR3WkNBcU1CbXYzMHhwY1BXRXUzR3pTUFEzallJWHc?oc=5",
    "d": "2026-11-18",
    "s": "gnews",
-   "x": "FDA warning letters target telehealth sellers claiming compounded GLP-1 drugs are the same as Wegovy and Zepbound Medical Daily",
+   "x": "Compounded GLP-1 Sellers Face Dozens of FDA Warning Letters Over Claims Their Drugs Match Wegovy and Zepbound Medical Daily",
    "c": "Industry"
   },
   {
