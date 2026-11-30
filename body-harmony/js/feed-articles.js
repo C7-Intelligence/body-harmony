@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-11-29T20:40Z",
+ "generated": "2026-11-30T08:38Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-29T20:40Z",
+   "checked": "2026-11-30T08:38Z",
    "ok": true,
-   "new": 116,
-   "seen": 146,
-   "lastOk": "2026-11-29T20:40Z"
+   "new": 98,
+   "seen": 123,
+   "lastOk": "2026-11-30T08:38Z"
   },
   {
    "id": "epmc",
@@ -19,10 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-11-29T20:40Z",
-   "ok": true,
-   "new": 31,
-   "seen": 45,
+   "checked": "2026-11-30T08:38Z",
+   "ok": false,
+   "error": "The read operation timed out",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-11-29T20:40Z"
   },
   {
@@ -31,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-29T20:40Z",
+   "checked": "2026-11-30T08:38Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-11-29T20:40Z"
+   "lastOk": "2026-11-30T08:38Z"
   },
   {
    "id": "bpd",
@@ -43,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-29T20:40Z",
+   "checked": "2026-11-30T08:38Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-11-29T20:40Z"
+   "lastOk": "2026-11-30T08:38Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +56,22 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-29T20:40Z",
+   "checked": "2026-11-30T08:38Z",
    "ok": true,
-   "new": 0,
-   "seen": 5,
-   "lastOk": "2026-11-29T20:40Z"
+   "new": 1,
+   "seen": 6,
+   "lastOk": "2026-11-30T08:38Z"
   }
  ],
  "items": [
+  {
+   "t": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and…",
+   "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEN2X1RNbzI1RE10QzVhb1VUaU80VUlDdFhvZjFWOXpqeW1GVVcxb05HdUtiM2ZIaVZDNGZJTDBBR2c2UUFTNS1pLUN2cWNLcl9BaGNXQ05CcUtPYTNrV0dOdE9mc2dZLW1wV05UNVQ5TUN1dklQTGNITHFqZEp3Zkl4OU5tdld2ak1lRUlIaVJOQ3RSUldCOW5SZVl1d0NHcnltNkwtY1loLWhMVFJ3?oc=5",
+   "d": "2026-11-30",
+   "s": "gnews-gh",
+   "x": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and longevity craze sweeping the wellness industry. Dhea E LinkedIn",
+   "c": "Industry"
+  },
   {
    "t": "Detection and Excretion Profile of Retatrutide in Human Plasma and Urine by LC-HRMS: Implications for Antidoping Analysis.",
    "l": "https://doi.org/10.1002/rcm.70179",
@@ -109,6 +118,14 @@ window.FEED_ART={
    "d": "2026-11-29",
    "s": "gnews-a",
    "x": "Retatrutide Peptide Weight Loss: Realistic Outcomes and Key Considerations Comité Asesor de Vacunas de la AEP",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Weight Loss Trials: What the Latest Phase 3 Data Actually Shows for Consumers - Comité Asesor de Vacunas de la AEP",
+   "l": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORWFRaHRBS3c2b1NtZ3JSaDd3cTdZUlFPTHhkNTUtdmNTaXM2R3hKMDNlaHlGRHVnTmJJd2lWNUhfQ0txZmR3cWtkdXAwd1JEZklLcEZmUk0tNHc1anZkQm5JOG9tVndiLVRwVUpZQTRmbnZEb3hDd0pETERlczF4cU50ZDRWRURrRGJvRUptbVE2UndaMHFmbm5zM2lsMFVvNDNkZVBqSUxPd3k2aE1zamR4R3VwWmlUX1JmcHVkVm9aVTNOV0w2Zzk0ZHgtbzF0NHlWRVJ0RGYtR3ZTTDdla0lIRUgxTVlmZ1ZBNDRsNkZNdw?oc=5",
+   "d": "2026-11-29",
+   "s": "gnews-a",
+   "x": "Retatrutide Weight Loss Trials: What the Latest Phase 3 Data Actually Shows for Consumers Comité Asesor de Vacunas de la AEP",
    "c": "Industry"
   },
   {
@@ -360,6 +377,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Retatrutide tops Ozempic, ivonescimab extends survival in October trials - BioWorld News",
+   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckgwekduZEtZdkNWWVk3RXJZMEl5WUh3UGFLcDVzMlhGWVRSZ3ZsOTI4ams2VUJkMW5ELXV4UjhEUUxiTTFLYU50NnJQVmpzNkFUOWt3WFRkM2V6a3RUbngtemxuVnpocWhFY0xJWXh2bkFDLWxIZzM2T0FPd0drVGpCMmJucUhESXN1eGhiWXJOYm9ET0xwQnJBSkZmWUF4d1lQc0RMMklQY1RhTFh5TWh3?oc=5",
+   "d": "2026-11-25",
+   "s": "gnews-a",
+   "x": "Retatrutide tops Ozempic, ivonescimab extends survival in October trials BioWorld News",
+   "c": "Industry"
+  },
+  {
    "t": "Health Canada seizes peptides from Toronto shop, warns of health risks of unregulated market - CBC",
    "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjhMUXpjaUp4OWRSMGZVM0RKLXpYLUFyM0tseFZEZnFrU3o2THJ2SDZJVGRFcWxSUU1QYWJoeGdTWVVVYko2R0RXQTh3UGtGOU1QYjRIMmlmYXdXQUhrbTU2c2FlbmdteWNVNEFBczVfNU9NTE9lX3EyNGd1bWZ4UGFLaXQ?oc=5",
    "d": "2026-11-24",
@@ -456,28 +481,12 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Peptide Regulations: What Beauty Brands Need to Know - BeautyMatter",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYWVTbmVEMnJ0WUhWQ1RIaUpIUWx3UUkwUEhvRHhFTmJueEJMMzZlNll2YS1ocGdhNzdRdVpHVEpSeEJ2WWNmdXJJYkVmcU5iUVZUWm56bkxaUklzQzg5a0NaN0JQcl83c3VNZFN2bGNuLUR0emJPOEhaLXdTVnlabFhPUUdycGhPcTNoYjYyak1DMUZyWFRB?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "Peptide Regulations: What Beauty Brands Need to Know BeautyMatter",
-   "c": "Industry"
-  },
-  {
    "t": "Nanomaterials for the treatment of aging-related diseases: applications, mechanisms and perspectives.",
    "l": "https://doi.org/10.1186/s43556-026-00635-w",
    "d": "2026-11-24",
    "s": "epmc",
    "x": "Mol Biomed · Wang C, Xing Y, Zhou X, Zhao F, Shao L.",
    "c": "Research"
-  },
-  {
-   "t": "The Ozempic phenomenon: Health Canada seizes unauthorized peptides in Toronto - elcentronews.net",
-   "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXVLOVFacWttLXVCX1p1T2NyNzN5NjdneHFiVDNOc0lCS3YxT2lndkl3QlJoNG5qOVJSUXhHbFp2b01fX3ZEenJ5Y2tRQUdXSUh4VkVrYzJjVFdoLTlCUTZQZk9GSUI2X0tiZFQ1bGt2UXdzaFhsZU4yNW96R2JCVE9zaWJzek05S1NCU0R3a0NiUFQwWGtfMDdzY2IyLXNHY2VsU2NIeTcyZw?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "The Ozempic phenomenon: Health Canada seizes unauthorized peptides in Toronto elcentronews.net",
-   "c": "Industry"
   },
   {
    "t": "Humanaut Health Plans Six Longevity Clinics in U.S., Mexico - L’Express Franchise",
@@ -1049,14 +1058,6 @@ window.FEED_ART={
    "d": "2026-10-29",
    "s": "stat",
    "x": "Great news for peptide fans: The Trump administration is giving the peptide craze a regulatory boost, despite objections from FDA career scientists."
-  },
-  {
-   "t": "Stem Cells vs. Peptides: BioRestore Health Explores the Science Behind the Future of Anti-Aging Medicine - Akron Beacon Journal",
-   "l": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbzNQdGJQYlBEckYxeXhPSU9UY1YyYlk2WjNtc29pZXh5NWJWS2VJSnU1cGtjRVZwZVgxdF9FSDV5Sk1jLVB1QU83WUY0cWNfWmk5clNzTGNtWEp3TkpzLWxXX1VheEFsVU82aTNKcmJWcGdUWXF3dFl2MTQ4NUtQTUQwbVROOC1rSG9YSGwwbjEtaUd5c2JnNllwcEJPMUdNU0p2ZzdMTE1NNDN0cC1nOVRYWExTWl8xY09DcmFVUF9tOGp0UmV5UXdUMm1DS2RnRWdQVkRhTEdUVjk3aVBHOWRMVVZTYTBhS1NzUkktNU91UQ?oc=5",
-   "d": "2026-10-29",
-   "s": "gnews-gh",
-   "x": "Stem Cells vs. Peptides: BioRestore Health Explores the Science Behind the Future of Anti-Aging Medicine Akron Beacon Journal",
-   "c": "Industry"
   },
   {
    "t": "STAT+: HHS moves to allow compounding of some unapproved peptides",
