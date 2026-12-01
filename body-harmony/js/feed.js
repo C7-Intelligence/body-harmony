@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-11-30T08:38Z",
+ "generated": "2026-12-01T02:29Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,12 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-30T08:38Z",
-   "ok": false,
-   "error": "HTTP Error 401: Unauthorized",
+   "checked": "2026-12-01T02:29Z",
+   "ok": true,
    "new": 0,
-   "seen": 0,
-   "lastOk": "2026-11-29T20:40Z"
+   "seen": 1,
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "fda-drugs",
@@ -20,12 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-30T08:38Z",
-   "ok": false,
-   "error": "HTTP Error 401: Unauthorized",
+   "checked": "2026-12-01T02:29Z",
+   "ok": true,
    "new": 0,
-   "seen": 0,
-   "lastOk": "2026-11-29T20:40Z"
+   "seen": 1,
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "fda-medwatch",
@@ -33,12 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-30T08:38Z",
-   "ok": false,
-   "error": "HTTP Error 401: Unauthorized",
+   "checked": "2026-12-01T02:29Z",
+   "ok": true,
    "new": 0,
-   "seen": 0,
-   "lastOk": "2026-11-29T20:40Z"
+   "seen": 2,
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "fr-fda",
@@ -46,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-11-30T08:38Z"
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "fr-cbp",
@@ -58,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-11-30T08:38Z"
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "fierce",
@@ -70,12 +67,11 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-30T08:38Z",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
+   "checked": "2026-12-01T02:29Z",
+   "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-11-29T20:40Z"
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "gnews",
@@ -83,11 +79,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
-   "new": 87,
-   "seen": 91,
-   "lastOk": "2026-11-30T08:38Z"
+   "new": 166,
+   "seen": 193,
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "fda-recalls",
@@ -95,12 +91,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-30T08:38Z",
-   "ok": false,
-   "error": "HTTP Error 401: Unauthorized",
+   "checked": "2026-12-01T02:29Z",
+   "ok": true,
    "new": 0,
-   "seen": 0,
-   "lastOk": "2026-11-29T20:40Z"
+   "seen": 1,
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "fda-consumer",
@@ -108,9 +103,9 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": false,
-   "error": "HTTP Error 401: Unauthorized",
+   "error": "HTTP Error 404: Not Found",
    "new": 0,
    "seen": 0
   },
@@ -120,11 +115,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-11-30T08:38Z"
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "fr-hhs",
@@ -132,11 +127,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-11-30T08:38Z"
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "doj",
@@ -144,11 +139,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-11-30T08:38Z"
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "usada",
@@ -156,11 +151,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-11-30T08:38Z"
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "mhra",
@@ -168,11 +163,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 0,
-   "seen": 1,
-   "lastOk": "2026-11-30T08:38Z"
+   "seen": 0,
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "gnews-state",
@@ -180,11 +175,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 0,
    "seen": 10,
-   "lastOk": "2026-11-30T08:38Z"
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "gnews-anab",
@@ -192,14 +187,22 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-11-30T08:38Z"
+   "lastOk": "2026-12-01T02:29Z"
   }
  ],
  "items": [
+  {
+   "t": "Counterfeit Versions of Eye Drops Found in Several States",
+   "l": "http://www.fda.gov/drugs/counterfeit-medicine/counterfeit-versions-eye-drops-found-several-states",
+   "d": "2026-11-30",
+   "s": "fda-drugs",
+   "x": "Counterfeit versions of over-the-counter eye drops have been found in Florida and Georgia in stores serving primarily Spanish-speaking customers. These products also may be in Louisiana, Mississippi, North Carolina and potentially other states.",
+   "c": "Regulation"
+  },
   {
    "t": "Opinion | Our Patients May Already Be Using Peptides. Counseling Matters. - MedPage Today",
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RcTA0X0NYejBoZnRzWGsydXItMjBWZnl1eVcxSlEtcTd6NDlFN0JtZ1Jqb0tNMXpiMldFcnowNmZFRDVGQVJaQzU0Nm1BSXJldjNpdFdVTFFOWnVWMHU3cnQ4RG5zVVYwaDc4?oc=5",
@@ -617,6 +620,22 @@ window.FEED={
    "c": "Industry"
   },
   {
+   "t": "Are peptides legal now? What the new HHS policy really means - News-Graphic.com",
+   "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSmhoaTZ2YXRqelJhbWZhX05GWDQxeTJVM3lPeUJvcGlGWmc2YnQ0dlFIQjZFc0tNYVVpd2h4VWVpUzVIQWtVN3d4ckUxdHVPeG9XaldaY2VJU3BoblRVY2FQRlM3cWItdDF3ZHAwQzZFLU5DdVVPdl93WUt3T2h6Z2ZBcVg0NGFlZHVONHl5QkxlUDd3TnBrc1VkSzZfcnZUUEpzVHF2WW9xcXhqRTRsRVMtWnI0MGVBZFBtYXpDMWhqMHdGWVZLbExZQkN2a2dDY3dFbXMtZGVHSGxYMXpEcGdFZGRtTnpYSEpxLXoxSGItOFhMWnp4ZTdGTVI?oc=5",
+   "d": "2026-11-16",
+   "s": "gnews",
+   "x": "Are peptides legal now? What the new HHS policy really means News-Graphic.com",
+   "c": "Industry"
+  },
+  {
+   "t": "Are peptides legal now? What the new HHS policy really means - Manning Live",
+   "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlaZEszMXVLTk80aU1DS2VuUjAxUkIwMU96Vk5CZHR5aUp0Zy1uUlh5bjJmanZVS3RLWTBEV2JTSk5tWlgtZEM0bURkeF9qMUJSNWs4dVB0Vm9UTFRHUjFnTkFRb0ZZdEFkcVZxQjNGc3FkNFlKdWRBMEVqRllYM3I0ZGVPVFFjSzE3LUtIV1JBSmtEMFk2NHBzOVZlTGd6OFJ0QXZMTlZlRXcyWFcwZjVtMGs?oc=5",
+   "d": "2026-11-16",
+   "s": "gnews",
+   "x": "Are peptides legal now? What the new HHS policy really means Manning Live",
+   "c": "Industry"
+  },
+  {
    "t": "Coronavirus Aid, Relief, and Economic Security Act (CARES Act) Drug Shortage Mitigation Efforts",
    "l": "http://www.fda.gov/drugs/drug-shortages/coronavirus-aid-relief-and-economic-security-act-cares-act-drug-shortage-mitigation-efforts",
    "d": "2026-11-13",
@@ -913,14 +932,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "HHS Announces Draft Enforcement Discretion Policy Paving Way For Pharmacies To Compound Certain Peptides While FDA Rulemaking Is Pending - Legal 500",
-   "l": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNM3kwQngtOWxUNW1aeGpoVHlXM0d3OF82M2tCZ3VjSi1IOEdiZmtWTXlfY3BhV2FqY0Q3RkFVT2Fyb0V3V3NfbDFPTXZwdTBtQmE2YlpPSGFNS3hERDhMZm9xc1l1ZEw3djdaeE1uanZXTFhJWHVIZmdyMVF5ZTFnbFJMcV9YU1BWYmdGQkN0bUFnVnJSYzhnR2wtT3pOSU5kNjd5YnFtbnVEWDhMbHQ3emNBRzRwWklBS0FSSEgtZGZKZVlwNERWVDdZV292Yk5kcnV3M3EzQ0hXMHBCWXVKNS1vdkg2dDR3Wm9uOTlwdVlwRWRVVWJxc0hXYjI0YXFQV0tEdUFleFYxTzdGM0kzUXRQT1hLVzlfdWtRSU9SVmV3V1hqVF9memZVUFZKbkViY2ZqXzlmNjcyZFBfS25ENzEtakNYdmc?oc=5",
-   "d": "2026-11-05",
-   "s": "gnews",
-   "x": "HHS Announces Draft Enforcement Discretion Policy Paving Way For Pharmacies To Compound Certain Peptides While FDA Rulemaking Is Pending Legal 500",
-   "c": "Industry"
-  },
-  {
    "t": "Peptides At A Crossroads: What Wellness Providers Need To Know About HHS And FDA Actions - Legal 500",
    "l": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVkRqWUotaThYa0xaZE5qeEpKZkswcFlFUHdnLVFoMTRCRHRlUmFZOTN1ZlBLT3dDWXJuUzBPRGx6UnBYb0FCMkx2RDZFcUpYVkwwTkV2NzY4dUdaLW9XMjJ4ZEFqQXNIRDcxWUlkaUZybVNrY2VFSG9WR0JRUHdReWJPWUtnb1hjZGdwSlFyRU84MVFYVm9tUDg0ZnlHSjc3amEwYldIUFhTQ3pheWRjVXZ5c3M4X1NXcmNSQ0F4ZEVyNFNhXzd3eDhfWmFfemdZM2dYeUJUazR6NENQZko1QXc1aFVZUEFXU3RlYmowc2xJSEh4clFXYzFzellXVzU5VjR2RUJn?oc=5",
    "d": "2026-11-04",
@@ -935,14 +946,6 @@ window.FEED={
    "s": "gnews-state",
    "x": "Coroner’s peptide finding renews call for telehealth inquiry Retail Pharmacy",
    "c": "Regulation"
-  },
-  {
-   "t": "Bypassing the FDA, RFK Jr. Makes Peptides Easier to Access - The Scientist",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWTRuWURMSEFCcTR6UFFpQ2tJOTI1Q2c0ZElqNWpOVV9sMGFITlRoRnVTS2FoSzlmNVN6UXo0U2otd0xpZDg4S2NTajNjUHJhNmdRWkplTWUyWm9rQmp0RlpVMkdjd0tZaThueGZwa0dsaHIyQ2NsNTZrZGlxUXU5YkU5RWxwdXNDRHpvVlJMbVJ1dVBuM08w?oc=5",
-   "d": "2026-11-02",
-   "s": "gnews",
-   "x": "Bypassing the FDA, RFK Jr. Makes Peptides Easier to Access The Scientist",
-   "c": "Industry"
   },
   {
    "t": "Infant Formula Nutrient Requirements",
@@ -1079,13 +1082,6 @@ window.FEED={
    "s": "gnews-state",
    "x": "Coroner’s findings on peptide death show urgent need for telehealth inquiry Medianet News Hub",
    "c": "Regulation"
-  },
-  {
-   "t": "Counterfeit Versions of Eye Drops Found in Several States",
-   "l": "http://www.fda.gov/drugs/counterfeit-medicine/counterfeit-versions-eye-drops-found-several-states",
-   "d": "2026-10-28",
-   "s": "fda-drugs",
-   "x": "Counterfeit versions of over-the-counter eye drops have been found in Florida and Georgia in stores serving primarily Spanish-speaking customers. These products also may be in Louisiana, Mississippi, North Carolina and potentially other states."
   },
   {
    "t": "What Labs Need to Know about Peptides in 2027 - Labcompare",

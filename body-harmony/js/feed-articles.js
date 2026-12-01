@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-11-30T08:38Z",
+ "generated": "2026-12-01T02:29Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
-   "new": 98,
-   "seen": 123,
-   "lastOk": "2026-11-30T08:38Z"
+   "new": 63,
+   "seen": 89,
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "epmc",
@@ -19,7 +19,7 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": false,
    "error": "The read operation timed out",
    "new": 0,
@@ -32,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 0,
-   "seen": 1,
-   "lastOk": "2026-11-30T08:38Z"
+   "seen": 0,
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "bpd",
@@ -44,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-11-30T08:38Z"
+   "lastOk": "2026-12-01T02:29Z"
   },
   {
    "id": "gnews-gh",
@@ -56,11 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-11-30T08:38Z",
+   "checked": "2026-12-01T02:29Z",
    "ok": true,
    "new": 1,
-   "seen": 6,
-   "lastOk": "2026-11-30T08:38Z"
+   "seen": 7,
+   "lastOk": "2026-12-01T02:29Z"
   }
  ],
  "items": [
@@ -70,6 +70,14 @@ window.FEED_ART={
    "d": "2026-11-30",
    "s": "gnews-gh",
    "x": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and longevity craze sweeping the wellness industry. Dhea E LinkedIn",
+   "c": "Industry"
+  },
+  {
+   "t": "Erectile Dysfunction Clinics Franchise: A Practical Guide for Men Seeking Reliable Care - View vTHtOffdA - Comité Asesor de Vacunas de la AEP",
+   "l": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRlRjMldxUUhDRzQ4ZmpJMkFzWGFJazdac1NnZFRGREhVUXRBT25OZFhJM2dsQ01NRHowckNkcFdsWUlHNm9mVzU0enJnM1RVbzdfSlJWYVU2dGxnbTJ0Ry1Rd25VU0swS0w0OWNpZm5MQlQteUhNc0R0SXhCbEd3WHAxaTNfaFpuTWQ2U09tczlCMjZuR29SQS1tbVpDRXR5N3JnMjdmVEljT2k4ZXNYcVVWRFJjTDdSRnpHWnpzeWsyQWRQNDZ2Ul8xRzJzVzZ2d2FpQktUT0JvVUFiQ2xBM2RiMF9BTTIxV0V3Rw?oc=5",
+   "d": "2026-11-30",
+   "s": "gnews-gh",
+   "x": "Erectile Dysfunction Clinics Franchise: A Practical Guide for Men Seeking Reliable Care - View vTHtOffdA Comité Asesor de Vacunas de la AEP",
    "c": "Industry"
   },
   {
@@ -198,6 +206,14 @@ window.FEED_ART={
    "d": "2026-11-27",
    "s": "gnews-a",
    "x": "Certified-PepMex Brings U.S.-Manufactured Research Peptides to Mexico The Daily Tribune News",
+   "c": "Industry"
+  },
+  {
+   "t": "UK Peptides Publishes 31 Batch-Specific Lab Certificates for Its Research Peptides - www.hastingsstargazette.com",
+   "l": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNRnhBdWlrS000UDNuazM0RmFUaTR3TkEya3lacjFCUjhKSkR5a2EySU0xcEJaZ0dhTjQ0NmxjaFZXTnl1NWsxcExkcWNlYmJvT2ZnWng2OTFXSUNhWkZMRDYwYVVac05kaVBCQU5GdTFLOVAyT0RoVlpJMTktbHB2NXB5bkFfVUlvQXBFdkVZUFQwenlyZXhVOGFhSEx3MFc1a3dMaWllTklTRl9BTV9ROTNDMXVPblRYcG5zVEVDTzgxTnZ0NUF6Ty03V1hwMkUyQW5Kd1A4V0tDVXhMM2lfRmVCNlAydFNoNTJQMDFRbEg3NG1xSnZmR3RHZHJJazRzYVVlbEdRZEhIekVMQW1LQVgxcHhKWUJZNkdmRktNeEpHMV9lY2c?oc=5",
+   "d": "2026-11-27",
+   "s": "gnews-a",
+   "x": "UK Peptides Publishes 31 Batch-Specific Lab Certificates for Its Research Peptides www.hastingsstargazette.com",
    "c": "Industry"
   },
   {
@@ -385,6 +401,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Black Friday Early Access: Kylo Peptides Opens Its BOGO Peptide Sale to Members on Nov. 26 - The Manila Times",
+   "l": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWTNxY0NDWjBVNEhkRHNGNmxhLThCUHNBaUpHV1FENGtwYmJPc2tHZEdyZ0pud2ZZc2JnRGo5SjYxVTBxOXExcmRNYVBsdWU3NVZ6T0pXSmlZNC1zTzFrdUdhN0poeURyWjYyckZIMUhJSzd6d2hkRVFNbVJydE0yaFk1WUVPSmFVMDFxMDZFRWFCMmJKamNIRFpwc2w1RWZwYnhUcWo1ZGpTMFM5TW5fb0xRdzFqdWtNOEVEMGhzdW5iS2xLbmhhZDI5RGtPOFFJQU5ycWZrcE9lOUJuSmxmLWNNd2E4N20tSjVWZHVuaTNjTHJz0gH6AUFVX3lxTE5XNmhoS1prQ1lnZkhGR3VDdUpfbUJiUC1oSlk5Skh5VGdTOHp4aTZwbVo4WGZPc2l2anhneHRPdWRPNjFLSXBIM3p2NWw5SzZYUGtleUVrQmgzbklKLUp1cnNOeFAyUHJ1LU9ueWpUNDFQanlEQzJqRUJWdzdWSjdCZVI2NVQtT0w2Q3FFRTBwM2ZUQzBMMzFkY0JJZTRWLWNiQmtabC1PVFQ2V1hvNkZxdmhrcnZPdjZqUldkUGxEeGVIMkVfSUtLNmNRRUxBUm15UDdPN2xsREJmdmh2ZkFteHV4TlJMOEcxNTFEYjZmMGxqemdtTUNpQlE?oc=5",
+   "d": "2026-11-25",
+   "s": "gnews-a",
+   "x": "Black Friday Early Access: Kylo Peptides Opens Its BOGO Peptide Sale to Members on Nov. 26 The Manila Times",
+   "c": "Industry"
+  },
+  {
    "t": "Health Canada seizes peptides from Toronto shop, warns of health risks of unregulated market - CBC",
    "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjhMUXpjaUp4OWRSMGZVM0RKLXpYLUFyM0tseFZEZnFrU3o2THJ2SDZJVGRFcWxSUU1QYWJoeGdTWVVVYko2R0RXQTh3UGtGOU1QYjRIMmlmYXdXQUhrbTU2c2FlbmdteWNVNEFBczVfNU9NTE9lX3EyNGd1bWZ4UGFLaXQ?oc=5",
    "d": "2026-11-24",
@@ -449,14 +473,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Eli Lilly Shares Rise Following Retatrutide Clinical Results : 기업주식정보 : JKN - 재경일보",
-   "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zNkdiLXplV25LTUxWbEYxOWFRYUlKdWViUnllMk1VUUQ0blU4cmdLeHlZVmM1cXFpcTJuQnJZYzBTMF9sX3k5S1l4WW8wMEo4TmpNSDhOQkhFWHhHOWJXb3Zn?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "Eli Lilly Shares Rise Following Retatrutide Clinical Results : 기업주식정보 : JKN 재경일보",
-   "c": "Industry"
-  },
-  {
    "t": "STAT+: Alaskan hospitals use AI to improve stroke care, peptides go mainstream, and RSNA 2026",
    "l": "https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/?utm_campaign=rss",
    "d": "2026-11-24",
@@ -470,14 +486,6 @@ window.FEED_ART={
    "d": "2026-11-24",
    "s": "gnews-gh",
    "x": "Supplement brands look to physician-led clinics as personalized medicine expands NutraIngredients.com",
-   "c": "Industry"
-  },
-  {
-   "t": "8 things patients should know about peptides - American Medical Association | AMA",
-   "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlZBbWFHQkxSSk1uRlFIWEpMU0tzSHl3Y3Y3aWxCTk9UcEVWWVp1dXRNa3dKS2R2MXltUktGeXBXQVFyQnJVSkN0Ylg4Y05uT3RYc1pDWVZkTWUzWDBHYTlQX0JJTmdmbFE1N0laNnJVSDB5Z25CYWVTZlFpUmY3ZlQ2akZCT0Zsa2lEVi1oQkNPekJQeS0xVnpEZUl6djFhMThlMV93?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "8 things patients should know about peptides American Medical Association | AMA",
    "c": "Industry"
   },
   {
@@ -1013,14 +1021,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Curr Issues Mol Biol · Kaltsas A, Markou E, Symeonidis A, Dung M, Hoang N, Hung T, Morizane S, Sofikitis N, Zachariou A, Dimitriadis F.",
    "c": "Research"
-  },
-  {
-   "t": "Pharmacist Clinics Raise Heart Failure Therapy Rates to 95% - Medscape",
-   "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORXBrNW5JU2VSWDBmRXV3a1ZNZjBDSS1USHB1RUJPb2FhRGtINHVZdXEtVEVjdFFzcTctVHgwMWlBX1F2QkZnTG9sRWFUbkNOOUlRVHVfYnoyR2NtWlpfQ080Q1luUk9LWUI4VlBVamNRc1AtY1EtQ0FWWFN2cm1TNzdEVTgzRkxOY0VpbXlxTWFGQmNxNnVaUFB3SVJvelVXbVBoYWxnM0c?oc=5",
-   "d": "2026-10-30",
-   "s": "gnews-gh",
-   "x": "Pharmacist Clinics Raise Heart Failure Therapy Rates to 95% Medscape",
-   "c": "Industry"
   },
   {
    "t": "Mitochondrial dysfunction in metabolic dysfunction-associated steatotic liver disease: Mechanistic insights and therapeutic horizons (Review).",
