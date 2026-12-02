@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-01T02:29Z",
+ "generated": "2026-12-02T02:56Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
-   "new": 63,
-   "seen": 89,
-   "lastOk": "2026-12-01T02:29Z"
+   "new": 99,
+   "seen": 121,
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "epmc",
@@ -19,12 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-01T02:29Z",
-   "ok": false,
-   "error": "The read operation timed out",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-11-29T20:40Z"
+   "checked": "2026-12-02T02:56Z",
+   "ok": true,
+   "new": 31,
+   "seen": 45,
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "gnews-gh",
@@ -56,14 +55,86 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
-   "new": 1,
-   "seen": 7,
-   "lastOk": "2026-12-01T02:29Z"
+   "new": 2,
+   "seen": 4,
+   "lastOk": "2026-12-02T02:56Z"
   }
  ],
  "items": [
+  {
+   "t": "Detection and Excretion Profile of Retatrutide in Human Plasma and Urine by LC-HRMS: Implications for Antidoping Analysis.",
+   "l": "https://doi.org/10.1002/rcm.70179",
+   "d": "2026-12-01",
+   "s": "epmc",
+   "x": "Rapid Commun Mass Spectrom · Carneiro GRA, da Costa Nunes IK, Dos Santos Cardoso GR, Dos Santos PF, Padilha MC, Nogueira FCS, Pereira HMG.",
+   "c": "Research"
+  },
+  {
+   "t": "Microglial Labeling in Mouse Spinal Cord Injury: A Review of Timing, Efficacy, and Specificity.",
+   "l": "https://doi.org/10.1002/glia.70240",
+   "d": "2026-12-01",
+   "s": "epmc",
+   "x": "Glia · Colbert R, Di Stefano J, Dooley D.",
+   "c": "Research"
+  },
+  {
+   "t": "Semaglutide-Induced Weight Loss Does Not Impair Muscle Function and Improves Endurance Running Capacity in Obese Mice.",
+   "l": "https://doi.org/10.1002/jcsm.70427",
+   "d": "2026-12-01",
+   "s": "epmc",
+   "x": "J Cachexia Sarcopenia Muscle · Minderis P, Cesanelli L, Sviderskis M, Venckunas T, Gray SR, Ratkevicius A.",
+   "c": "Research"
+  },
+  {
+   "t": "Reduction in T-Cell Mitochondrial Respiratory Capacity After Reaching a Weight Loss Plateau.",
+   "l": "https://doi.org/10.2337/db26-0304",
+   "d": "2026-12-01",
+   "s": "epmc",
+   "x": "Diabetes · Valencia AP, Brandao AF, Melhorn SJ, De Leon MRB, Marcinek DJ, Schur EA.",
+   "c": "Research"
+  },
+  {
+   "t": "Toronto Shop Called 'Not Peptides' Has Actual Peptides Seized by Health Canada - Fashion Times UK",
+   "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVm5yVE5pVXpPSkxGbFNYbHk0YkpuRjFnSEVITkxEVS0wWEtDakhtd0xPa2M4aTdWeW5QQ3RKRFF0WlRxLUFFQ0tsTXRieE1tckJIRnlac2g3R0xETFlNX0R4ZF81VHVBRERFc1lWbTVKQjRnYmJhdFg2SFNiRFpoZ0RVRXdXajU1N0xjR3hrMTVVWmc?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-a",
+   "x": "Toronto Shop Called 'Not Peptides' Has Actual Peptides Seized by Health Canada Fashion Times UK",
+   "c": "Industry"
+  },
+  {
+   "t": "BPC-157 in the UK: What Researchers Should Know Before Buying - The Hype Magazine",
+   "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS21WbFdYOEF1cC1XVTFzRm9UYW01b0xCbVFIdlJSd3Iwd3cza1Ezc2xuQ2RudkE0R0s1cFBmcjVoS3JRakd0RTY3bFRzNnFGNHBCazNCWHFDcUhBdnJMalB5UE9helpFQWlYSjRqTmdPN1ZxMjhUbktzbVhhTmV3MDFlaWtrTG1HbjVYZlp2T0lfaWZ5dWxjd1YyeHJjdk9hLTEtM2I5NA?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-a",
+   "x": "BPC-157 in the UK: What Researchers Should Know Before Buying The Hype Magazine",
+   "c": "Industry"
+  },
+  {
+   "t": "The Problem With Research Peptides in Men’s Wellness - Men's Fitness",
+   "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0xneUk0WjFPNE9pTk9OY2tua0Z0WExyMXlZTW1hLVFPUVpSODNObUF3SmF5YWFpRmJpb3BoeHN2ajYwZ2RsTzUyTGx0QVhsaEpoRHF1UUtleVZnNmpmaERnRWF0Yk5YNmlsT3dlYWlrZ3BndnNYU1VDNVJEZjJiWG1BN2xOb09GaWZzWF8zTWVBZw?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-a",
+   "x": "The Problem With Research Peptides in Men’s Wellness Men's Fitness",
+   "c": "Industry"
+  },
+  {
+   "t": "OpenLoop Names Dr. Melissa Loseke Senior Director of Longevity and New Programs - The Detroit News",
+   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQjRlZ2pWTnNoNFhoZWh3YzJvMWJoNS1GelZ5UUFTYU9TY0ZYSHdFcFFBR1RodnRyWEIyQnhXZWdqRVl6eEFESk9WdFh1VTBiWFRqNE5wRHNrSkdvVk40bklCdWNjS0ZwZUd4clZSVDJveTB3cXJTbjdMUXNPQnU5SzAtcE5rRjRJLW95QlN0d29VV1ppUXY3WF9maGQzNm1yWTFvaVBEaE9pb05uWllUcU5WVXJlczFlZWZPb0JjVFpyWUp6WTVDMFNSRjEyazg?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-gh",
+   "x": "OpenLoop Names Dr. Melissa Loseke Senior Director of Longevity and New Programs The Detroit News",
+   "c": "Industry"
+  },
+  {
+   "t": "Longevity Clinics Market Size, Share & Trends Report, 2035 - Grand View Research",
+   "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamdXWWhjaEFLemVwSVlJeW03NWxvaDZPTmsxYXpST1hSeVNHcklOelVUMnd2N1ViemxzMWdsYlZITEYyd21jVkptMll5aU1ZaGlwY1hoS1pLcUk3c3FtRTJaM2JIVThwekhEMVg5RDRkOXRFOE96Zk9iR0czNWhWb3dMV3UxUm80eTNB?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-gh",
+   "x": "Longevity Clinics Market Size, Share & Trends Report, 2035 Grand View Research",
+   "c": "Industry"
+  },
   {
    "t": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and…",
    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEN2X1RNbzI1RE10QzVhb1VUaU80VUlDdFhvZjFWOXpqeW1GVVcxb05HdUtiM2ZIaVZDNGZJTDBBR2c2UUFTNS1pLUN2cWNLcl9BaGNXQ05CcUtPYTNrV0dOdE9mc2dZLW1wV05UNVQ5TUN1dklQTGNITHFqZEp3Zkl4OU5tdld2ak1lRUlIaVJOQ3RSUldCOW5SZVl1d0NHcnltNkwtY1loLWhMVFJ3?oc=5",
@@ -79,38 +150,6 @@ window.FEED_ART={
    "s": "gnews-gh",
    "x": "Erectile Dysfunction Clinics Franchise: A Practical Guide for Men Seeking Reliable Care - View vTHtOffdA Comité Asesor de Vacunas de la AEP",
    "c": "Industry"
-  },
-  {
-   "t": "Detection and Excretion Profile of Retatrutide in Human Plasma and Urine by LC-HRMS: Implications for Antidoping Analysis.",
-   "l": "https://doi.org/10.1002/rcm.70179",
-   "d": "2026-11-29",
-   "s": "epmc",
-   "x": "Rapid Commun Mass Spectrom · Carneiro GRA, da Costa Nunes IK, Dos Santos Cardoso GR, Dos Santos PF, Padilha MC, Nogueira FCS, Pereira HMG.",
-   "c": "Research"
-  },
-  {
-   "t": "Microglial Labeling in Mouse Spinal Cord Injury: A Review of Timing, Efficacy, and Specificity.",
-   "l": "https://doi.org/10.1002/glia.70240",
-   "d": "2026-11-29",
-   "s": "epmc",
-   "x": "Glia · Colbert R, Di Stefano J, Dooley D.",
-   "c": "Research"
-  },
-  {
-   "t": "Semaglutide-Induced Weight Loss Does Not Impair Muscle Function and Improves Endurance Running Capacity in Obese Mice.",
-   "l": "https://doi.org/10.1002/jcsm.70427",
-   "d": "2026-11-29",
-   "s": "epmc",
-   "x": "J Cachexia Sarcopenia Muscle · Minderis P, Cesanelli L, Sviderskis M, Venckunas T, Gray SR, Ratkevicius A.",
-   "c": "Research"
-  },
-  {
-   "t": "Reduction in T-Cell Mitochondrial Respiratory Capacity After Reaching a Weight Loss Plateau.",
-   "l": "https://doi.org/10.2337/db26-0304",
-   "d": "2026-11-29",
-   "s": "epmc",
-   "x": "Diabetes · Valencia AP, Brandao AF, Melhorn SJ, De Leon MRB, Marcinek DJ, Schur EA.",
-   "c": "Research"
   },
   {
    "t": "Is my compounded semaglutide or tirzepatide recalled? Greenwich Rx recalls 261 lots of injectables - Nacionale",
@@ -446,30 +485,6 @@ window.FEED_ART={
    "d": "2026-11-24",
    "s": "gnews-a",
    "x": "Retatrutide reduced apnea–hypopnea index and body weight in adults with obesity without diabetes: TRIUMPH-1 2 Minute Medicine",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide: how effective is it for weight loss? - British Heart Foundation",
-   "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUGRSZ1VzNDE3T0JTSkZEX2ZxUG5uMkdGQ004d0c4cEZmN3BTck4wZXNONzVjOVJBblBSc3NDREZTb0NucHRNVHU2R0VPNFAyQjBsX3hORlF3WVlBc3UzV0Nmb0twT1kyRTJuS3hnM0REMzV3blBfd1F1NEwyWWxQVjNGSmg3bDhySkcwTDdxSVQyaU0zOFY4aUVzaHlZTEJ4SWpmNw?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "Retatrutide: how effective is it for weight loss? British Heart Foundation",
-   "c": "Industry"
-  },
-  {
-   "t": "Forget Zepbound: Lilly's Retatrutide Just Cut Sleep Apnea Severity by Up to 60% - Yahoo Finance",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRDVpRXNkdFAzZFpFZVRUaWNRN01pMjA5SUFJVnhDRm50Rm1BczhHZjdMb0FJQWxyUlQ2c24taEIxMnJCSF9yRFJNVjBBWnRzUHdzbEk1czhuVUpaNWFyU0NwZU9NQ3FJZkdIMzRfR19HQ2ZBdUYyQzhJSFJmcG5OdTN2R0NkT0oxdFdwSy10bWJSWmRjWFlpR3FidzZOZjhQY1E?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "Forget Zepbound: Lilly's Retatrutide Just Cut Sleep Apnea Severity by Up to 60% Yahoo Finance",
-   "c": "Industry"
-  },
-  {
-   "t": "Forget Zepbound: Lilly's Retatrutide Just Cut Sleep Apnea Severity by Up to 60% - The Motley Fool",
-   "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQVBJc0lON0kwbFVialB5MW55RVpmV0VVYUdzZGtNUDJRa0thODQzU3ZUS3hBRWh0SDNvbjRFY3hNRmxQUWJUWXh4NGFnRGJFdU1IeERFMFpmd2pHM2hKclRKVUt3d0tuaFhEM05FRVRvN2ZKWngzaUhrUkJMbWk4UjFNSVFuejBVYno2eGZTZXJlaHl1OWFoeFJQNG9ZSW9Ib1NTM2Q5cE1GQmhKTzBWRjZCOXBNWlZFTEZV?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "Forget Zepbound: Lilly's Retatrutide Just Cut Sleep Apnea Severity by Up to 60% The Motley Fool",
    "c": "Industry"
   },
   {
@@ -958,22 +973,6 @@ window.FEED_ART={
    "d": "2026-11-02",
    "s": "gnews-gh",
    "x": "Peptide therapy for healing and longevity: What the new US policy means for India The Indian Express",
-   "c": "Industry"
-  },
-  {
-   "t": "Clinic-Delivered Psoriatic Arthritis Biologic: Sun Pharma Expands ILUMYA's U.S. Label - Trend Hunter",
-   "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaGI5LXVTeHJ4SVM4STJULTdNNzhDeG9QNlhFa3ZEQVdTMUh2eFdtMHF0cldYMlNCcTJONGt4TlpaVWUtUlVud2xNZTNOVDl1N0E3Y1VMaUdnR3FRTTQ0YnE2Qng3LVZKWERzam1rdzZQSFF5dHl0QXhJelR3LWZ2QWhxc3hicVk?oc=5",
-   "d": "2026-11-02",
-   "s": "gnews-gh",
-   "x": "Clinic-Delivered Psoriatic Arthritis Biologic: Sun Pharma Expands ILUMYA's U.S. Label Trend Hunter",
-   "c": "Industry"
-  },
-  {
-   "t": "Ageless Health - WILMA magazine",
-   "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aRWxhX1RXOXJjZEFnQVFwWHRmT2xvOFFiVk83enB0aDhtTkhLd3lmMldWdVIwcUJUUlJMLWhwQlNINDFrSHZBM05OblF6dFpaQ3c?oc=5",
-   "d": "2026-11-02",
-   "s": "gnews-gh",
-   "x": "Ageless Health WILMA magazine",
    "c": "Industry"
   },
   {

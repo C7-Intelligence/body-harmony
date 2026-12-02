@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-01T02:29Z",
+ "generated": "2026-12-02T02:56Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
-   "new": 0,
-   "seen": 1,
-   "lastOk": "2026-12-01T02:29Z"
+   "new": 1,
+   "seen": 3,
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 2,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "fierce",
@@ -67,11 +67,11 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-01T02:29Z"
+   "new": 1,
+   "seen": 1,
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "gnews",
@@ -79,11 +79,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
-   "new": 166,
-   "seen": 193,
-   "lastOk": "2026-12-01T02:29Z"
+   "new": 113,
+   "seen": 138,
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "fda-recalls",
@@ -91,11 +91,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "fda-consumer",
@@ -103,7 +103,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -115,11 +115,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "fr-hhs",
@@ -127,11 +127,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "doj",
@@ -139,11 +139,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "usada",
@@ -151,11 +151,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "mhra",
@@ -163,11 +163,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "gnews-state",
@@ -175,11 +175,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
-   "new": 0,
-   "seen": 10,
-   "lastOk": "2026-12-01T02:29Z"
+   "new": 2,
+   "seen": 11,
+   "lastOk": "2026-12-02T02:56Z"
   },
   {
    "id": "gnews-anab",
@@ -187,20 +187,60 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-01T02:29Z",
+   "checked": "2026-12-02T02:56Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-01T02:29Z"
+   "lastOk": "2026-12-02T02:56Z"
   }
  ],
  "items": [
+  {
+   "t": "",
+   "l": "https://www.fiercepharma.com/manufacturing/failed-dissolution-issues-earn-alkem-fda-warning-letter-rebuke",
+   "d": "2026-12-02",
+   "s": "fierce",
+   "x": "In the wake of recall issues last year linked to failed dissolution of tablets, Alkem Laboratories earned a rebuke from the FDA in the form of a warning letter.",
+   "c": "Industry"
+  },
+  {
+   "t": "Registered Outsourcing Facilities",
+   "l": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
+   "d": "2026-12-01",
+   "s": "fda-drugs",
+   "x": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified…",
+   "c": "Regulation"
+  },
+  {
+   "t": "Illuminate Labs, Inc. - 692688 - 03/18/0026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/illuminate-labs-inc-692688-03180026",
+   "d": "2026-12-01",
+   "s": "fda-drugs",
+   "x": "New Drug/Misbranded",
+   "c": "Regulation"
+  },
+  {
+   "t": "RFK Jr. Cleared 6 Unproven Peptides for Pharmacies. Your Insurance Didn’t Get the Memo - Money Talks News",
+   "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUVzdUZJZ3h6WjZkdUJDbE5meXRkdFlPeUE2YUlVbGgxV3VkN1VSN28xVUVwWTVtTi1LZVZqbXZSU2t1MFJSbXdveHlSNnZsdDR5eHNMM3pHcDJnRXBib3JVODZHMkdGYzZ5WDRZdkF5a0IzeGIzVUszVXdHNTI4SUVZbDhKVjRoQUhMXzYtWXFyd3NTMDdyRjJJdzBqT0wxMDh2anQxRE44VGNNeDVfSU9jYw?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-state",
+   "x": "RFK Jr. Cleared 6 Unproven Peptides for Pharmacies. Your Insurance Didn’t Get the Memo Money Talks News",
+   "c": "Regulation"
+  },
   {
    "t": "Counterfeit Versions of Eye Drops Found in Several States",
    "l": "http://www.fda.gov/drugs/counterfeit-medicine/counterfeit-versions-eye-drops-found-several-states",
    "d": "2026-11-30",
    "s": "fda-drugs",
    "x": "Counterfeit versions of over-the-counter eye drops have been found in Florida and Georgia in stores serving primarily Spanish-speaking customers. These products also may be in Louisiana, Mississippi, North Carolina and potentially other states.",
+   "c": "Regulation"
+  },
+  {
+   "t": "November 30, 2026: Guilty plea for selling “research use only” weight loss drugs as medicines - Partnership for Safe Medicines",
+   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzX0JUNEJTLWNoTmhELTdESDgwMmtBd3h0bVpSbUFMTVdGcWd0WnA1bWV2TjgwdlNvSXdkaVlRZUpXQ1ZzVnlndy14bG1SVkw5SEZfU0dvbzhJbG4tNmE3b2J5MTFMcUlhSS0w?oc=5",
+   "d": "2026-11-30",
+   "s": "gnews-state",
+   "x": "November 30, 2026: Guilty plea for selling “research use only” weight loss drugs as medicines Partnership for Safe Medicines",
    "c": "Regulation"
   },
   {
@@ -260,14 +300,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
-   "c": "Industry"
-  },
-  {
    "t": "Not So Fast: Kentucky Holds The Line On Peptide Compounding - JD Supra",
    "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQXNRLTJuUmhKN09jcEJ2SVAwMV9vaEhsRnNrM3pjS3VJUUMweXNDb0dLWmlWZXpPVWNLbmxGQ3hnWGU0dmFldDdWUGRKejl3MEZrNGtUVGdDbWpSUGdrNmVqZzFqcTBJTjAwS0FmaGhFMk9CaFZ1eW5ENi0xUk1qZjVBd3Qtbnlx?oc=5",
    "d": "2026-11-24",
@@ -289,14 +321,6 @@ window.FEED={
    "d": "2026-11-24",
    "s": "fda-drugs",
    "x": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
-   "c": "Regulation"
-  },
-  {
-   "t": "Registered Outsourcing Facilities",
-   "l": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-   "d": "2026-11-24",
-   "s": "fda-drugs",
-   "x": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified…",
    "c": "Regulation"
   },
   {
@@ -399,9 +423,9 @@ window.FEED={
    "t": "Peptide market poised to explode with new Hims and Noom launches - STAT",
    "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOG9MNnp0dzVHOGh6WFV1clhhaXlxTGpKZllpUTN4TUNma2duQTZMNVc4TWZKd2xGZkxfN0dQdHlQSEFicjFDTl9PV21VWXRPTm5RY1FmbEFXNmNTRXZXbFJGT1FsR3J4X2JpRUlHdFdVZVYwYkFGY1Q1UVM0WHJncWczSDNtcWhTeV9BMzI0RExTRUtFb2FVdmJSank0X2FnaGc?oc=5",
    "d": "2026-11-19",
-   "s": "gnews-state",
+   "s": "gnews",
    "x": "Peptide market poised to explode with new Hims and Noom launches STAT",
-   "c": "Regulation"
+   "c": "Industry"
   },
   {
    "t": "Two people from Metairie, others indicted in alleged steroid distribution conspiracy - WGNO",
