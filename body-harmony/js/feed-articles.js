@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-02T02:56Z",
+ "generated": "2026-12-03T07:44Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-02T02:56Z",
+   "checked": "2026-12-03T07:44Z",
    "ok": true,
-   "new": 99,
-   "seen": 121,
-   "lastOk": "2026-12-02T02:56Z"
+   "new": 43,
+   "seen": 59,
+   "lastOk": "2026-12-03T07:44Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-02T02:56Z",
+   "checked": "2026-12-03T07:44Z",
    "ok": true,
-   "new": 31,
+   "new": 34,
    "seen": 45,
-   "lastOk": "2026-12-02T02:56Z"
+   "lastOk": "2026-12-03T07:44Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-02T02:56Z",
+   "checked": "2026-12-03T07:44Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-02T02:56Z"
+   "lastOk": "2026-12-03T07:44Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-02T02:56Z",
+   "checked": "2026-12-03T07:44Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-02T02:56Z"
+   "lastOk": "2026-12-03T07:44Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +55,46 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-02T02:56Z",
+   "checked": "2026-12-03T07:44Z",
    "ok": true,
-   "new": 2,
-   "seen": 4,
-   "lastOk": "2026-12-02T02:56Z"
+   "new": 3,
+   "seen": 9,
+   "lastOk": "2026-12-03T07:44Z"
   }
  ],
  "items": [
+  {
+   "t": "8 Retatrutide Side Effects You Should Know About - GoodRx",
+   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5",
+   "d": "2026-12-02",
+   "s": "gnews-a",
+   "x": "8 Retatrutide Side Effects You Should Know About GoodRx",
+   "c": "Industry"
+  },
+  {
+   "t": "New 'natural Ozempic' peptide helps shed a tenth of body weight in weeks - with fewer side effects - Daily Mail",
+   "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOODdFTTdDTjRLcmRaM0pUTjNqSTBWM2R3WEdUaGJLSVpaeHRBNWtvMGtkLXlYNmdSTHJlNExldk9jbXR4N1plRGxRbE9aMm1qUjMyNmZVSXVtVUswMUZfdl9KRWljVFFwVndYNi1hdzBYbnBFYm9mTl9MLXBWQmp2Vk1sSTMyRkdSdFlsZA?oc=5",
+   "d": "2026-12-02",
+   "s": "gnews-a",
+   "x": "New 'natural Ozempic' peptide helps shed a tenth of body weight in weeks - with fewer side effects Daily Mail",
+   "c": "Industry"
+  },
+  {
+   "t": "The big problem with doing your own peptide research - The Verge",
+   "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT29jTFZpTVRfdGZQZGlOU0NhTkJveUJ6SDJkZk5qemkxNVRJWVBXREZPR01BTlc2ZnhYUTg5MzdlWmJuX1E1aHhTWlBGTWRpSzdHQ0c2ZGNReGk2NHQ4YVVKLVlQc3M0eFlIOWdId3Z3eVN4dnlxcF83cW9yaERpUlJwQk8?oc=5",
+   "d": "2026-12-02",
+   "s": "gnews-a",
+   "x": "The big problem with doing your own peptide research The Verge",
+   "c": "Industry"
+  },
+  {
+   "t": "Are peptide therapies worth the hype? St. Louis doctors weigh in - St. Louis Magazine",
+   "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aWXIyTFUwVmo5SXRwQVR6RW9jWmxsd1E1WjlNVk5lM0YzZ0dYdlhuZlFWYUxRcWpuclZDU3F5UnlJbVNKUGQyd0tsdlhJZV93?oc=5",
+   "d": "2026-12-02",
+   "s": "gnews-gh",
+   "x": "Are peptide therapies worth the hype? St. Louis doctors weigh in St. Louis Magazine",
+   "c": "Industry"
+  },
   {
    "t": "Detection and Excretion Profile of Retatrutide in Human Plasma and Urine by LC-HRMS: Implications for Antidoping Analysis.",
    "l": "https://doi.org/10.1002/rcm.70179",
@@ -133,6 +165,38 @@ window.FEED_ART={
    "d": "2026-12-01",
    "s": "gnews-gh",
    "x": "Longevity Clinics Market Size, Share & Trends Report, 2035 Grand View Research",
+   "c": "Industry"
+  },
+  {
+   "t": "RFK Jr. Cleared 6 Unproven Peptides for Pharmacies. Your Insurance Didn’t Get the Memo - Money Talks News",
+   "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUVzdUZJZ3h6WjZkdUJDbE5meXRkdFlPeUE2YUlVbGgxV3VkN1VSN28xVUVwWTVtTi1LZVZqbXZSU2t1MFJSbXdveHlSNnZsdDR5eHNMM3pHcDJnRXBib3JVODZHMkdGYzZ5WDRZdkF5a0IzeGIzVUszVXdHNTI4SUVZbDhKVjRoQUhMXzYtWXFyd3NTMDdyRjJJdzBqT0wxMDh2anQxRE44VGNNeDVfSU9jYw?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-a",
+   "x": "RFK Jr. Cleared 6 Unproven Peptides for Pharmacies. Your Insurance Didn’t Get the Memo Money Talks News",
+   "c": "Industry"
+  },
+  {
+   "t": "Chinese counterfeit medicines are flooding the European market - Follow the Money - Platform for investigative journalism",
+   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY1dPY0JSRmpHVFY0QldqN1JXQlh2Q0FRUDZOMjBNQmtYVXRvSktVNzY1REpBY2g2czQ5Z200dnRqWVYwSWI2MGs3M2tsYVdNd0ViQnpzTmJoazczRkt6dDVTcWpxWF9Jc1d2N29yTFkxZkxRSnBTNzEwbkw5T2xrNHlTeVhIc3pvSkE?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-a",
+   "x": "Chinese counterfeit medicines are flooding the European market Follow the Money - Platform for investigative journalism",
+   "c": "Industry"
+  },
+  {
+   "t": "Oral Peptide Approvals and Specialty Drug Demand Drive 6.9% - openPR.com",
+   "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYkxVcElKQUp6ZXRNaTQtSVpnbXdSX0xYNGppanZsenZOU2RaV2NhR2htRzg3WVBfZGpxeDBTc2tvZFU5cDNCZ2QxMGJyNXg1a0x1bFVYMlgtRWIwS0g0bWtSNUF0SFpZLU54bXVTUGM3Z2VzR2I1VG1CSkVLUVR3SG1CVW0xYUIwcGo0RTl2YVprcWxKV21Zbkx3?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-gh",
+   "x": "Oral Peptide Approvals and Specialty Drug Demand Drive 6.9% openPR.com",
+   "c": "Industry"
+  },
+  {
+   "t": "From Treating Illness to Tracking Health: How Clinic Living Plus Is Rethinking Healthcare - SugerMint",
+   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qY1ZIU1lQN3poSzctWVJoUnNndlE2aTdYVTkxYVB3SGpIX1U5Rlp3M0RIdDdtM1M5RUpEcXprTVZOSmZYTWxmb25XZzFtVmpXSC1MZ1FPaHI4MVg3ZnBSUXJQblQwVzVEQl9pS2ZXbjlRbllyWnJzNHN3?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-gh",
+   "x": "From Treating Illness to Tracking Health: How Clinic Living Plus Is Rethinking Healthcare SugerMint",
    "c": "Industry"
   },
   {
@@ -256,6 +320,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Certified-PepMex Brings U.S.-Manufactured Research Peptides to Mexico - openPR.com",
+   "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOUh0eHJIU1lCdWxUNnpKY3BuaV91OHB6enFOaGJxNF9SWmNnSl9QYXpHUWJtaXRYNTYwbzJ2Qm9pNkVlalA0d2RRSk12WUp6U01xdWs4UjNkWEozaE9scGQ5VWxqaHltNzdZaW1aUkQyLWVjYUtoNWNFc0VIdXZQUVQ4ZVhKV2pGUDh3VnJaRTZLM1JNM19QdDVB?oc=5",
+   "d": "2026-11-27",
+   "s": "gnews-a",
+   "x": "Certified-PepMex Brings U.S.-Manufactured Research Peptides to Mexico openPR.com",
+   "c": "Industry"
+  },
+  {
    "t": "BPC-157 Prices in the UK: What a Fair Price per mg Looks Like - theflaremagazine.co.uk",
    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZVpKem02bnNYcnd1WE5QRWpUeUxLOGRWaUdKN2xVUmIxQlFuemVwM2pWWVNDTktIT282U2hIZ2RzMWk3UC04Ql9jRi1SVFFpSFBhZVBaN1VQcnpVRURIWkZHaGk0aERkT2lCcklRYXlBSE40QS1YOVJtc3p1NVVFWHpfNGJDTjB2Vk5NbU83NVlVOTdmbFpR?oc=5",
    "d": "2026-11-26",
@@ -341,14 +413,6 @@ window.FEED_ART={
    "d": "2026-11-25",
    "s": "gnews-a",
    "x": "Peptide Black Friday Sale 2026: Kylo Peptides Announces Buy One, Get One Free on Research Peptides The Manila Times",
-   "c": "Industry"
-  },
-  {
-   "t": "8 Retatrutide Side Effects You Should Know About - GoodRx",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "8 Retatrutide Side Effects You Should Know About GoodRx",
    "c": "Industry"
   },
   {
@@ -448,46 +512,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Health Canada seizes peptides from Toronto shop, warns of health risks of unregulated market - CBC",
-   "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjhMUXpjaUp4OWRSMGZVM0RKLXpYLUFyM0tseFZEZnFrU3o2THJ2SDZJVGRFcWxSUU1QYWJoeGdTWVVVYko2R0RXQTh3UGtGOU1QYjRIMmlmYXdXQUhrbTU2c2FlbmdteWNVNEFBczVfNU9NTE9lX3EyNGd1bWZ4UGFLaXQ?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "Health Canada seizes peptides from Toronto shop, warns of health risks of unregulated market CBC",
-   "c": "Industry"
-  },
-  {
-   "t": "Why Health Canada seized 'unauthorized injectable peptides' from Toronto shop - Yahoo News Canada",
-   "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMWlyY2pXWTBheEVZamFsZXgzMTN0RVE1WU5vZjVEdVJQX0lEY0pRYWFsNUFOS3VINHlPZlJJeUg5NWxmMElYMHBwMUFESTRyT09HamlkcjBXd2JuZm1uczdfZHVvRDVzazkxdko0RHZkdlp2UGt3Wm5VYWVxZVl1OFUzNEs?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "Why Health Canada seized 'unauthorized injectable peptides' from Toronto shop Yahoo News Canada",
-   "c": "Industry"
-  },
-  {
-   "t": "Hyderabad Decoy Buy Exposes Online Sale of Unapproved Retatrutide Injections - Hyderabad Mail",
-   "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOHNnUkJzekUwejdiNGZWcVVzWGMzS2pDUVBrTVdzWUdad1hsZVZFbU9jSGNLT3VyNFpjODBiYzJldWdQLTZEWVUweTlXUEEwOFk2dEdJNDFXRUFWcDZDSWp3SFBlWG9vTTdKS2hDZkhHQnhaRjBkZzhzZlVXVnFXcVBIZmgzVnNzSUdyMDRYMVU?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "Hyderabad Decoy Buy Exposes Online Sale of Unapproved Retatrutide Injections Hyderabad Mail",
-   "c": "Industry"
-  },
-  {
-   "t": "A Queen West peptides seller had its products seized by Health Canada - Toronto Life",
-   "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd2d3aThYU1hCNUJlS1p0NXZmQmFvUkpzTG1zY2phS1NtWU9HcXNBQnFVUXRTMGhkamdNd29PM3o5dko4V3hWMENtd0FFV0hqLU9fcVVEREJuQk1kNWd2dHF6a2hxQ1Q3T1pCSE9KX1c2dThJNThtdzM0LTU1VjNLLUFjYnhTZXdlS0s0VWw1Nld6ZVFxaUJMVjNzSlVVUndn?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "A Queen West peptides seller had its products seized by Health Canada Toronto Life",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide reduced apnea–hypopnea index and body weight in adults with obesity without diabetes: TRIUMPH-1 - 2 Minute Medicine",
-   "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN3p6VVI3ekdwV2VlMnhBamhLWDJWVXA3LVYyYzlCdUlGSkFqV2dpUlM4Z0xva0JtS28weVF5UzQwTzQ0TlV0X3dlZ2Z3aW1fc2lORl9maHRKS3kzbWRxV1o3RUQzMUZWOEVacVlxOU9taE5Zd3BFUXcxRE5JckFHTU1aeWc0bDNKYTZHNzdKRFJSWmM0cUZMS1l1bG5BNms2YzdVR0xVRF9JVnJmNGdKOFdCUF95QlZtbUxzR1k1aDM2d0dXYWE5SjdpQzQ2ZTByMHF5SDFB?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-a",
-   "x": "Retatrutide reduced apnea–hypopnea index and body weight in adults with obesity without diabetes: TRIUMPH-1 2 Minute Medicine",
-   "c": "Industry"
-  },
-  {
    "t": "STAT+: Alaskan hospitals use AI to improve stroke care, peptides go mainstream, and RSNA 2026",
    "l": "https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/?utm_campaign=rss",
    "d": "2026-11-24",
@@ -544,19 +568,19 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "Blue Interactive Agency Publishes New Resource on Peptide Therapy SEO as Patient Search Trends Reshape Healthcare Marketing - Detroit Free Press",
-   "l": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPX2RVaDJKVWFoUndSaUdtLTdibEVWY0o1andLRFRCRXp1MWM3eVpDTnRrYTRNX2k5bi1sYkNWcGRmemJKbl9CNUNuWnRENmlyT0FVOC1fS21lUjk1THUyZTJWYXM0Nkhxb0ttXzlVVjFJcFlxUV9Tc3pLT3dZR2o0UkVPSDc0SG1Vd1g2MTdKem1uWkU2N1RhSGxTRnRoLWdHWllpVGt0MUU5eXRYaEk2M2ZSOF91SXdoYWpvYzNYVG56R01VV3ZXN2RYUXV1akFLNWpLZURZc1dpVzJFaUt2dVQ4QVNJOUx5eUt0eEc5bTdYVmhTMjhtb2Y3U3l6ZEV0UWJJ?oc=5",
-   "d": "2026-11-20",
-   "s": "gnews-gh",
-   "x": "Blue Interactive Agency Publishes New Resource on Peptide Therapy SEO as Patient Search Trends Reshape Healthcare Marketing Detroit Free Press",
-   "c": "Industry"
-  },
-  {
    "t": "Blue Interactive Agency Publishes New Resource on Peptide Therapy SEO as Patient Search Trends Reshape Healthcare Marketing - Milwaukee Journal Sentinel",
    "l": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONWhsWHNJRzNxVUJ3Zmt2c0NCV0xvS3QxYy11aWhianpfbklkaFdwRV9IX1dVVm1ZUmhxei05YzZwUk9RdHM2cmFMbzQ2TG15ZFdmSmFGVHE0V285dWJHRmlQUE1tOUVRVG9HSWxUWGpxTFRDbUIxSkpyU0h0Si1jaGs2N0dodlNtekdXY0JzMS01ZEExN3J5NE1zSzgycUJIc1VtU01YQVJOWDBwLUtFTkI0cUNYVzVEQ0tmUHdJWEMxZGZXZUpuRFo4YjB1WVFjRzQ5di14ZkJmamdCcE1oSE15czJpLVBQZzdWY0ZZOWFONm1oZnVhb2RvMmpYdzE5ekMtNlJXTQ?oc=5",
    "d": "2026-11-20",
    "s": "gnews-gh",
    "x": "Blue Interactive Agency Publishes New Resource on Peptide Therapy SEO as Patient Search Trends Reshape Healthcare Marketing Milwaukee Journal Sentinel",
+   "c": "Industry"
+  },
+  {
+   "t": "Blue Interactive Agency Publishes New Resource on Peptide Therapy SEO as Patient Search Trends Reshape Healthcare Marketing - Detroit Free Press",
+   "l": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPX2RVaDJKVWFoUndSaUdtLTdibEVWY0o1andLRFRCRXp1MWM3eVpDTnRrYTRNX2k5bi1sYkNWcGRmemJKbl9CNUNuWnRENmlyT0FVOC1fS21lUjk1THUyZTJWYXM0Nkhxb0ttXzlVVjFJcFlxUV9Tc3pLT3dZR2o0UkVPSDc0SG1Vd1g2MTdKem1uWkU2N1RhSGxTRnRoLWdHWllpVGt0MUU5eXRYaEk2M2ZSOF91SXdoYWpvYzNYVG56R01VV3ZXN2RYUXV1akFLNWpLZURZc1dpVzJFaUt2dVQ4QVNJOUx5eUt0eEc5bTdYVmhTMjhtb2Y3U3l6ZEV0UWJJ?oc=5",
+   "d": "2026-11-19",
+   "s": "gnews-gh",
+   "x": "Blue Interactive Agency Publishes New Resource on Peptide Therapy SEO as Patient Search Trends Reshape Healthcare Marketing Detroit Free Press",
    "c": "Industry"
   },
   {
@@ -872,22 +896,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Wholesale Oral Peptide Strips For Med Spas: Retail Partner Program Announced - FinancialContent",
-   "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV0U1LTdHMEFCNVFLN0xuWlFNanhBZlRlc1d4Nk9QUFpHTWZhanBtandJZzhiRjN3akZETlJLWkJGSEdSeGFzSGRQRHF2bldLam9XekdHU1ZoNkNPNEtXdjdoMDV6X3dqdXNPSVpFalRpUkNhckozamplNUpNQzVRcFJiZE9UdEtwUU1tdjg3MFhxWDJNRmg3ZEJ4N0hGanMwV3J3R1l3UGxubkpsV0NuNno4eXo5NXNsLUhSV0F5a1I5cm52YVBuSmtuS3g5cjNiRVp3cV9wa3c?oc=5",
-   "d": "2026-11-09",
-   "s": "gnews-gh",
-   "x": "Wholesale Oral Peptide Strips For Med Spas: Retail Partner Program Announced FinancialContent",
-   "c": "Industry"
-  },
-  {
-   "t": "Layers Skin & Hair Clinics || Hair Transplant | Best Skin Care || Hair | layer | Body | RTV - Facebook",
-   "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcElzUHU3aTlrMm5EWGhMdHBWTW1yX0hYS1dSQUY1SVlkbEE1WnR6bTNWWDBwQWl0NE92elp4VXYtN0dKSmcyb3l3YUNIanpXOG1ZRDk3WXFfVDhTWTRpYnp5V2tKMFVEa2NZQkw4bk8yb2FUdm1sVzBuZjhOVG0zYUpYekx3ZzBsR1Z5WHhHeV9hczROZFJ5cl8yRFRweUx6Yl9kUG1aWmMwRm1yYVlzOVRaV0JNVTZiMThqcUpJN2s4UWczN0c4NHNLQWpSUDQwczM3WmM4SURwdw?oc=5",
-   "d": "2026-11-09",
-   "s": "gnews-gh",
-   "x": "Layers Skin & Hair Clinics || Hair Transplant | Best Skin Care || Hair | layer | Body | RTV Facebook",
-   "c": "Industry"
-  },
-  {
    "t": "Patients Use Google to Ask Questions About the Structure, Function, and Risks of Peptide Use in Orthopaedic Surgery.",
    "l": "https://doi.org/10.1002/ars2.70084",
    "d": "2026-11-09",
@@ -925,6 +933,14 @@ window.FEED_ART={
    "d": "2026-11-08",
    "s": "epmc",
    "x": "Lancet HIV · Manne-Goehler J, Magodoro I, Ramírez BC, Venter WDF.",
+   "c": "Research"
+  },
+  {
+   "t": "Ecdysterone concentrations in horses following treatment and withdrawal of this naturally occurring prohibited anabolic steroid.",
+   "l": "https://doi.org/10.1016/j.tvjl.2026.106959",
+   "d": "2026-11-07",
+   "s": "epmc",
+   "x": "Vet J · Li FI, Holt K, de Laat M, Harris P, Noble G, Coyle M, Fitzgerald D, Yu A, Stanley S, Sillence M.",
    "c": "Research"
   },
   {
@@ -966,14 +982,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "JAMA Netw Open · Petz AK, Bulut Y, Brandt-Jacobsen N, Rasmussen JJ, Frystyk J, Hasbak P, Kistorp C.",
    "c": "Research"
-  },
-  {
-   "t": "Peptide therapy for healing and longevity: What the new US policy means for India - The Indian Express",
-   "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUgyYXhHTUUtLV9HU3d6Q0JXdmhCeURvd0tRLTZlODhFVVdWUVdub2lEN2Z3QWEyb2owbE9HMHN4dGpXSk5IWlVxSEkxVHExQVZ1N29iVHBtZFMwcEFwRGx0dEJsN0phOEl5UEVBYWI3ZWRoN3VkajBhc0V1RGF2NW5UYkU2cV83Tk56SVJLYXU1bGNkX3ZkNzNNTFpNaUdCeV9oZGRrbW5FcUdOVFHSAbQBQVVfeXFMTm5DNEU4NUZNaDVVXzY3QzFVQ2xCcUlVdDZaTGZYS2p5aVRTT1Q0Yk5mNU1fZ043cEgwUDJ4M1BNd3cwemlIdEh3ekpaLV9qd1pIYWd4S3AwcUFWLUg1YlRtQmNlSHpRdjJWMlhHWlRpbHhRY0o5Vkh5TmdxcFYxcm5lcGxaVVdlM0UxS0R2OFFuYUFXZUlzelhIVEdqbVBoVEFzNlBhNHhKZzF3UDc1UlZ6OGVh?oc=5",
-   "d": "2026-11-02",
-   "s": "gnews-gh",
-   "x": "Peptide therapy for healing and longevity: What the new US policy means for India The Indian Express",
-   "c": "Industry"
   },
   {
    "t": "Global Landscape and Thematic Evolution of Selective GLP-1 Receptor Agonists and GLP-1-Based Multi-Receptor Agonists in Type 2 Diabetes Mellitus: A Bibliometric Analysis.",
@@ -1078,14 +1086,6 @@ window.FEED_ART={
    "d": "2026-10-26",
    "s": "epmc",
    "x": "J Orthop Translat · Li Z, Zhang Y, Gong J, Zhang H, Zhao Q, Tian Y, Liu Y, Pang Z, Chen S, Wang R, Yang Q.",
-   "c": "Research"
-  },
-  {
-   "t": "Paracrine TMSB4X signaling from oligodendrocytes promotes diffuse glioma dissemination.",
-   "l": "https://doi.org/10.1038/s41388-026-04029-8",
-   "d": "2026-10-26",
-   "s": "epmc",
-   "x": "Oncogene · Chai KM, Tsai CH, Lin MY, Teng TC, Chen YS, Liu SJ, Chang CR, Wang CY.",
    "c": "Research"
   },
   {
