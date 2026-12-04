@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-04T08:01Z",
+ "generated": "2026-12-04T20:57Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-04T08:01Z",
+   "checked": "2026-12-04T20:57Z",
    "ok": true,
-   "new": 108,
+   "new": 105,
    "seen": 129,
-   "lastOk": "2026-12-04T08:01Z"
+   "lastOk": "2026-12-04T20:57Z"
   },
   {
    "id": "epmc",
@@ -19,12 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-04T08:01Z",
-   "ok": false,
-   "error": "The read operation timed out",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-03T07:44Z"
+   "checked": "2026-12-04T20:57Z",
+   "ok": true,
+   "new": 36,
+   "seen": 45,
+   "lastOk": "2026-12-04T20:57Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-04T08:01Z",
+   "checked": "2026-12-04T20:57Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-04T08:01Z"
+   "lastOk": "2026-12-04T20:57Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-04T08:01Z",
+   "checked": "2026-12-04T20:57Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-04T08:01Z"
+   "lastOk": "2026-12-04T20:57Z"
   },
   {
    "id": "gnews-gh",
@@ -56,21 +55,52 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-04T08:01Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-03T07:44Z"
+   "checked": "2026-12-04T20:57Z",
+   "ok": true,
+   "new": 3,
+   "seen": 7,
+   "lastOk": "2026-12-04T20:57Z"
   }
  ],
  "items": [
   {
-   "t": "8 Retatrutide Side Effects You Should Know About - GoodRx",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5",
-   "d": "2026-12-03",
+   "t": "Ready or not, here we come: Third generation GLP-1 agonists are coming - Drexel Triangle",
+   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KTUNwWFpMYjRqMzBHcmdOOTduSWpHRTYwS0ZJLVFndGlLRHFsZ1FJakp4c1dHU1pPVVVIU3dXRjh3blBiYUtCNHkyWGRTTGdmdmN6SmdDNW1uenNCN1VycTc5X1VMTWhLQUsxdEV3Z1UyN3M?oc=5",
+   "d": "2026-12-04",
    "s": "gnews-a",
-   "x": "8 Retatrutide Side Effects You Should Know About GoodRx",
+   "x": "Ready or not, here we come: Third generation GLP-1 agonists are coming Drexel Triangle",
+   "c": "Industry"
+  },
+  {
+   "t": "Oath Research Adds November BPC-157 Test Record to Its Published Laboratory Archive - ACCESS Newswire",
+   "l": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaTdaXzR5UHBuTkt3T0s4LTh5ZGFwTGZ6T3M4dDJOUnJMVjNZN3dkUTNENEJVY3Nhel9ucU45ZGVqZWwwbGVYUFhVa3dtN2tvUVBVeUtyNE44b01NY3FlX3k3VnFQTElDUDZCTUhtU2hMUndEaGEyM2xKSXBUUFV6RTV5S0ZlUlE0Q3lWdmtJMlhWYjN1Yi1BbzZDYVVwRnQ2UWZrRFhGbU9GQ3I0LU4xbThZeklHRmdPVE1LY0lfbUpRSjZNNGJtaHhtZ1dqLWtEaVJGM3ZnU1ZoZUdMNGdyYThPUTA?oc=5",
+   "d": "2026-12-04",
+   "s": "gnews-a",
+   "x": "Oath Research Adds November BPC-157 Test Record to Its Published Laboratory Archive ACCESS Newswire",
+   "c": "Industry"
+  },
+  {
+   "t": "Biohacking Clinics Hit the Mainstream: What's on the 2026 Menu? - Trend Hunter",
+   "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSENVcWkwbElPQ2ZybVFtYzNvaUdOWnUxc3lUV05sanJXbnhjMF9sZ3UyX2pNR3V2cWkwQkQ3X252dHNkMzZIRzVMWGoyUkJ2VFBPV3l6TTc5YzVIV1ZMZXR2Q1NMT2ZYSHlPQ3E4TndtX0xLb3NoeUczNC0ybGRINFJwdWZGd3pQXzQyVkxjMkFlR2tGdVZOX01LQnVyTDRwZHB5WjV3?oc=5",
+   "d": "2026-12-04",
+   "s": "gnews-gh",
+   "x": "Biohacking Clinics Hit the Mainstream: What's on the 2026 Menu? Trend Hunter",
+   "c": "Industry"
+  },
+  {
+   "t": "The Growth of the Glucagon-Like Peptide (GLP)-1 Agonists Weight - openPR.com",
+   "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZV9kV1dqWlozVlRIZXVCcklyUDI0MzZqaXNlLVZpMmxpVTlIUlNLNVBLb19LRmlmU2FhSF9EMGlDQkVsZEZ2X0wxN3JNR0huN2RTeWlGN1lvcldRNEM1TDJWcnF5cGJRc3psdTVYYmdOZUdUVDlpWlpQVFpzRUU2TUYzR19BdXgxZER4MHhhVldlRzdWN0FQUjJic0l3dw?oc=5",
+   "d": "2026-12-04",
+   "s": "gnews-gh",
+   "x": "The Growth of the Glucagon-Like Peptide (GLP)-1 Agonists Weight openPR.com",
+   "c": "Industry"
+  },
+  {
+   "t": "How Men Are Challenging the Midlife 'Just Aging' Narrative as Testosterone Therapy Gains Momentum - Trend Hunter",
+   "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSW5pR25wNDVJWXF2TkhIbGJMWjdnQXEwWGR5R0NSeFViVU5mMDhINzBSMnFqTVY1ZERSOWt1S3ZFMlk1cjJ0VnRqYTNmSURhaDBETW9uY3VLU0xIdl81Q0RYc3lqWndQRDctMHhmcVh5MHNlRU1mM0RCM0JfbkttVkpGM3Jpc0JwRWxsX3JOUm5OajRvb1lFY0lIazBBTmdGcUJYbGlOcw?oc=5",
+   "d": "2026-12-04",
+   "s": "gnews-gh",
+   "x": "How Men Are Challenging the Midlife 'Just Aging' Narrative as Testosterone Therapy Gains Momentum Trend Hunter",
    "c": "Industry"
   },
   {
@@ -95,6 +125,30 @@ window.FEED_ART={
    "d": "2026-12-03",
    "s": "gnews-a",
    "x": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance The Manila Times",
+   "c": "Industry"
+  },
+  {
+   "t": "BPC-157 and other peptides: old and new hypes, challenges….",
+   "l": "https://doi.org/10.1007/s10787-026-02406-z",
+   "d": "2026-12-03",
+   "s": "epmc",
+   "x": "Inflammopharmacology · Szabo S, Zayachkivska O.",
+   "c": "Research"
+  },
+  {
+   "t": "Retatrutide toxicity from online purchases prior to approval for human use: a case series.",
+   "l": "https://doi.org/10.1080/15563650.2026.2766523",
+   "d": "2026-12-03",
+   "s": "epmc",
+   "x": "Clin Toxicol (Phila) · Giles M, Berling I, Isoardi KZ, Isbister GK.",
+   "c": "Research"
+  },
+  {
+   "t": "8 Retatrutide Side Effects You Should Know About - GoodRx",
+   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5",
+   "d": "2026-12-02",
+   "s": "gnews-a",
+   "x": "8 Retatrutide Side Effects You Should Know About GoodRx",
    "c": "Industry"
   },
   {
@@ -136,6 +190,14 @@ window.FEED_ART={
    "s": "gnews-a",
    "x": "Gray-Market Peptides Boom Despite Major Clinical Data Gap Dosya Haber",
    "c": "Industry"
+  },
+  {
+   "t": "Mitochondria-Targeted Therapies for Acute Brain Injuries: A Pre-Clinical Systematic Review and Meta-Analysis.",
+   "l": "https://doi.org/10.1007/s12035-026-06371-0",
+   "d": "2026-12-02",
+   "s": "epmc",
+   "x": "Mol Neurobiol · Ivey PS, Levy MC, West FD.",
+   "c": "Research"
   },
   {
    "t": "Detection and Excretion Profile of Retatrutide in Human Plasma and Urine by LC-HRMS: Implications for Antidoping Analysis.",
@@ -240,6 +302,22 @@ window.FEED_ART={
    "s": "gnews-gh",
    "x": "From Treating Illness to Tracking Health: How Clinic Living Plus Is Rethinking Healthcare SugerMint",
    "c": "Industry"
+  },
+  {
+   "t": "Peptides: Miracle treatment or risky trend? - The Daily Iowan",
+   "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmItZHo2enVPdWxYZi1LX05Qc0lZR1Q0VFlMaC03Z0FkSlBBNTRmTTBOQ0FLY2o2VzlmQ0FYVURWclNlcXBKUVVuYVNMdk1JSEdjc0luNEFWUUFOam9sd3ZsN1dWYkJoMzAyUkJ5Ym8yWmwzZzl2ajlGYVBmZkxaZnpR?oc=5",
+   "d": "2026-12-01",
+   "s": "gnews-a",
+   "x": "Peptides: Miracle treatment or risky trend? The Daily Iowan",
+   "c": "Industry"
+  },
+  {
+   "t": "miR-18b-5p Suppresses Neuroinflammation and Ferroptosis in Sepsis-Associated Encephalopathy (SAE) by Inhibiting MAPK14.",
+   "l": "https://doi.org/10.1002/jbt.71164",
+   "d": "2026-12-01",
+   "s": "epmc",
+   "x": "J Biochem Mol Toxicol · Huang D, Zhang Y, Huang H, Yang M, Duan Y, Wang Z.",
+   "c": "Research"
   },
   {
    "t": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and…",
@@ -458,22 +536,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "CCS Probes Sale of Unapproved Weight-Loss Drug Retatrutide After Decoy Bust - Deccan Chronicle",
-   "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUmlURFpack9Sd1BNcWJnaERWM1Z1ZlE1a3ZDMEtqYXU5OWtTcDdlN0V0bEkwUkJwUGdlVGdzU1VZQUlodUtFekY1ODI4V2NIcmwtcV9GTWF5ck9idlgyOFhZQ2lhY2VqdWxCZ25zRjU5S0hHN0s4amlzbDZ5ZXZFTlZSdGRyM0FSbjBockg5bE9yS2dhY2Y5Qm0yRmhCV1FXUXNCMko2eVE1VVFRN081TWxfamVBRHZfOVUzaVpZWl9INDRnRmhlVWJpU2l3OE43SFQ0eDdCRWvSAd4BQVVfeXFMT2lBQndOT0tBT1otY2ZrUDBZUGR1RmRhWjlvX3ZSWWlzenN6S0w5a2xLSi13aHE0LUNOa1l2N3F5QWRFLUJ1ZGVIMmJwd3JfQmhQTW85VEJNaXJQSVM5cUpvVGRfakxDNEtWUWQ5Qllka1B2VTFLVEVLdm5ZcVplN0dSQk1uX2cwNVVtMXFDWjlLZjVzRFBJMXo3emVMRlRoSGd3R05Lb1FxdGpvVHVDeVJLcEQxSlpoNGlMOXA5bUZiVDBoaURJUVNhV0VsZEtNdkI4MlhzaTl6N3pRejJB?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "CCS Probes Sale of Unapproved Weight-Loss Drug Retatrutide After Decoy Bust Deccan Chronicle",
-   "c": "Industry"
-  },
-  {
-   "t": "The Weight-Loss Drug That Isn’t One Yet: Making Sense of the Retatrutide Buzz - cuindependent",
-   "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONE8xajd4ZExlNUtTYnVRU2M2bFZWbTRwTGJyMkVhajFUNjRmZ0FGTVlLRUgzelRxLUFMb2M0cEFfcjdZOWhCNHoyM0tRY3FfbEVPc0oxdXIxYWxMQ1ZhTFNrSkVwejVscmZWWno3RnpoM0dwSWNyUllOWnh1X01fbDd1TV9hNW9GamZkZlhuSDhnM1NlOUVmZFBhUmtnSi1RWWlFWVZKYl9GZw?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "The Weight-Loss Drug That Isn’t One Yet: Making Sense of the Retatrutide Buzz cuindependent",
-   "c": "Industry"
-  },
-  {
    "t": "Living Better, Longer - City Lifestyle",
    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VQ0VJaDdWLWV1eE5MQUZIX0VrTDIzNF9MY1VfaDZyQjRpQjZLYWhvY1lHWEN6U0Rnei0ta3pWRUhHckphaDYwSnFzVlBaRUVNc0R4d3lpRUJaM09takpzdFc1YURhUQ?oc=5",
    "d": "2026-11-25",
@@ -503,14 +565,6 @@ window.FEED_ART={
    "d": "2026-11-25",
    "s": "gnews-gh",
    "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
-   "c": "Industry"
-  },
-  {
-   "t": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s - MedShadow Foundation",
-   "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXN2VHNpX0Q4ZmNGT2RNb0UtSWowd2pFck1icUZuMUFQVl94c010TmFlR3UxZ1ppdDRtemhaaVd4emFuNEVFRU9SaGlKSk9SYlB6aVFXLTB2dWJXakRiU2VzQ1BGQ0FnOXlYNlA1THpTN3FlMjQwb1pnM1JrTkwwT2RGU3ZINjByd1h5YW1yZGVkdE5Cdi1CWWFER1FYQkZwRzRyWjN6azNOaU1BQ3NXNmYyaU05RGtZdVRwaFpwbHdPb00?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s MedShadow Foundation",
    "c": "Industry"
   },
   {
@@ -552,6 +606,14 @@ window.FEED_ART={
    "s": "gnews-gh",
    "x": "Ozari Health Launches Prescription Peptides Online: BPC-157 GlobeNewswire",
    "c": "Industry"
+  },
+  {
+   "t": "Peptide-based strategies for osteoarticular disorders: Mechanisms, delivery systems, and translational perspectives.",
+   "l": "https://doi.org/10.1016/j.reth.2026.101187",
+   "d": "2026-11-23",
+   "s": "epmc",
+   "x": "Regen Ther · Ren K, Wang J, Guan S, Zhong J, Liu Q, Liu A.",
+   "c": "Research"
   },
   {
    "t": "Arkansas Health & Aesthetics Announces Three Clinics Under One Roof in Bentonville - EIN News",
@@ -786,27 +848,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Serotonin Anti-Aging Centers Founder Puts a Physician-Led Longevity Clinic Inside New York Sports Club - The Manila Times",
-   "l": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPckhKVWhpMXlpNEhvS2RwcXYtVDQ4S3U5Qi1oMWY1WXRCMmhkNkRvSnpNZnB4UnJIX3dscFFpNFBlMHhnOG9Vb3RHTU5UQUNkYnFyd0JTQy01bHdVdnZ0M1l3Zm0xeXBxSTJBeUdoOVMtSDJyMUlfa2tCN2xpbXJPUUVGT3ZVX2Z1UWFFdU1XYVdNTGhqWWZpYjZZZDA4V0VPRHBMOVpEVWJFZFVFNm1Takduek1NV2RWZFNSQ3pSd2czcENWUklqR0Rua0lUcHh3M2gyQ0h3cjg2RUZzb3g4UzgzZ2s2bEh3amJ1VVJxUEdUNEE2cEdvbG04djEzUjhUM3YtZnVfRdIBjAJBVV95cUxNYUNJdTVfUEhpV3ZKdldkWDFGdlM2UTM2QUhfcWh0Si1lZEZvUlctNksteU8xdGxMTkRQZEZOMEFvb3hvQ3hmZy1RazNCX1FWYkdBN1ZNeXJoM3RPNVFwSDF5ekZzVl9vckxEeGF0bkRjd055TDVWWkxDMXYzU0VTMU8xejZaNHJUMk4yRXlDeVBCMDdkM0VkMlhPZVphdThsZVhndGRrV3gtLXlpMnNNVTlWSkZlaUFNNGFqWmhnX1VobDFnbDdnV2ZuQ2tIcEVZWFNNLXFBNnAwOF9sNGdHRHA5a25yRHNNNWFEWWtRdW5FeUFmQlRyb3pQYjl1TVJ0YWJfUmxRX3NXNHN0?oc=5",
-   "d": "2026-11-12",
-   "s": "gnews-gh",
-   "x": "Serotonin Anti-Aging Centers Founder Puts a Physician-Led Longevity Clinic Inside New York Sports Club The Manila Times",
-   "c": "Industry"
-  },
-  {
    "t": "AstraZeneca buys vaccine startup; FDA issues GLP-1 safety warning",
    "l": "https://www.biopharmadive.com/news/glp1-naion-compass-zura-abeona/874076/",
    "d": "2026-11-11",
    "s": "bpd",
    "x": "The deal gives AstraZeneca a simpler way to make conjugate vaccines. Elsewhere, a psychedelic depression drug was submitted to the FDA and an autoimmune disease-focused biotech’s shares collapsed.",
-   "c": "Industry"
-  },
-  {
-   "t": "Tomo Marjanovic to Address Longevity and Medical Tourism in the Gulf at Forbes Middle East Summit - The National Law Review",
-   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeDBnblpzd2xUdHh1WWFYak5GM2dVSGlRc1o3Zm9OVzFka1R5X1NhNzVzbDF3U3JoT3pWa0pLZDNBOWh6Yk9kd292T19uN1lDZ2VYRmw2cFFMbExwOGpEajNrNC1jQWFobzRyRTBWaXQzLTJVa1BNSTQxbHgxZFYyV2VaNDF6QUQ5QW1Vd1NZSVQ3Y2JDalhyTEp3LVNnTDZmakM3dzhxNDdlTkd3WnkzN0ln?oc=5",
-   "d": "2026-11-11",
-   "s": "gnews-gh",
-   "x": "Tomo Marjanovic to Address Longevity and Medical Tourism in the Gulf at Forbes Middle East Summit The National Law Review",
    "c": "Industry"
   },
   {
@@ -847,14 +893,6 @@ window.FEED_ART={
    "d": "2026-11-10",
    "s": "stat",
    "x": "The FDA approved a novel drug to reduce recurrence of stroke, the agency is warning that GLP-1s carry a potential risk for an eye condition, and more pharma news of…",
-   "c": "Industry"
-  },
-  {
-   "t": "Tomo Marjanovic to Address Longevity and Medical Tourism in the Gulf at Forbes Middle East Summit - EIN Presswire",
-   "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbGtuTF96c1dHUUdfbUM1WjB1Y2xhYnNjM253cmNfeVFoYTNBQ3p0LWJKcWRPeU1qd0tSeXhSQXFYTHZHZnFHUlB0QU5NVDRYV2xwUkNHc0xYMHl2aUw5MWdsMzhUZV9ybEpScjFXYVBZbllyMUREOTlNWW9yTW0xX2xzMi1RckJ4ZHYySVlUQU5Fa213UU44Sk9GeEVEZGtjMHg0dnJMaUJQamlyWTB4V0ZCWFh2MWJxWTFIU0VPVmZNanJ6TFctcF80NnJodzNwWVBhemdfRlNXS25p?oc=5",
-   "d": "2026-11-10",
-   "s": "gnews-gh",
-   "x": "Tomo Marjanovic to Address Longevity and Medical Tourism in the Gulf at Forbes Middle East Summit EIN Presswire",
    "c": "Industry"
   },
   {
@@ -919,6 +957,14 @@ window.FEED_ART={
    "d": "2026-11-09",
    "s": "epmc",
    "x": "Mater Today Bio · Chen D, Yu H, Huang W, Zhao X, Gu Q, Chen H.",
+   "c": "Research"
+  },
+  {
+   "t": "From Glycemic Control to Obesity Management: A 20-year Systematic Evidence Map of GLP-1 Trials and Their Relevance to Metabolic and Bariatric Surgery.",
+   "l": "https://doi.org/10.1007/s11695-026-08980-z",
+   "d": "2026-11-09",
+   "s": "epmc",
+   "x": "Obes Surg · Hany M, Altabbaa H, Al-Momani H, El Shamarka A, Bessa A, Hussein MA, Jaheen HMZ, Sabry AA, Zidan MH.",
    "c": "Research"
   },
   {
@@ -1008,46 +1054,6 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "From ER and mitochondria to contact sites: integrated regulation of ferroptosis in cardiovascular diseases.",
-   "l": "https://doi.org/10.1080/13510002.2026.2732768",
-   "d": "2026-11-01",
-   "s": "epmc",
-   "x": "Redox Rep · Leo S, Mollica F, Pedriali G, Morciano G, Colarusso EN, Tremoli E, Pinton P.",
-   "c": "Research"
-  },
-  {
-   "t": "Mitochondrial Bioenergetics in Acute Tubular Injury: Metabolic Plasticity, Cell Fate, and Translational Opportunities",
-   "l": "https://europepmc.org/article/PMC/PMC13801589",
-   "d": "2026-11-01",
-   "s": "epmc",
-   "x": "Curr Issues Mol Biol · Vega Batista F, Carrera L, Sutihar A, Lorenzo Capps M, Tousif M, Iglesias J.",
-   "c": "Research"
-  },
-  {
-   "t": "Hormonal Regulation of Spermatogenesis: Why Cellular Context Matters",
-   "l": "https://europepmc.org/article/PMC/PMC13802304",
-   "d": "2026-11-01",
-   "s": "epmc",
-   "x": "Curr Issues Mol Biol · Kaltsas A, Markou E, Symeonidis A, Dung M, Hoang N, Hung T, Morizane S, Sofikitis N, Zachariou A, Dimitriadis F.",
-   "c": "Research"
-  },
-  {
-   "t": "Mitochondrial dysfunction in metabolic dysfunction-associated steatotic liver disease: Mechanistic insights and therapeutic horizons (Review).",
-   "l": "https://doi.org/10.3892/mmr.2026.14055",
-   "d": "2026-10-30",
-   "s": "epmc",
-   "x": "Mol Med Rep · Chen J, Zhong H, Li J, Chen H, Fu W.",
-   "c": "Research"
-  },
-  {
-   "t": "Role of glucagon‑like peptide‑1 receptor in cancer: Mechanisms and pharmacologic intervention (Review).",
-   "l": "https://doi.org/10.3892/mmr.2026.14054",
-   "d": "2026-10-30",
-   "s": "epmc",
-   "x": "Mol Med Rep · Jing F, Zeng Y, Yu QL, Fu CJ.",
-   "c": "Research"
-  },
-  {
    "t": "STAT+: Pharmalittle: We’re reading about a new policy for compounding peptides, a PBM disclosure rule, and more",
    "l": "https://www.statnews.com/pharmalot/2026/10/29/peptides-policy-released-by-hhs-pbm-disclosure-requirements/?utm_campaign=rss",
    "d": "2026-10-29",
@@ -1081,14 +1087,6 @@ window.FEED_ART={
    "d": "2026-10-28",
    "s": "stat",
    "x": "Eli Lilly announced that its investigational drug retatrutide was more effective at lowering blood sugar and cutting weight than Novo Nordisk’s Ozempic in a large diabetes study."
-  },
-  {
-   "t": "Tissue engineering strategies from regional functional units to integrated functional reconstruction for intervertebral disc regeneration.",
-   "l": "https://doi.org/10.1016/j.jot.2026.101243",
-   "d": "2026-10-26",
-   "s": "epmc",
-   "x": "J Orthop Translat · Li Z, Zhang Y, Gong J, Zhang H, Zhao Q, Tian Y, Liu Y, Pang Z, Chen S, Wang R, Yang Q.",
-   "c": "Research"
   },
   {
    "t": "STAT+: Telehealth leapfrogs FDA approval with off-label GLP-1 prescriptions for addiction",
