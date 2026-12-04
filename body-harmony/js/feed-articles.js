@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-03T07:44Z",
+ "generated": "2026-12-04T08:01Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
-   "new": 43,
-   "seen": 59,
-   "lastOk": "2026-12-03T07:44Z"
+   "new": 108,
+   "seen": 129,
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "epmc",
@@ -19,10 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-03T07:44Z",
-   "ok": true,
-   "new": 34,
-   "seen": 45,
+   "checked": "2026-12-04T08:01Z",
+   "ok": false,
+   "error": "The read operation timed out",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-03T07:44Z"
   },
   {
@@ -31,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "bpd",
@@ -43,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "gnews-gh",
@@ -55,10 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-03T07:44Z",
-   "ok": true,
-   "new": 3,
-   "seen": 9,
+   "checked": "2026-12-04T08:01Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-03T07:44Z"
   }
  ],
@@ -66,9 +68,33 @@ window.FEED_ART={
   {
    "t": "8 Retatrutide Side Effects You Should Know About - GoodRx",
    "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5",
-   "d": "2026-12-02",
+   "d": "2026-12-03",
    "s": "gnews-a",
    "x": "8 Retatrutide Side Effects You Should Know About GoodRx",
+   "c": "Industry"
+  },
+  {
+   "t": "Patients Losing Zepbound Coverage Are Turning to Store-Bought Tirzepatide Peptides—But Specialists Warn of Dosing and Sterility Risks - Medical Daily",
+   "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVNRT0F1a1BqSTF2S0FsMjY5Y1pVYXVOZTVFaDZrZ1BtSll1aEY1ZGVEbVI5UDI2ZmQ2eG8xVlIxUTZwcVU0em1lVGdpLUtkMmJXbVlfWndkZGU1bUtEdzBTMUk3QjBwRGNVNWF1QjBhRzR6MG9jcWxnSTVyUF9HSHhJbzY0eUkzX2pDU00tTzRsN0NPRDRCS1ZIa3Q?oc=5",
+   "d": "2026-12-03",
+   "s": "gnews-a",
+   "x": "Patients Losing Zepbound Coverage Are Turning to Store-Bought Tirzepatide Peptides—But Specialists Warn of Dosing and Sterility Risks Medical Daily",
+   "c": "Industry"
+  },
+  {
+   "t": "The Truth About BPC-157, TB-500, and Triathlon’s Peptide Boom - Yahoo Sports",
+   "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcXlrY2xZVUs3ZzBJeW95SDUtdXBNamNuaFdrQkRpTUhzbnRkaDZwa0NMSmtXeFdzZjdndWlHZWd5TnAyYVNzT1M0VFdsRkFOMGRzSGM0d2hOYmRCMDB6VkJSVjFJbnZCT2RUamUyRmlNTDBtRm5jMEh0dEdXanBtbFlLQQ?oc=5",
+   "d": "2026-12-03",
+   "s": "gnews-a",
+   "x": "The Truth About BPC-157, TB-500, and Triathlon’s Peptide Boom Yahoo Sports",
+   "c": "Industry"
+  },
+  {
+   "t": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance - The Manila Times",
+   "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTEdJWW9tem83bS0zbWhiejF5WU1KN0xiN3VMaE1mUWkydW95RTVWblV2THBVWk40ckxyb3B3NzgtQWdEdVZ6eFpMcmNhM2RsYm5yTnlGczFGbjJaaWpITndzR1c1Y3JZc0JydjVVSlpMMFFqaEZDbER1WGFKNnlXeEZ3RHlfMWFybFloSlZ6dWR3dURsQ1FfRHozYTdqQWZfNElhY0dfY0V1b0E3ZkxfZk5wR29fazJRRkZGX0dHYldVVUlkcFFCWkNjdFo4Y19uU1NoeVl1Z1FmSTVqUWszMWtvM3VvNnRrNlduZkpuN2zSAfABQVVfeXFMTUxHSVlvbXpvN20tM21oYnoxeVlNSjdMYjd1TGhNZlFpMnVveUU1Vm5VdkxwVVpONHJMcm9wdzc4LUFnRHVWenhaTHJjYTNkbGJuck55RnMxRm4yWmlqSE53c0dXNWNyWXNCcnY1VUpaTDBRamhGQ2xEdVhhSjZ5V3hGd0R5XzFhcmxZaEpWenVkd3VEbENRX0R6M2E3akFmXzRJYWNHX2NFdW9BN2ZMX2ZOcEdvX2syUUZGRl9HR2JXVVVJZHBRQlpDY3RaOGNfblNTaHlZdWdRZkk1alFrMzFrbzN1bzZ0azZXbmZKbjds?oc=5",
+   "d": "2026-12-03",
+   "s": "gnews-a",
+   "x": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance The Manila Times",
    "c": "Industry"
   },
   {
@@ -93,6 +119,22 @@ window.FEED_ART={
    "d": "2026-12-02",
    "s": "gnews-gh",
    "x": "Are peptide therapies worth the hype? St. Louis doctors weigh in St. Louis Magazine",
+   "c": "Industry"
+  },
+  {
+   "t": "Olavita Tri-Lift Peptide Cream Reviews 2026 – Real Skincare Or Overhyped? What We Could Verify - New Pelican",
+   "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcFJ3M1NxNF9aWnNLY3NvaGNmT0R6aEpHTHhFOS1CYjlCX3VvX2lZaFF1UWpDZnp2ZWZxV2lQNHZWRFdLaC1ZX1VHUHhuLWhYMVR2aGlxUVItU2xZV2UyQVZTVmNFQ3ZMZHZqcTJtY1VrdDhZYXJidHQ1SUg4NDFCbVZadDgtVnZENFVVemJKeWl0VE9la3ZEdkJOWXppS1JpaUZmcGZOa3lRZ2UzUXVaQUlSMXRiRHZweV92dEZzSTAxVUR1Vkpr?oc=5",
+   "d": "2026-12-02",
+   "s": "gnews-a",
+   "x": "Olavita Tri-Lift Peptide Cream Reviews 2026 – Real Skincare Or Overhyped? What We Could Verify New Pelican",
+   "c": "Industry"
+  },
+  {
+   "t": "Gray-Market Peptides Boom Despite Major Clinical Data Gap - Dosya Haber",
+   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTVMdUZJLXpjNGtoYk52WE0tQXNpX1M4WmtyYlpZbFExTldzMy1jeHBCbkViX2hrVVVrYm9OQXVKc3ROY2JqcWRMWkRoZ3V5YW0xZ1VubHdrbFB1aU1hdEV6T2tGa0tzelI0SHM2MTJlcmpJd0VKaGo0SVhLNDZOOXBLYlhIMjJhTklWeE1ITWNkVnpiUXNLXzNySy1odjEwb2c?oc=5",
+   "d": "2026-12-02",
+   "s": "gnews-a",
+   "x": "Gray-Market Peptides Boom Despite Major Clinical Data Gap Dosya Haber",
    "c": "Industry"
   },
   {
@@ -469,46 +511,6 @@ window.FEED_ART={
    "d": "2026-11-25",
    "s": "gnews-a",
    "x": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s MedShadow Foundation",
-   "c": "Industry"
-  },
-  {
-   "t": "Fears US “peptide party” craze could spread to Britain amid safety concerns - Deadline News",
-   "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlljZTNKc3dnd213ZHF0bDNvRUJCd1FpWlNCS0dtVTZnVlNRUWFUV2k4RWctRTZXWnVRRTFVNTRqaUY0c3dQQ2d5WFlJemJ6RTBOU0JNTGJxYXJiWU41TmFwZU10RjU4ZUdlRXUyM2t2aWMwT21PY3VaU1F4Z2tHWC1NaEpvNUNnazU1b2c2UWRTT29hdTZuNUY4d21LR1VmdW4wYmViYzBUM2dEM2pvdUl3TVlzelJsMjhuMmg4VdIBvwFBVV95cUxPYlljZTNKc3dnd213ZHF0bDNvRUJCd1FpWlNCS0dtVTZnVlNRUWFUV2k4RWctRTZXWnVRRTFVNTRqaUY0c3dQQ2d5WFlJemJ6RTBOU0JNTGJxYXJiWU41TmFwZU10RjU4ZUdlRXUyM2t2aWMwT21PY3VaU1F4Z2tHWC1NaEpvNUNnazU1b2c2UWRTT29hdTZuNUY4d21LR1VmdW4wYmViYzBUM2dEM2pvdUl3TVlzelJsMjhuMmg4VQ?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "Fears US “peptide party” craze could spread to Britain amid safety concerns Deadline News",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide Clinical Research: Exploring Emerging Scientific Developments - TechBullion",
-   "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTzV2Ni1KUTlkcVhLZWFvTFViQ1lFZWhTM1NzQ2s5LURXT2I0TFJZVEw2VVJEYm9vbGJiamc1ckdyNmhXTTVad0YyYlFyZjlMdGxSUUxwWnFiUzZFMzlab0R1ZGlCQS1xOVBoRFhpY01lU3V0dm9ic0QzVVBsUzRUMkxQYWJaTUxGQTY0dzZHa1h3bkFORlJod2xLcHluUQ?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "Retatrutide Clinical Research: Exploring Emerging Scientific Developments TechBullion",
-   "c": "Industry"
-  },
-  {
-   "t": "Kylo Peptides Sets Out to Make High-Purity Research Peptides More Accessible - Carroll County Mirror-Democrat",
-   "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOW9aT0x2SDFNZkNzTTlTTTRUZU5iS2xJZjhZdm1oaFhUczVzUDBuWlY5eFJxUU84ejhRU0V6VDBKNTFsWThPZmNTYkU2bWNNTXZNN0VhSmJWV3Rnc25abHRYMzZZVXl0NmxYX1dnalRNcklBal9DdzJENFZLWWpxMTJXbUY5R08tVml2dXlocndFeVhPS2lXd1VoWDJFOVZiMGhLQ0lnMjdBbVVXbFp1YW9kdHhUa3M?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "Kylo Peptides Sets Out to Make High-Purity Research Peptides More Accessible Carroll County Mirror-Democrat",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide tops Ozempic, ivonescimab extends survival in October trials - BioWorld News",
-   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckgwekduZEtZdkNWWVk3RXJZMEl5WUh3UGFLcDVzMlhGWVRSZ3ZsOTI4ams2VUJkMW5ELXV4UjhEUUxiTTFLYU50NnJQVmpzNkFUOWt3WFRkM2V6a3RUbngtemxuVnpocWhFY0xJWXh2bkFDLWxIZzM2T0FPd0drVGpCMmJucUhESXN1eGhiWXJOYm9ET0xwQnJBSkZmWUF4d1lQc0RMMklQY1RhTFh5TWh3?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "Retatrutide tops Ozempic, ivonescimab extends survival in October trials BioWorld News",
-   "c": "Industry"
-  },
-  {
-   "t": "Black Friday Early Access: Kylo Peptides Opens Its BOGO Peptide Sale to Members on Nov. 26 - The Manila Times",
-   "l": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWTNxY0NDWjBVNEhkRHNGNmxhLThCUHNBaUpHV1FENGtwYmJPc2tHZEdyZ0pud2ZZc2JnRGo5SjYxVTBxOXExcmRNYVBsdWU3NVZ6T0pXSmlZNC1zTzFrdUdhN0poeURyWjYyckZIMUhJSzd6d2hkRVFNbVJydE0yaFk1WUVPSmFVMDFxMDZFRWFCMmJKamNIRFpwc2w1RWZwYnhUcWo1ZGpTMFM5TW5fb0xRdzFqdWtNOEVEMGhzdW5iS2xLbmhhZDI5RGtPOFFJQU5ycWZrcE9lOUJuSmxmLWNNd2E4N20tSjVWZHVuaTNjTHJz0gH6AUFVX3lxTE5XNmhoS1prQ1lnZkhGR3VDdUpfbUJiUC1oSlk5Skh5VGdTOHp4aTZwbVo4WGZPc2l2anhneHRPdWRPNjFLSXBIM3p2NWw5SzZYUGtleUVrQmgzbklKLUp1cnNOeFAyUHJ1LU9ueWpUNDFQanlEQzJqRUJWdzdWSjdCZVI2NVQtT0w2Q3FFRTBwM2ZUQzBMMzFkY0JJZTRWLWNiQmtabC1PVFQ2V1hvNkZxdmhrcnZPdjZqUldkUGxEeGVIMkVfSUtLNmNRRUxBUm15UDdPN2xsREJmdmh2ZkFteHV4TlJMOEcxNTFEYjZmMGxqemdtTUNpQlE?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "Black Friday Early Access: Kylo Peptides Opens Its BOGO Peptide Sale to Members on Nov. 26 The Manila Times",
    "c": "Industry"
   },
   {

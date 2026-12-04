@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-03T07:44Z",
+ "generated": "2026-12-04T08:01Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 0,
-   "seen": 1,
-   "lastOk": "2026-12-03T07:44Z"
+   "seen": 0,
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
-   "new": 1,
-   "seen": 5,
-   "lastOk": "2026-12-03T07:44Z"
+   "new": 2,
+   "seen": 3,
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "fierce",
@@ -67,11 +67,11 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
-   "new": 2,
-   "seen": 2,
-   "lastOk": "2026-12-03T07:44Z"
+   "new": 3,
+   "seen": 3,
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "gnews",
@@ -79,11 +79,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
-   "new": 88,
-   "seen": 91,
-   "lastOk": "2026-12-03T07:44Z"
+   "new": 137,
+   "seen": 142,
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "fda-recalls",
@@ -91,11 +91,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "fda-consumer",
@@ -103,7 +103,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -115,11 +115,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
-   "new": 20,
+   "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "fr-hhs",
@@ -127,11 +127,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "doj",
@@ -139,11 +139,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "usada",
@@ -151,11 +151,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "mhra",
@@ -163,11 +163,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-03T07:44Z"
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "gnews-state",
@@ -175,11 +175,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
-   "new": 1,
-   "seen": 11,
-   "lastOk": "2026-12-03T07:44Z"
+   "new": 2,
+   "seen": 13,
+   "lastOk": "2026-12-04T08:01Z"
   },
   {
    "id": "gnews-anab",
@@ -187,18 +187,26 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-03T07:44Z",
+   "checked": "2026-12-04T08:01Z",
    "ok": true,
-   "new": 0,
-   "seen": 8,
-   "lastOk": "2026-12-03T07:44Z"
+   "new": 1,
+   "seen": 9,
+   "lastOk": "2026-12-04T08:01Z"
   }
  ],
  "items": [
   {
    "t": "",
+   "l": "https://www.fiercepharma.com/pharma/after-ozempic-pill-relaunch-novo-snags-fda-nod-higher-dose-diabetes",
+   "d": "2026-12-04",
+   "s": "fierce",
+   "x": "Looking to furnish type 2 diabetes patients with a wider arsenal of treatment options, Novo has scored an approval for a higher-dose version of its recently relaunched Ozempic pill.",
+   "c": "Industry"
+  },
+  {
+   "t": "",
    "l": "https://www.fiercepharma.com/manufacturing/fda-hits-pair-api-makers-warning-letters-citing-quality-control-violations",
-   "d": "2026-12-03",
+   "d": "2026-12-04",
    "s": "fierce",
    "x": "The FDA handed separate warning letters to a pair of API makers after site reviews turned up quality control lapses, which the regulator warned could lead to product contamination or potency problems.",
    "c": "Industry"
@@ -206,10 +214,34 @@ window.FEED={
   {
    "t": "",
    "l": "https://www.fiercepharma.com/manufacturing/failed-dissolution-issues-earn-alkem-fda-warning-letter-rebuke",
-   "d": "2026-12-03",
+   "d": "2026-12-04",
    "s": "fierce",
    "x": "In the wake of recall issues last year linked to failed dissolution of tablets, Alkem Laboratories earned a rebuke from the FDA in the form of a warning letter.",
    "c": "Industry"
+  },
+  {
+   "t": "Outin Futures Corp - 684688 - 11/18/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-11182026",
+   "d": "2026-12-03",
+   "s": "fda-drugs",
+   "x": "CGMP/Finished Pharmaceuticals/Adulterated/Misbranded",
+   "c": "Regulation"
+  },
+  {
+   "t": "Outin Futures Corp. - 684688 - 09/25/2024",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-09252024",
+   "d": "2026-12-03",
+   "s": "fda-drugs",
+   "x": "CGMP/Finished Pharmaceuticals/Adulterated/Misbranded",
+   "c": "Regulation"
+  },
+  {
+   "t": "Fitness influencer accused of helping flood Melbourne gyms with drugs - Daily Mail",
+   "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTERScUlwemlmTjRqaVFHTHU2NFJEeDQzTUR0RFRLNEdPcWpKZzl4NUpHcWdxYzlEdE5PdzZybDJTNzE2TUNmTUxHRUxfMmVDeXFUSzg5R3RBNkZrY0ZSbkUyYktpazdlam5NU1ZZZHZFcVQ1SkZnZzQxRjZiN3RxLXZ5U09nZFdCcTRpREVVc3dRdTI5Mzk2bWk3N0FHa3RrWHlnU3c4bnZHdVcxQTRPQnUxOGMzMGJZSTVaem90SlNzSldaOGc?oc=5",
+   "d": "2026-12-03",
+   "s": "gnews-anab",
+   "x": "Fitness influencer accused of helping flood Melbourne gyms with drugs Daily Mail",
+   "c": "Safety"
   },
   {
    "t": "What's New Related to Drugs",
@@ -241,6 +273,14 @@ window.FEED={
    "d": "2026-12-02",
    "s": "fr-dea",
    "x": "Notice · Justice Department, Drug Enforcement Administration",
+   "c": "Regulation"
+  },
+  {
+   "t": "Regulatory Roundup—November 2026: FDA Leadership Changes, CGT Potency Guidance, GLP-1s Scrutiny in Europe - PharmTech.com",
+   "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbl9mbm9uVnhJV0FpcndsVGRMYzBHN1czbWk2T09ieTJ1WmFSX1R3N2VsLS1QeUpqQWxnNHVFckZZd2JlMzFrR0wzeGZnc2FMN05TdUVuX3lPLUhnV0ZwYUQwMDlVRjM3Z3BZSmR2Z0VxdkxPcTJ2TGxXMEZrVFdkM2tBUmtJeFg0dVNtRnQ5ZGF0RXY1SHRhejJxZjQxYjFxaUVDS013eHhfaER3ZjlKbTgydUFwR1NzVVA5VEdtOTVoTVFlNmNOdE5PcWRIQQ?oc=5",
+   "d": "2026-12-02",
+   "s": "gnews-state",
+   "x": "Regulatory Roundup—November 2026: FDA Leadership Changes, CGT Potency Guidance, GLP-1s Scrutiny in Europe PharmTech.com",
    "c": "Regulation"
   },
   {
@@ -426,6 +466,14 @@ window.FEED={
    "s": "gnews-anab",
    "x": "Black-market peptide use in New Zealand, by the numbers The Spinoff",
    "c": "Safety"
+  },
+  {
+   "t": "BofA cuts Hims and Hers stock price target on Kentucky peptide ban - Investing.com",
+   "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLUVZdElCUGhQdThwbzQtbnpFYmd5NGoxck10aHNQX0R2X2JoTnNFZi02bkMtNjRzM2FRQjhEdlZTV0Nrc3ZWRGZTYUdyazgteklTR3lRUkVWeUs2YkR5X1hTUU5WZE9KcjduSWo0VkJDQUFqTFM0NnA1cmktZU5KeWJKaHNaTTdDS19yQ2NaREgxT0o3bGlWTzNfZkpwSjdlelUtZVVEb1hxbE9EcWhtNURCRzYyUW9DREQ1OGFHRmRZV3Rj?oc=5",
+   "d": "2026-11-20",
+   "s": "gnews-state",
+   "x": "BofA cuts Hims and Hers stock price target on Kentucky peptide ban Investing.com",
+   "c": "Regulation"
   },
   {
    "t": "peptide compounding may curb gray market but broaden demand - Nutrition Insight",
@@ -1156,14 +1204,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "What Labs Need to Know about Peptides in 2027 - Labcompare",
-   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTG9sbWdTbmxWTWJTaE9EYmo5c0JHajQzUTV4UXpsUnFiU29TQWdxMm5oQXVjeDllOHpLWS00em15TXA5MGJlQV90RnVlOTZPQ1BOdDhPaWM3VS11MWRIUmJYNThUZElGaG1TS09KTU1IdXp5VDVVZER2cE9adHBjeU5xZWYwX3lNRk91OGo2N1k0UFN5akZBanVoeWVSSGZqZVk4?oc=5",
-   "d": "2026-10-27",
-   "s": "gnews-state",
-   "x": "What Labs Need to Know about Peptides in 2027 Labcompare",
-   "c": "Regulation"
-  },
-  {
    "t": "Can SARMs Cause Erectile Dysfunction? - View ZfUOg2OeM - Tuniscope",
    "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc0gwRHFDT284aXBUZFBrTEtNUEVDTjFKcTIzSXZZbW50bnVubnFyc0FGOUtJUzhHVVBlMnlKa2ktYXFhY2I2cEliS2p4SWVvSTYyVWlVTTNPOHhkRDR0YjZoVXhxR1BBRGR2dkVQR1Bxek1LeXVubjBmejk4RUJnSS1rZTRKRlFWX2lkZFotTEhwSHdvN2tlTzlybVc5TUhubXc3bjdPM3VZbGgxNWpLdTg3c2FQek52VVpCWGFwdEd6VmVjWUtMYkJ1MU5ZOXl1RXFvRnd0ZThxQQ?oc=5",
    "d": "2026-10-27",
@@ -1297,14 +1337,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "Beyond the peptide hype: Which treatments have FDA approval? - deltanews.tv",
-   "l": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSExjNXM5cTJ1YzhvOUxpTHFxanZKY3JOR3drLVVFaUdGcmFxdy1oTVN6c2N0QlVjSXY0ZllwdzhHYzNVazFuUmRJTWw5eUh0cmJ6S21jYkpsSlZjQzlybDNhdUJ3bkRQY3lkTEhQOHlXWTE5eW8yREFQMGZmWmZ5aVpfOTBvS3p0Z2Y0VE5UdDdsUVhwaVZ4bEZtYnpPbXl3dnJodlRwSmM4bkxrUjFsbTAtcFR6OXR0c1ZsMTh1RzM1eVk1YURVd3FZTUZoLXBGMkNPRkkzRVE0cVVJVU5wY3NxU0hkZw?oc=5",
-   "d": "2026-10-20",
-   "s": "gnews-state",
-   "x": "Beyond the peptide hype: Which treatments have FDA approval? deltanews.tv",
-   "c": "Regulation"
-  },
-  {
    "t": "Drug Ring Broken Up: 26 Arrested in Trento and Brescia - italien.news",
    "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ3RFa1c3Smd0T2MtNFVrcU0wUGNIQ05kNVFaY0N0V3JuM3hfVUlRVFk3OWtKbFJJV1FIamd4Y2ZYVWZmN19jTDRvUmRWcG9jQTJyc2dpMWFOSDNJaFdTY0h0aGk2aGxJVUVlZHFjbWx6cHNGRGE2ZlU4ajc3ODE3ZkVVZDZZU3o2cEttTW1qWWU3VkJqbmZ0ckduQQ?oc=5",
    "d": "2026-10-20",
@@ -1326,14 +1358,6 @@ window.FEED={
    "d": "2026-10-16",
    "s": "fda-drugs",
    "x": "Counterfeit (fake or falsified) medicines may be harmful to your health because while being passed off as authentic, may contain the wrong ingredients, contain too much, too little or no active ingredient at all or contain other harmful ingredients."
-  },
-  {
-   "t": "Suspected steroids, drugs seized on Norfolk Island - Canberra CityNews",
-   "l": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYW1BMmxRUEY4SWZGd1laRzdYYVd2VkhaN2VOeWpuLVpZU3V1WGlIdU5CQ2hZbk52Z3BGMUIzWmFzNW9YRHFoQktpS250Y2UzQ2xDQUtPNTNFRWFrQzVqZzlOVUEySFA5dXZIUXJqOGR4bXplc25KeUpxQTRhZTYtbnNkNVF4dw?oc=5",
-   "d": "2026-10-16",
-   "s": "gnews-anab",
-   "x": "Suspected steroids, drugs seized on Norfolk Island Canberra CityNews",
-   "c": "Safety"
   },
   {
    "t": "Advisory Committee; Cellular, Tissue, and Gene Therapies Advisory Committee; Renewal",
