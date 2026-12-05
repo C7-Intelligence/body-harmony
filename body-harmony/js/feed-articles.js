@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-04T20:57Z",
+ "generated": "2026-12-05T07:59Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-04T20:57Z",
+   "checked": "2026-12-05T07:59Z",
    "ok": true,
-   "new": 105,
-   "seen": 129,
-   "lastOk": "2026-12-04T20:57Z"
+   "new": 104,
+   "seen": 124,
+   "lastOk": "2026-12-05T07:59Z"
   },
   {
    "id": "epmc",
@@ -19,10 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-04T20:57Z",
-   "ok": true,
-   "new": 36,
-   "seen": 45,
+   "checked": "2026-12-05T07:59Z",
+   "ok": false,
+   "error": "The read operation timed out",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-04T20:57Z"
   },
   {
@@ -31,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-04T20:57Z",
+   "checked": "2026-12-05T07:59Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-04T20:57Z"
+   "lastOk": "2026-12-05T07:59Z"
   },
   {
    "id": "bpd",
@@ -43,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-04T20:57Z",
+   "checked": "2026-12-05T07:59Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-04T20:57Z"
+   "lastOk": "2026-12-05T07:59Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +56,22 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-04T20:57Z",
+   "checked": "2026-12-05T07:59Z",
    "ok": true,
-   "new": 3,
-   "seen": 7,
-   "lastOk": "2026-12-04T20:57Z"
+   "new": 1,
+   "seen": 9,
+   "lastOk": "2026-12-05T07:59Z"
   }
  ],
  "items": [
+  {
+   "t": "FDA issues vision loss warning on GLP-1 medication: HealthLink - KING5.com",
+   "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmcxU1h5N2F0WXZCX2lFMWRaZG94NVpMbEJ4a3NiV0g0QkJCYWR2STNWMXQtVENlcEgweThvUUxyZVlhOWlDam56aWluYTdYNFF5OGlfaHdEMWZsVTAxcC1nZ1J3RHk4ZV9nejJZZG9JeG9oUE9xLTM1bHlhazRCOHd2TkhvQzhKbk9zRUNQSU9oY3huellwRDhVeFVFQVllR3RidGUxRFFvcXBob0xJLWJZME5QcEpQbE4yR1ZTdFhDSVBOSEtJU3NhX1lxSGpDUG5YU1JVTEtzY0dn?oc=5",
+   "d": "2026-12-05",
+   "s": "gnews-a",
+   "x": "FDA issues vision loss warning on GLP-1 medication: HealthLink KING5.com",
+   "c": "Industry"
+  },
   {
    "t": "Ready or not, here we come: Third generation GLP-1 agonists are coming - Drexel Triangle",
    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KTUNwWFpMYjRqMzBHcmdOOTduSWpHRTYwS0ZJLVFndGlLRHFsZ1FJakp4c1dHU1pPVVVIU3dXRjh3blBiYUtCNHkyWGRTTGdmdmN6SmdDNW1uenNCN1VycTc5X1VMTWhLQUsxdEV3Z1UyN3M?oc=5",
@@ -80,11 +89,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Biohacking Clinics Hit the Mainstream: What's on the 2026 Menu? - Trend Hunter",
+   "t": "Biohacking Clinics Hit the Mainstream. Here’s What the 2026 Menu Actually Costs - Trend Hunter",
    "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSENVcWkwbElPQ2ZybVFtYzNvaUdOWnUxc3lUV05sanJXbnhjMF9sZ3UyX2pNR3V2cWkwQkQ3X252dHNkMzZIRzVMWGoyUkJ2VFBPV3l6TTc5YzVIV1ZMZXR2Q1NMT2ZYSHlPQ3E4TndtX0xLb3NoeUczNC0ybGRINFJwdWZGd3pQXzQyVkxjMkFlR2tGdVZOX01LQnVyTDRwZHB5WjV3?oc=5",
    "d": "2026-12-04",
    "s": "gnews-gh",
-   "x": "Biohacking Clinics Hit the Mainstream: What's on the 2026 Menu? Trend Hunter",
+   "x": "Biohacking Clinics Hit the Mainstream. Here’s What the 2026 Menu Actually Costs Trend Hunter",
    "c": "Industry"
   },
   {
@@ -528,14 +537,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Peptide Black Friday Sale 2026: Kylo Peptides Announces Buy One, Get One Free on Research Peptides - The Manila Times",
-   "l": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMDhocGx1LTF0dkZpbVRHZmhmUmxJV3h5WkZzTmxRb01EOUxyTGRvUS1OWFZqV3VLYWFoRE9UNDZTczlGdDVWOW93Q3RpeEpnaWd5ZnVxTXk0T01rU0QxVDR1NXVjSTNSQzdGd0JGLTlRRFhRQlRZTEotWjZIeTRXUU0wUGZ4U0M1VWoxUHpucFBuaGxQYWUzbEYzblRoWXNWUmpiVVh1NXZEUmN3SXhKSnczbEFMd2NGQXlOVFp1bFNIdWFUbF9idl9nODEyYjdqd2hKNDlISW00WlBEX21haHEwM19wN2NZOW9ZRHBXSE1DQmhySVRnbmJLejktZlnSAYQCQVVfeXFMUDVXSnpWa25GN3Y2QndGMEFKMzh4b09uY3c5c0l0VTZuMHNFQU1lLXYtS0pOaVRLOXdYcXBkU3FfSEtzNG45MnQ5R05zZWRnVVA0ZnhCaHVCcHJpNTF4clYxNlhNUHFCVWM5aWo5cWhocUxEYWowQVRsSU16QjYwNml4TVA4Q0FwTVZBT0MtYWNWMHlJZGNkS1NGRHJOd095MzJpY1JldklTNTFfeXNFMGg4Q2RWSTFUTThLNTU0SmJsbGprbEQwNUFHZHFlYVF4U2NpdEZiakZaYzJBN0JqQlpwLUNkTHpvbUVjRGdKQmRFSTlIck9UYjVzNElINU1keWRxRjA?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "Peptide Black Friday Sale 2026: Kylo Peptides Announces Buy One, Get One Free on Research Peptides The Manila Times",
-   "c": "Industry"
-  },
-  {
    "t": "Living Better, Longer - City Lifestyle",
    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VQ0VJaDdWLWV1eE5MQUZIX0VrTDIzNF9MY1VfaDZyQjRpQjZLYWhvY1lHWEN6U0Rnei0ta3pWRUhHckphaDYwSnFzVlBaRUVNc0R4d3lpRUJaM09takpzdFc1YURhUQ?oc=5",
    "d": "2026-11-25",
@@ -630,6 +631,14 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Future Cardiol · Farzam K.",
    "c": "Research"
+  },
+  {
+   "t": "Rs 60,000 for an IV drip to stay young? Inside India’s longevity craze - The Indian Express",
+   "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0pvNmk4aFJZb203TkxMY21NcHUtUDc3ZFlrNjQxZy01MmVSckk4T0xoVHZsdTh3UlR6Tlc3VV96bVNkRFBOdFlJR1FrQThMTGRZNGdnTnJnWWRwNDZoVUZOWk5uTFYtUERmNE5PaWRCVVRtanlDVm90MDVBbHNwQ05DZWJMM3VYcUtpQlZwbG5GSmE1aTF6UExGa2ktQjdGRkxCWXFEdmJEb1k5UUFROTZXZEZFa25WWm9ZZdIBwwFBVV95cUxOOTdyUVB3emdlX1EzVUZxSTBQTXVWd09jajhzX2ZLZEdmdWZSR2FxaGYtb0FIQUR4cy1kaU41c3ZSWHExazlMd01tRU92N0FWSHVSMVN5NFpSRG5FTUhKVDdEak51OVMtOV9lZjV2dmxQcFhDcEdITF9BZHUtV01fenFWZ1drNE5zRlRnUUdyTXpGZV9JTUg5RzNGOGlST0NDelFhQnBOeTBleTJ4T2stWDZSV1AyZHJyZkhaMUdxNWprOEk?oc=5",
+   "d": "2026-11-22",
+   "s": "gnews-gh",
+   "x": "Rs 60,000 for an IV drip to stay young? Inside India’s longevity craze The Indian Express",
+   "c": "Industry"
   },
   {
    "t": "Blue Interactive Agency Publishes New Resource on Peptide Therapy SEO as Patient Search Trends Reshape Healthcare Marketing - Milwaukee Journal Sentinel",
@@ -837,14 +846,6 @@ window.FEED_ART={
    "d": "2026-11-12",
    "s": "bpd",
    "x": "The deal will support a sprawling Phase 3 program for a monthly GLP-1 shot Pfizer acquired by winning a bidding war for the drug’s previous owner, Metsera.",
-   "c": "Industry"
-  },
-  {
-   "t": "Serotonin Anti-Aging Centers Founder Puts a Physician-Led Longevity Clinic Inside New York Sports Club - The Manila Times",
-   "l": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYUNJdTVfUEhpV3ZKdldkWDFGdlM2UTM2QUhfcWh0Si1lZEZvUlctNksteU8xdGxMTkRQZEZOMEFvb3hvQ3hmZy1RazNCX1FWYkdBN1ZNeXJoM3RPNVFwSDF5ekZzVl9vckxEeGF0bkRjd055TDVWWkxDMXYzU0VTMU8xejZaNHJUMk4yRXlDeVBCMDdkM0VkMlhPZVphdThsZVhndGRrV3gtLXlpMnNNVTlWSkZlaUFNNGFqWmhnX1VobDFnbDdnV2ZuQ2tIcEVZWFNNLXFBNnAwOF9sNGdHRHA5a25yRHNNNWFEWWtRdW5FeUFmQlRyb3pQYjl1TVJ0YWJfUmxRX3NXNHN00gGMAkFVX3lxTE1hQ0l1NV9QSGlXdkp2V2RYMUZ2UzZRMzZBSF9xaHRKLWVkRm9SVy02Sy15TzF0bExORFBkRk4wQW9veG9DeGZnLVFrM0JfUVZiR0E3Vk15cmgzdE81UXBIMXl6RnNWX29yTER4YXRuRGN3TnlMNVZaTEMxdjNTRVMxTzF6Nlo0clQyTjJFeUN5UEIwN2QzRWQyWE9lWmF1OGxlWGd0ZGtXeC0teWkyc01VOVZKRmVpQU00YWpaaGdfVWhsMWdsN2dXZm5Da0hwRVlYU00tcUE2cDA4X2w0Z0dEcDlrbnJEc001YURZa1F1bkV5QWZCVHJvelBiOXVNUnRhYl9SbFFfc1c0c3Q?oc=5",
-   "d": "2026-11-12",
-   "s": "gnews-gh",
-   "x": "Serotonin Anti-Aging Centers Founder Puts a Physician-Led Longevity Clinic Inside New York Sports Club The Manila Times",
    "c": "Industry"
   },
   {
