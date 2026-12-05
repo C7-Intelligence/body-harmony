@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-05T07:59Z",
+ "generated": "2026-12-05T20:39Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T07:59Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
-   "new": 104,
-   "seen": 124,
-   "lastOk": "2026-12-05T07:59Z"
+   "new": 97,
+   "seen": 116,
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "epmc",
@@ -19,12 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-05T07:59Z",
-   "ok": false,
-   "error": "The read operation timed out",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-04T20:57Z"
+   "checked": "2026-12-05T20:39Z",
+   "ok": true,
+   "new": 32,
+   "seen": 45,
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T07:59Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-05T07:59Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T07:59Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-05T07:59Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "gnews-gh",
@@ -56,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T07:59Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 1,
-   "seen": 9,
-   "lastOk": "2026-12-05T07:59Z"
+   "seen": 10,
+   "lastOk": "2026-12-05T20:39Z"
   }
  ],
  "items": [
@@ -70,6 +69,22 @@ window.FEED_ART={
    "d": "2026-12-05",
    "s": "gnews-a",
    "x": "FDA issues vision loss warning on GLP-1 medication: HealthLink KING5.com",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptide warning for Australians amid claims of a fake testing website and impure products being sold online - 7NEWS",
+   "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcnUxNVJjV2V2SUVfREhKX0RzbjdOc1NwTElDZVp3QzJoclFtQlBZTlZWTHlPN1ZOdEY1TlJmcTVJOUNxX0RlWjV0bHZ2al9uNHlvNG5HWG5DYVh1SUlvaTNFZER1cXZoYTJDNEVfNGlBb1IzSzJXRWxVNWV3RjZubG1YbnpuVGtPNndaMEdFQmlKY3NMTzhwSUFWSzc4cUNteTBPVkdVcmtPOFlXLWt6YmNpVmtaTXFmQndLRlowdzJVcFl0R3NtWVBQN3FMLXU1RUZwTElFMEhuaXg5ZmZJMHdOUDMxeURBcTR0UlhrOVlMd1U2UTBFYmZMSdIBgAJBVV95cUxNeVRiUFlTOTBEX1N0Rm5rRkhpdXZzMTh3akRKX29HcFkxZ0U3cjdvbWV3YzkwUXBHWUxkU2tEdy0wQkp1aU5xVVV2MGxaVDFqRGpHUUdiWHFTN2JFbUVvcFd4SEo1OERHdzB3OHg2YnlzdXRjVzNBakU5OEVCZDRBdkdENzZDZE1pYXVpUTBxSWpKanJaUzItY0FVZzZpM3UwbHFibWgycEZGQmVWeUZzb1dRZHRRZVY5d0o5Zk5PczFLaDhVV3NxNXJyVVVlaFZRTUZLV3o5UU8xeGt5cDR1WVJXaml4U19DNTNiNlQ3NXZ4RGRQUzBWUmhMWTFqZnJw?oc=5",
+   "d": "2026-12-05",
+   "s": "gnews-a",
+   "x": "Peptide warning for Australians amid claims of a fake testing website and impure products being sold online 7NEWS",
+   "c": "Industry"
+  },
+  {
+   "t": "Longevity Clinics Are Booming. Here’s What Comes Nex - Trend Hunter",
+   "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2ZNRkNhWVNwenY2U2dWQ3ZCWnZocHpzdEw0aDNnUlRwaGhJZkh3Z0xLUGc3ZDNzTHlLUUFYMUgtbWlTazRRUUthTXNNU2dFcExVRnhnNGZkNGxyQmxqVWpCYnJhd1AyM2JqMHdHVWpjX09oSFF4NWt2a2QtOENPVUgzNzJpTGFyYm11STBUMndQcHVMemh6Z2JQMDR5enk1Umc0clMwVlRiRld5WlRmcVd6azFYSF9SdG5pQld2dk43b2c?oc=5",
+   "d": "2026-12-05",
+   "s": "gnews-gh",
+   "x": "Longevity Clinics Are Booming. Here’s What Comes Nex Trend Hunter",
    "c": "Industry"
   },
   {
@@ -113,6 +128,22 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "8 Retatrutide Side Effects You Should Know About - GoodRx",
+   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5",
+   "d": "2026-12-04",
+   "s": "gnews-a",
+   "x": "8 Retatrutide Side Effects You Should Know About GoodRx",
+   "c": "Industry"
+  },
+  {
+   "t": "The History of Steroids: Key Milestones and Current Insights.",
+   "l": "https://doi.org/10.1016/j.jsbmb.2026.107161",
+   "d": "2026-12-04",
+   "s": "epmc",
+   "x": "J Steroid Biochem Mol Biol · Kuzminac I.",
+   "c": "Research"
+  },
+  {
    "t": "Patients Losing Zepbound Coverage Are Turning to Store-Bought Tirzepatide Peptides—But Specialists Warn of Dosing and Sterility Risks - Medical Daily",
    "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVNRT0F1a1BqSTF2S0FsMjY5Y1pVYXVOZTVFaDZrZ1BtSll1aEY1ZGVEbVI5UDI2ZmQ2eG8xVlIxUTZwcVU0em1lVGdpLUtkMmJXbVlfWndkZGU1bUtEdzBTMUk3QjBwRGNVNWF1QjBhRzR6MG9jcWxnSTVyUF9HSHhJbzY0eUkzX2pDU00tTzRsN0NPRDRCS1ZIa3Q?oc=5",
    "d": "2026-12-03",
@@ -153,11 +184,11 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "8 Retatrutide Side Effects You Should Know About - GoodRx",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5",
-   "d": "2026-12-02",
+   "t": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance - Yahoo Finance",
+   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLTAwZVFBTXBERTRSWTBIV3E0aW1FanNKeWlzbEtCSDV3QldNa2dTeEh5NkVqMWlvRkxWTkJmbDBhWTY2NEFQcFNKZUtzeF9CWC0zQ2xxbUQzVXVtcmVOWkpmOEswZGJTWHR0WnlBQjhiZk5pWWFzQ0hyOHJEYXc2QWZvRVNLdGhqbWhCVkZTQmQ5UTdzUF9BLWg3bHNhcWNqcl9Z?oc=5",
+   "d": "2026-12-03",
    "s": "gnews-a",
-   "x": "8 Retatrutide Side Effects You Should Know About GoodRx",
+   "x": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance Yahoo Finance",
    "c": "Industry"
   },
   {
@@ -326,6 +357,14 @@ window.FEED_ART={
    "d": "2026-12-01",
    "s": "epmc",
    "x": "J Biochem Mol Toxicol · Huang D, Zhang Y, Huang H, Yang M, Duan Y, Wang Z.",
+   "c": "Research"
+  },
+  {
+   "t": "Abstract Supplement: Basic Science and Pathogenesis.",
+   "l": "https://doi.org/10.1002/alz71965_002858",
+   "d": "2026-12-01",
+   "s": "epmc",
+   "x": "Alzheimers Dement · Wu S, Lee C, Pike C.",
    "c": "Research"
   },
   {
@@ -518,22 +557,6 @@ window.FEED_ART={
    "d": "2026-11-25",
    "s": "gnews-a",
    "x": "Fears US “peptide party” craze could spread to Britain amid safety concerns Deadline News",
-   "c": "Industry"
-  },
-  {
-   "t": "Kylo Peptides Sets Out to Make High-Purity Research Peptides More Accessible - mykxlg.com",
-   "l": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQR0JYVV9XSXphWGcwSUlSWVRZTGxobEZ1UkZFbVdrak8zeXdwTGgtYWNGc2h6NXNCVjQ1WWlCcUNYQU16V0dFVDBqWGppM29iYVV3X05rTXJHM2ZvNHV0VGhXQVFyVEZNenRubmhtZ3NQOXBQN0Faa0tvZDhkSFhiOG16WHpsbXlxdWlGU2VVOVppMzJweTExVm1YdVBVN0xGVHNJV3RzUnRJdk4zQm1HME9sOHZQV1hJUWVIVlZma01fWlE2Xzlhbm0ybUptVDh0eU5PcVg5ZnoxQXBhRnBQYnJoWkdBZTdYMl9FWmkwUS1GWEx0VDNvNThodFdPZmNJNHNhWlpNX253Qi14?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "Kylo Peptides Sets Out to Make High-Purity Research Peptides More Accessible mykxlg.com",
-   "c": "Industry"
-  },
-  {
-   "t": "Kylo Peptides Sets Out to Make High-Purity Research Peptides More Accessible - lincolnjournal.com",
-   "l": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNTG5RcU9xN2FlQUdQTGJoQmxqdk9WZmFoSy1lRzVINHQ0WmRmWTR3cEk3SDNHclJ3U3BJUENMR2Q2UlczNkdyQkJHVjNYTXI4UzAwSGc0UVRSek43UlVtcjd2QWwxVzk4UEJscHB2SlBmR24xTHNDZlZ4WE04bFdDYlJxejlPQjJLd1ZwQ044aE91QVE4WnZ3Z01wTmU0WmJhbk02UVVQV3YtbV9JRGNXZkFJYlM5cmo0ZzZSclRvWThqRWNxVWI5bzcwLV9BRHUxWndIV2hoMkhsOWxoUDBSVk80X3NhVW5NSF91Tnc2cmVmNHdlWVFZQ3lpTGhpMTdaNEtKcks5UEU3Y2hNUXdBaVhOck1hNkE?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "Kylo Peptides Sets Out to Make High-Purity Research Peptides More Accessible lincolnjournal.com",
    "c": "Industry"
   },
   {
@@ -809,14 +832,6 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "Longevity Clinic Palm Beach Gardens FL: How Proactive, Data-Led Care Works - South Florida Reporter",
-   "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObktwdEZPa0NoYnRQY3k2NnJJRHhPWDJ5UUVPV19nQUlUTDdmRW4zbEZHMm5ZM2R6YjJhc0FoeDF0T19EZEkwc0UyRjJiaVVUNTR6RHRpZURrcEItSG1od2Y5WjJ4cWQxX2JPZ2FVN2psSFNWVThOaHUzWURkU2xaRmEwS3QyWk80X2VCNDYyU3ZsZWMyVmdEQmlCMHo4ckhESllqYkJ1anktUQ?oc=5",
-   "d": "2026-11-13",
-   "s": "gnews-gh",
-   "x": "Longevity Clinic Palm Beach Gardens FL: How Proactive, Data-Led Care Works South Florida Reporter",
-   "c": "Industry"
-  },
-  {
    "t": "STAT+: Pharmalittle: We’re reading about Lilly conflict questions, a DEA OK for a narcolepsy pill, and more",
    "l": "https://www.statnews.com/pharmalot/2026/11/13/lilly-conflict-questions-dea-okays-takeda-narcolepsy-pill/?utm_campaign=rss",
    "d": "2026-11-13",
@@ -969,19 +984,19 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "Weight management in people with HIV.",
+   "l": "https://doi.org/10.1016/s2352-3018(26)00229-8",
+   "d": "2026-11-09",
+   "s": "epmc",
+   "x": "Lancet HIV · Manne-Goehler J, Magodoro I, Crabtree Ramírez B, Venter WDF.",
+   "c": "Research"
+  },
+  {
    "t": "Retatrutide Once Weekly in Adults with Knee Osteoarthritis Pain and Obesity.",
    "l": "https://doi.org/10.1056/nejmoa2610676",
    "d": "2026-11-08",
    "s": "epmc",
    "x": "N Engl J Med · Schnitzer TJ, Hunter DJ, Conaghan PG, Sharma AM, Pedersen SD, Chen K, Park SY, Makarova N, Giblin K, Forrester T, TRIUMPH-4 and TRIUMPH-1-OA Investigators.",
-   "c": "Research"
-  },
-  {
-   "t": "Weight management in people with HIV.",
-   "l": "https://doi.org/10.1016/s2352-3018(26)00229-8",
-   "d": "2026-11-08",
-   "s": "epmc",
-   "x": "Lancet HIV · Manne-Goehler J, Magodoro I, Ramírez BC, Venter WDF.",
    "c": "Research"
   },
   {
@@ -1038,21 +1053,6 @@ window.FEED_ART={
    "d": "2026-11-01",
    "s": "epmc",
    "x": "Endocrinol Diabetes Metab · Wang Y, Liu Z, Wang S, Lv C, El-Seedi HR, Khalifa SAM, Wang H."
-  },
-  {
-   "t": "Unapproved GLP-1 Drugs Retatrutide and Zenagamtide Sold Online Are No Bargain.",
-   "l": "https://doi.org/10.1001/jama.2026.20514",
-   "d": "2026-11-01",
-   "s": "epmc",
-   "x": "JAMA · Rubin R."
-  },
-  {
-   "t": "Digital Health Technologies and the Widening Universe of Clinical Trial Data: From Data to Decision.",
-   "l": "https://doi.org/10.1111/cts.70773",
-   "d": "2026-11-01",
-   "s": "epmc",
-   "x": "Clin Transl Sci · Wagner JA, Benko C, Hurry DB.",
-   "c": "Research"
   },
   {
    "t": "STAT+: Pharmalittle: We’re reading about a new policy for compounding peptides, a PBM disclosure rule, and more",

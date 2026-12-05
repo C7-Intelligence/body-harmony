@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-05T07:58Z",
+ "generated": "2026-12-05T20:39Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "fierce",
@@ -67,11 +67,11 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 3,
    "seen": 3,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "gnews",
@@ -79,11 +79,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
-   "new": 170,
+   "new": 171,
    "seen": 192,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "fda-recalls",
@@ -91,11 +91,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "fda-consumer",
@@ -103,7 +103,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -115,11 +115,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "fr-hhs",
@@ -127,11 +127,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "doj",
@@ -139,11 +139,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "usada",
@@ -151,11 +151,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "mhra",
@@ -163,11 +163,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-05T07:58Z"
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "gnews-state",
@@ -175,11 +175,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 0,
-   "seen": 13,
-   "lastOk": "2026-12-05T07:58Z"
+   "seen": 11,
+   "lastOk": "2026-12-05T20:39Z"
   },
   {
    "id": "gnews-anab",
@@ -187,11 +187,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T07:58Z",
+   "checked": "2026-12-05T20:39Z",
    "ok": true,
    "new": 1,
-   "seen": 11,
-   "lastOk": "2026-12-05T07:58Z"
+   "seen": 10,
+   "lastOk": "2026-12-05T20:39Z"
   }
  ],
  "items": [
@@ -249,6 +249,14 @@ window.FEED={
    "d": "2026-12-04",
    "s": "gnews-anab",
    "x": "Malaga province laboratory producing illegal drugs and anabolic steroids raided following young man's death Sur in English",
+   "c": "Safety"
+  },
+  {
+   "t": "The Civil Guard arrests eight people for manufacturing illegal drugs - Confidencial Digital",
+   "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZnVMRjVnSGpXa3oyYnpGejB0NFQ5ejdNQWc0UHRCY2NTRC1pM1cxS2ptN1F6THotbmQxQkJQdmJqUmliRThuWTBqa0liY2xFVzJBbVlXamhoWWYyWDItOHA0eEtuaVR3VFdROTNkZnRnMjlaS0lIRHlvVWgyRy1HT3NVNHhQUWhVaW1NYi1OMjMyUXppVElUZG9ndUU0RXJhd3V0azFlSENkMC1tdTREYnF4RENKLTBITmxwVDVHNFZZU1l6aExqNDdnamhScVZZcGFXQ3VaU1oycE42STl4aE1n0gHnAUFVX3lxTE1LQ2RSZ09ROTdqT0RTQ2JFQ1hob0ZrTUN5M2RqRTJ3TXVyVnVfZ2J6dFVsbC1PaFdEUnFEWmp1VVdfVnI1bzNUVXZkeU5MOHhMa01HdDZ5NU9TNnAxRXNIR1NLYjBlYnZ5eDFVOXRHN1BBaVktbUljZkNjbEF4aHdpaERJb0JITkM2eVFGRjlRN01yUHk0YlZ3SnNGT284V3FqdUNMZlJweEVNUlExLWRKaXdSTG5kazh3eEFMQ09vNGxMZUxIZ0VzZzJPMEI4N185UlVVbmh0dTRodlhJLVFkaDdCRUdyTQ?oc=5",
+   "d": "2026-12-04",
+   "s": "gnews-anab",
+   "x": "The Civil Guard arrests eight people for manufacturing illegal drugs Confidencial Digital",
    "c": "Safety"
   },
   {
@@ -494,7 +502,7 @@ window.FEED={
   {
    "t": "Not So Fast: Kentucky Holds the Line on Peptide Compounding - The National Law Review",
    "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDY0UXdZSTFWT21YNEoyRmxtZzdEZmpBTlNnZUV0dVNELXlWREVzYjB6OTE0bmw0dUZkRFFiWDEtcXpicXhYYkhwejRHUmJPRWNFc1oyU1JUUlkyM0xaamh6TDIxdHhRcWRmNXFNWWNpUlcyaUtsWWhRN1U1STRHS1ZCLVJ0ZVNOYnpvUdIBkgFBVV95cUxQZ2x0SDR5czlkLXptdi16T25Cd2hWdzNFV29FT2VpQTFmTTJ3bzk1LWpuc0J4TEVHTnRyVFR0RExhVXdFa0xlWklqTXdWT09ZSXgwRWhRLUpvMjVIMGdua29rVjNIdjhMbERwbXhfdlBhQUZOYzk1V3Jkdk12TV9Tc0JZMHU0c2ZCS2VGNWxORlBNdw?oc=5",
-   "d": "2026-11-21",
+   "d": "2026-11-22",
    "s": "gnews-state",
    "x": "Not So Fast: Kentucky Holds the Line on Peptide Compounding The National Law Review",
    "c": "Regulation"
@@ -1264,14 +1272,6 @@ window.FEED={
    "d": "2026-10-23",
    "s": "gnews-anab",
    "x": "Phoenix SARMs Seller Gets Four Months in Prison as Judge Shuts His Company and Orders $1.8 Million Forfeited Medical Daily",
-   "c": "Safety"
-  },
-  {
-   "t": "British lifter Marcus Harrison handed six-year suspension - Inside The Games",
-   "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXNBd3lpcEJNRTJLMGk0Wl9YdFdOV1Fnd25KZTNUaEJEbjVkNDdQYTFMYlNiVWFjeW90X1FHX0UzZkVCTC15R2l1SUJmTXpGVUJ3emRXMTQyWjFyNDFkMDlyNlhGdm9JOEZmX3NMTFNWT3N3bmR2dnVJYnNWb2RSWXJ0ZzZsaFRGT1JGR0tRVUJHS0pDaDJlVmZCazA?oc=5",
-   "d": "2026-10-23",
-   "s": "gnews-anab",
-   "x": "British lifter Marcus Harrison handed six-year suspension Inside The Games",
    "c": "Safety"
   },
   {
