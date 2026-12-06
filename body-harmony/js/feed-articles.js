@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-06T07:46Z",
+ "generated": "2026-12-06T20:41Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,12 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-06T07:46Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-05T20:39Z"
+   "checked": "2026-12-06T20:41Z",
+   "ok": true,
+   "new": 94,
+   "seen": 117,
+   "lastOk": "2026-12-06T20:41Z"
   },
   {
    "id": "epmc",
@@ -20,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-06T07:46Z",
+   "checked": "2026-12-06T20:41Z",
    "ok": true,
    "new": 30,
    "seen": 45,
-   "lastOk": "2026-12-06T07:46Z"
+   "lastOk": "2026-12-06T20:41Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-06T07:46Z",
+   "checked": "2026-12-06T20:41Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-06T07:46Z"
+   "lastOk": "2026-12-06T20:41Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-06T07:46Z",
+   "checked": "2026-12-06T20:41Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-06T07:46Z"
+   "lastOk": "2026-12-06T20:41Z"
   },
   {
    "id": "gnews-gh",
@@ -56,14 +55,30 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-06T07:46Z",
+   "checked": "2026-12-06T20:41Z",
    "ok": true,
-   "new": 0,
-   "seen": 11,
-   "lastOk": "2026-12-06T07:46Z"
+   "new": 1,
+   "seen": 10,
+   "lastOk": "2026-12-06T20:41Z"
   }
  ],
  "items": [
+  {
+   "t": "Peptide Marketing Claims: 6 Rules Brands Must Follow - Everything-PR",
+   "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GSHNtaUZfT1pJdnFIN2xWSjJNeFRNRGxMVmpHWmpNWmxmNWl4WTQ4VDJLOG1UMkdvcDBSS0ZXcDYtaDRBZTRXQzMyV1VJQ0xxR0VnWWQ2OEppQXViVFd3?oc=5",
+   "d": "2026-12-06",
+   "s": "gnews-a",
+   "x": "Peptide Marketing Claims: 6 Rules Brands Must Follow Everything-PR",
+   "c": "Industry"
+  },
+  {
+   "t": "Canada Peptides Direct Highlights Quality Standards and Reliable Research Peptide Supply Across Canada - The Manila Times",
+   "l": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUhYWFVvUlQxQkRGdUxxd2dCWjZUVE5veXpwblB6MUE1eE5tTFdWdGY0dVYxekUwUEdmRlVRMDNrMjVGeXVyWlcxT1Q4cmZuUFpySHpHOUZtYThUeWZPR295QUtOZEdXWUpERG9SVVNJQkJJdU02SjcxR2w2b2hhM2hKa3JVcV9tSUhaSzE4bVk1SmlIME5MUEw1R05fbzY1NGFaQnJjNG42cjFfNXloTjl3NjdfMUFfTVhhblpYZ2RTQ0xtS25uMkNTQWhCMVp6WkRiUFdCYkozUHJ4NEZya2RtZjNyc0RISkJlS1EySk4yVEpGSFQ4bmE0RTFVWENfdXZj0gGIAkFVX3lxTFBNclBLaXpmRGNiR3VqOXRCM0JVZGk3S2QyNTdBajFDbVVVTGpvY1FCUkJReV8wQWtldFh3d2w3U2ZDR0JXODFEZ2dIZDZOczVkbklSeERfNGp3N1RjcHhUa1dySHllbTg0aEJFR3NZVmt0VTFZT1VhWUllRV9lUjVVYy00c1g0bTVRYWF6bkg3NGJDNEtzcm5jR2U5aTJKendqb2p1V1d5OWNMYWVBSEc2MldiWmpuR1JIbFZZQ2ZZUlM2azVtZnNTVjJUZWRtWjhEVTl2WHU5VVRqaXV3MXBjS3VWcGVnb25YVU05c0d1cm91eklUYnJ5bVdEOTVidDZLdnY2MjFzTA?oc=5",
+   "d": "2026-12-06",
+   "s": "gnews-a",
+   "x": "Canada Peptides Direct Highlights Quality Standards and Reliable Research Peptide Supply Across Canada The Manila Times",
+   "c": "Industry"
+  },
   {
    "t": "FDA issues vision loss warning on GLP-1 medication: HealthLink - KING5.com",
    "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmcxU1h5N2F0WXZCX2lFMWRaZG94NVpMbEJ4a3NiV0g0QkJCYWR2STNWMXQtVENlcEgweThvUUxyZVlhOWlDam56aWluYTdYNFF5OGlfaHdEMWZsVTAxcC1nZ1J3RHk4ZV9nejJZZG9JeG9oUE9xLTM1bHlhazRCOHd2TkhvQzhKbk9zRUNQSU9oY3huellwRDhVeFVFQVllR3RidGUxRFFvcXBob0xJLWJZME5QcEpQbE4yR1ZTdFhDSVBOSEtJU3NhX1lxSGpDUG5YU1JVTEtzY0dn?oc=5",
@@ -87,6 +102,38 @@ window.FEED_ART={
    "s": "gnews-gh",
    "x": "Longevity Clinics Are Booming. Here’s What Comes Nex Trend Hunter",
    "c": "Industry"
+  },
+  {
+   "t": "8 Retatrutide Side Effects You Should Know About - GoodRx",
+   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5",
+   "d": "2026-12-05",
+   "s": "gnews-a",
+   "x": "8 Retatrutide Side Effects You Should Know About GoodRx",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly CEO Bets On Weight-Loss Medicine Retatrutide As Next Growth Driver, Says Firm’s Future Has ‘Never Been Brighter’ - Stocktwits",
+   "l": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQ2YwUXdHYjhqV2hkZFBKTFhDSk9BOVlLTXBBSXpKRU8wZndKb0ZkcGIzMTN4ckdoQWJnS282MHRNS1NLdFhBVHB5TVZXU0FEa3QzemFDNzNXNEozZnkzbUtnbDRVNFBuSkI0WDUxbU1GYWx6YVdENXN3aWZyeGVVcno1dWx2WVNlcVEtUGVvVng4Y3ZxSmprZ2xBRnltRFg2MlFuREFHeFZLYUl2Y0g2WHlFcHdmNk90UjM1bGhlNmlVcGJTTTZ5eWlPSFdJNVVxZHY2b3A0Z28tOGdNVUF3SnBhZ1ZGMUxBS2N1R05yc1ZHM0w2UndTYUpUNG5LNUUtbzdjb3lTM0ZlQWh3RGc?oc=5",
+   "d": "2026-12-05",
+   "s": "gnews-a",
+   "x": "Eli Lilly CEO Bets On Weight-Loss Medicine Retatrutide As Next Growth Driver, Says Firm’s Future Has ‘Never Been Brighter’ Stocktwits",
+   "c": "Industry"
+  },
+  {
+   "t": "Comparative review of the pharmacokinetics and pharmacodynamics of GLP-1 receptor agonists.",
+   "l": "https://doi.org/10.1007/s00228-026-04234-0",
+   "d": "2026-12-05",
+   "s": "epmc",
+   "x": "Eur J Clin Pharmacol · Aboelela O, Hazim C, Kabalan J, Macfarlane B, Ching C, Palm D, Jansiz S, De Rubis G.",
+   "c": "Research"
+  },
+  {
+   "t": "Ischemic Postconditioning Attenuates Myocardial Ischemia/Reperfusion Injury and Alters Ferroptosis- and Mitochondrial Quality Control-Associated Markers in Rats.",
+   "l": "https://doi.org/10.1016/j.biocel.2026.107090",
+   "d": "2026-12-05",
+   "s": "epmc",
+   "x": "Int J Biochem Cell Biol · Ozdemir Z, Aslan G, Keskin S, Sahin K, Er B, Bozoglan MY, Sahna E.",
+   "c": "Research"
   },
   {
    "t": "Ready or not, here we come: Third generation GLP-1 agonists are coming - Drexel Triangle",
@@ -129,14 +176,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "8 Retatrutide Side Effects You Should Know About - GoodRx",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5",
-   "d": "2026-12-04",
-   "s": "gnews-a",
-   "x": "8 Retatrutide Side Effects You Should Know About GoodRx",
-   "c": "Industry"
-  },
-  {
    "t": "The History of Steroids: Key Milestones and Current Insights.",
    "l": "https://doi.org/10.1016/j.jsbmb.2026.107161",
    "d": "2026-12-04",
@@ -150,6 +189,14 @@ window.FEED_ART={
    "d": "2026-12-04",
    "s": "gnews-gh",
    "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
+  },
+  {
+   "t": "Are Peptides Legal in Canada? 2026 Regulations, Customs and Lawful Medical Access - Herb.co",
+   "l": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ldkFLV0tEUDNaX3NOcE1SaERoWjhmdXpnX0hKQ0JCb2E4d183bGNHa0V5cm5RUlhhRGwzTUwzWGtPWVctMXhndXBBVGZHTmJSNWs4MXpUQQ?oc=5",
+   "d": "2026-12-04",
+   "s": "gnews-gh",
+   "x": "Are Peptides Legal in Canada? 2026 Regulations, Customs and Lawful Medical Access Herb.co",
    "c": "Industry"
   },
   {
@@ -545,30 +592,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "The Peptide Boom Comes to New Orleans: What “Research Use Only” Means and How to Judge Peptide Quality in 2026 - Big Easy Magazine",
-   "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1BhaUc1Z3Y2anpfcDdOd3Z5U0Vxak5DdDZFSTFHSDBjM0lmQndLV0ZLNDQ4dGJ2bEs0WlRrUkJYRGxfc0RrOXpDWUdkS3NmaFQ1aVNXak5vSUk5cEJxUUFrUThrZnpTcXZGbEMwMERiZVFPMC1yd012NldObVdYbTlIWTBiT1llUVRGdlVxYnQ4ODZibmtyckpGZ0w1R3V3NWx5YnRISjZ2akJrQWV6R0wtVjdGSjZsNjdodVlzdTRvYWlPWEVESUQwR0hXa2x0QnBSSDRvcDJnM21VaFJaQw?oc=5",
-   "d": "2026-11-26",
-   "s": "gnews-a",
-   "x": "The Peptide Boom Comes to New Orleans: What “Research Use Only” Means and How to Judge Peptide Quality in 2026 Big Easy Magazine",
-   "c": "Industry"
-  },
-  {
-   "t": "Regulators close in on unapproved peptides: the evolving regulatory landscape - Maddocks",
-   "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVHU3bVU4c29PeHVic3dVVWkwUDYtMGNpOFZlb0p4VW5wQk9hcDEzU2RTNThYOVNYTzlRZTBQeEE4UE1Ub2JBZlZLUC1zV2xVSVQtTFNEcldwRXM4WDM3RVVRTkpsR3VPX3FleV9teGlBSW5TOVotZzNzMklzQVZzZjFMNlR4NWJoaGNBajNOS2w5QTlEaGRmd1FhZnNjZno2UHpxdjJEV2M3N3ZVSmExVlZ5RQ?oc=5",
-   "d": "2026-11-26",
-   "s": "gnews-a",
-   "x": "Regulators close in on unapproved peptides: the evolving regulatory landscape Maddocks",
-   "c": "Industry"
-  },
-  {
-   "t": "Fears US “peptide party” craze could spread to Britain amid safety concerns - Deadline News",
-   "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWDBPTnQ4a0hLSEZWZ2VaNnBrY1BsUmpORFRBbmd4QlV6MGRmTjhZYm9EeXN1a1FkampUR3B4bWZfU1lJQmt6QVd4X1p1bEw0ckVCZ3hNM1huOGhFTXYwakZEckRBNE9WLU10ZWQ1NnVVQWVfVVVrTlAwX1dFVXBqdk9MLVFicU5LSGMzVWgxUFRhd0xZVEhRN0RFX3d2emwxYUY0R3FTdE1BV0szNzc2WVJTeTduQVnSAb8BQVVfeXFMT2JZY2UzSnN3Z3dtd2RxdGwzb0VCQndRaVpTQktHbVU2Z1ZTUVFhVFdpOEVnLUU2V1p1UUUxVTU0amlGNHN3UENneVhZSXpiekUwTlNCTUxicWFyYllONU5hcGVNdEY1OGVHZUV1MjNrdmljME9tT2N1WlNReGdrR1gtTWhKbzVDZ2s1NW9nNlFkU09vYXU2bjVGOHdtS0dVZnVuMGJlYmMwVDNnRDNqb3VJd01Zc3pSbDI4bjJoOFU?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-a",
-   "x": "Fears US “peptide party” craze could spread to Britain amid safety concerns Deadline News",
-   "c": "Industry"
-  },
-  {
    "t": "Living Better, Longer - City Lifestyle",
    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VQ0VJaDdWLWV1eE5MQUZIX0VrTDIzNF9MY1VfaDZyQjRpQjZLYWhvY1lHWEN6U0Rnei0ta3pWRUhHckphaDYwSnFzVlBaRUVNc0R4d3lpRUJaM09takpzdFc1YURhUQ?oc=5",
    "d": "2026-11-25",
@@ -697,6 +720,14 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "Tetrahedral DNA nanostructure-based delivery of GHK-Cu alleviates inflammation and promotes periodontal tissue repair.",
+   "l": "https://doi.org/10.1016/j.mtbio.2026.103858",
+   "d": "2026-11-19",
+   "s": "epmc",
+   "x": "Mater Today Bio · Sui X, Zhou M, Zhou Q, Li C, Xu H, Qi J, Wei X.",
+   "c": "Research"
+  },
+  {
    "t": "Atlas-HRT.com Launches Online TRT and Men's Health Platform in Florida, as Men Over 40 Look for Clear Answers on Testosterone Therapy - FinancialContent",
    "l": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOY0dJNFRCanBDM0czVkNtaUhqQ01jM0ExakY5aXRIM0N5YTVWR3dSUVNfVGFrWi1OLUpGX0V1NFhySk9iemJrOUZSZjBMTmVjbGVOUEQyTkdkRXZmSzNfZlBXT3Mtak1WQjE4RlhKWGhseVJ1SEtwcDNJOXZjNDQ3LXllTmJtcG9uZkk2UDdvVHktYTVUamNacEFWTW5IZjBPU29xYTFubUZVU0k1NG5hcUp0M3VyR2xqeG9STm1pbUlwd3piRmFBUENtM1pSVXpYejJGZUc4Uks3UGRUNWJjVW9Wa0NzSUFzZ1YzT0F5ME1EMFlGenREczRLOHNfN2ZMRkloRjU4LVRPaGN0SS1mNHBPWEFMV2lRdmwtZw?oc=5",
    "d": "2026-11-18",
@@ -798,14 +829,6 @@ window.FEED_ART={
    "d": "2026-11-16",
    "s": "gnews-gh",
    "x": "Are peptides legal now? What the new HHS policy really means Building Indiana Business",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Coastal Breeze News",
-   "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY0tIcHprUU42N1BfM21lOS12dVJNSFZRV0trT2VnQ1U3cVJORW91UTNudnZacnVIWXJrczBWbUtmMldoUDlwT1pEX2hFZm9QNEFOakZOQzE4QUtUbzFfS1VjbklkWTFwRVAyMDQtWWVhSk8wbDBRdDJYcFpYcllVeXBsc1dNbWRVeG1wRWZiSUZ4ejhOZFZIVlRpUU1oUkk5X3JBX2JoWWV0ZXJwYTdjdEJmMjAzcG96eHZTSUlmZkk?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews-gh",
-   "x": "Are peptides legal now? What the new HHS policy really means Coastal Breeze News",
    "c": "Industry"
   },
   {
@@ -1031,29 +1054,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Expert Opin Pharmacother · Ozgen Saydam B, Yıldız BO.",
    "c": "Research"
-  },
-  {
-   "t": "Clinical and forensic implications of severe liver injury associated with selective androgen receptor modulators and other performance-enhancing drugs advertised on social media.",
-   "l": "https://doi.org/10.1007/s10354-026-01200-4",
-   "d": "2026-11-03",
-   "s": "epmc",
-   "x": "Wien Med Wochenschr · Cuba L, Hasslinger S, Plieger M, Zaekova A, Ferlitsch M.",
-   "c": "Research"
-  },
-  {
-   "t": "Anabolic Androgenic Steroid Use and Myocardial Flow Reserve Among Women.",
-   "l": "https://doi.org/10.1001/jamanetworkopen.2026.42129",
-   "d": "2026-11-02",
-   "s": "epmc",
-   "x": "JAMA Netw Open · Petz AK, Bulut Y, Brandt-Jacobsen N, Rasmussen JJ, Frystyk J, Hasbak P, Kistorp C.",
-   "c": "Research"
-  },
-  {
-   "t": "Global Landscape and Thematic Evolution of Selective GLP-1 Receptor Agonists and GLP-1-Based Multi-Receptor Agonists in Type 2 Diabetes Mellitus: A Bibliometric Analysis.",
-   "l": "https://doi.org/10.1002/edm2.70351",
-   "d": "2026-11-01",
-   "s": "epmc",
-   "x": "Endocrinol Diabetes Metab · Wang Y, Liu Z, Wang S, Lv C, El-Seedi HR, Khalifa SAM, Wang H."
   },
   {
    "t": "STAT+: Pharmalittle: We’re reading about a new policy for compounding peptides, a PBM disclosure rule, and more",
