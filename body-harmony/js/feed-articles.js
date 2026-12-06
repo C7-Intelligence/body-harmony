@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-05T20:39Z",
+ "generated": "2026-12-06T07:46Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,10 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T20:39Z",
-   "ok": true,
-   "new": 97,
-   "seen": 116,
+   "checked": "2026-12-06T07:46Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-05T20:39Z"
   },
   {
@@ -19,11 +20,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:46Z",
    "ok": true,
-   "new": 32,
+   "new": 30,
    "seen": 45,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:46Z"
   },
   {
    "id": "stat",
@@ -31,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:46Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:46Z"
   },
   {
    "id": "bpd",
@@ -43,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:46Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:46Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:46Z",
    "ok": true,
-   "new": 1,
-   "seen": 10,
-   "lastOk": "2026-12-05T20:39Z"
+   "new": 0,
+   "seen": 11,
+   "lastOk": "2026-12-06T07:46Z"
   }
  ],
  "items": [
@@ -142,6 +143,14 @@ window.FEED_ART={
    "s": "epmc",
    "x": "J Steroid Biochem Mol Biol · Kuzminac I.",
    "c": "Research"
+  },
+  {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-04",
+   "s": "gnews-gh",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
   },
   {
    "t": "Patients Losing Zepbound Coverage Are Turning to Store-Bought Tirzepatide Peptides—But Specialists Warn of Dosing and Sterility Risks - Medical Daily",
@@ -582,14 +591,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Ann Epidemiol · Ganson KT, Canada MHR, Obied N, Piatkowski T, Testa A, Nagata JM.",
    "c": "Research"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-gh",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
-   "c": "Industry"
   },
   {
    "t": "STAT+: Alaskan hospitals use AI to improve stroke care, peptides go mainstream, and RSNA 2026",

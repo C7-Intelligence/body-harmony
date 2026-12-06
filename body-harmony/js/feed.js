@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-05T20:39Z",
+ "generated": "2026-12-06T07:45Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "fierce",
@@ -67,11 +67,11 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 3,
    "seen": 3,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "gnews",
@@ -79,11 +79,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 171,
    "seen": 192,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "fda-recalls",
@@ -91,11 +91,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "fda-consumer",
@@ -103,7 +103,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -115,11 +115,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "fr-hhs",
@@ -127,11 +127,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "doj",
@@ -139,11 +139,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "usada",
@@ -151,11 +151,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "mhra",
@@ -163,11 +163,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "gnews-state",
@@ -175,11 +175,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
    "new": 0,
-   "seen": 11,
-   "lastOk": "2026-12-05T20:39Z"
+   "seen": 12,
+   "lastOk": "2026-12-06T07:45Z"
   },
   {
    "id": "gnews-anab",
@@ -187,18 +187,18 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-05T20:39Z",
+   "checked": "2026-12-06T07:45Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 10,
-   "lastOk": "2026-12-05T20:39Z"
+   "lastOk": "2026-12-06T07:45Z"
   }
  ],
  "items": [
   {
    "t": "",
    "l": "https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill",
-   "d": "2026-12-05",
+   "d": "2026-12-06",
    "s": "fierce",
    "x": "Fierce Pharma is launching the weekly Oral GLP-1 Tracker, leveraging analysts’ notes and IQVIA data to monitor prescription trends and shifting market shares as Novo Nordisk's Wegovy pill and Eli Lilly's Foundayo vie to become the go-to oral weight-loss solution for millions.",
    "c": "Industry"
@@ -206,7 +206,7 @@ window.FEED={
   {
    "t": "",
    "l": "https://www.fiercepharma.com/pharma/after-ozempic-pill-relaunch-novo-snags-fda-nod-higher-dose-diabetes",
-   "d": "2026-12-05",
+   "d": "2026-12-06",
    "s": "fierce",
    "x": "Looking to furnish type 2 diabetes patients with a wider arsenal of treatment options, Novo has scored an approval for a higher-dose version of its recently relaunched Ozempic pill.",
    "c": "Industry"
@@ -214,7 +214,7 @@ window.FEED={
   {
    "t": "",
    "l": "https://www.fiercepharma.com/manufacturing/fda-hits-pair-api-makers-warning-letters-citing-quality-control-violations",
-   "d": "2026-12-05",
+   "d": "2026-12-06",
    "s": "fierce",
    "x": "The FDA handed separate warning letters to a pair of API makers after site reviews turned up quality control lapses, which the regulator warned could lead to product contamination or potency problems.",
    "c": "Industry"
@@ -258,6 +258,14 @@ window.FEED={
    "s": "gnews-anab",
    "x": "The Civil Guard arrests eight people for manufacturing illegal drugs Confidencial Digital",
    "c": "Safety"
+  },
+  {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-04",
+   "s": "gnews",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
   },
   {
    "t": "Outin Futures Corp - 684688 - 11/18/2026",
@@ -374,7 +382,7 @@ window.FEED={
   {
    "t": "Opinion | Our Patients May Already Be Using Peptides. Counseling Matters. - MedPage Today",
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RcTA0X0NYejBoZnRzWGsydXItMjBWZnl1eVcxSlEtcTd6NDlFN0JtZ1Jqb0tNMXpiMldFcnowNmZFRDVGQVJaQzU0Nm1BSXJldjNpdFdVTFFOWnVWMHU3cnQ4RG5zVVYwaDc4?oc=5",
-   "d": "2026-11-28",
+   "d": "2026-11-27",
    "s": "gnews",
    "x": "Opinion | Our Patients May Already Be Using Peptides. Counseling Matters. MedPage Today",
    "c": "Industry"
@@ -502,7 +510,7 @@ window.FEED={
   {
    "t": "Not So Fast: Kentucky Holds the Line on Peptide Compounding - The National Law Review",
    "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDY0UXdZSTFWT21YNEoyRmxtZzdEZmpBTlNnZUV0dVNELXlWREVzYjB6OTE0bmw0dUZkRFFiWDEtcXpicXhYYkhwejRHUmJPRWNFc1oyU1JUUlkyM0xaamh6TDIxdHhRcWRmNXFNWWNpUlcyaUtsWWhRN1U1STRHS1ZCLVJ0ZVNOYnpvUdIBkgFBVV95cUxQZ2x0SDR5czlkLXptdi16T25Cd2hWdzNFV29FT2VpQTFmTTJ3bzk1LWpuc0J4TEVHTnRyVFR0RExhVXdFa0xlWklqTXdWT09ZSXgwRWhRLUpvMjVIMGdua29rVjNIdjhMbERwbXhfdlBhQUZOYzk1V3Jkdk12TV9Tc0JZMHU0c2ZCS2VGNWxORlBNdw?oc=5",
-   "d": "2026-11-22",
+   "d": "2026-11-21",
    "s": "gnews-state",
    "x": "Not So Fast: Kentucky Holds the Line on Peptide Compounding The National Law Review",
    "c": "Regulation"
@@ -516,11 +524,11 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "Kentucky, Alabama weigh in on peptides and GLP-1s - A4PC",
+   "t": "Kentucky, Alabama weigh in on peptides and GLP-1s - Alliance for Pharmacy Compounding",
    "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOd0NxQVEyZW5xemVJRkw0Znd1eldrTHdCWDNFczZWOGVUbC04eFM4TGJ2RnR5dFlDNzhpb0R4dEl6aFRHbl82MzBOdXFOOEN3NGxGVEFpVG5hWWd6WjViN1h1d25RMlJLV1lFTmRBOTE4R01icEwzWFJn0gGKAUFVX3lxTFBsYlNYak05aUtNNUJMbkxUNzhTZ0dXdG5mZER4R0pRYjJHLWY1RWUwVXlCa215d0JtMHpZaVlyQ2hlcFJTd2hheGp2eWhyWWd2ZVV4eUFhUk13dElYbWxNeE5rZXhvYkdnUEdmZG1ZYVVHUnB2Tm9nMnNJQkhEc0k4dWRTNVp5RGNGdw?oc=5",
    "d": "2026-11-20",
    "s": "gnews-state",
-   "x": "Kentucky, Alabama weigh in on peptides and GLP-1s A4PC",
+   "x": "Kentucky, Alabama weigh in on peptides and GLP-1s Alliance for Pharmacy Compounding",
    "c": "Regulation"
   },
   {
@@ -1090,14 +1098,6 @@ window.FEED={
    "s": "gnews-anab",
    "x": "‘Serious threat to health’: Polish police seize steroids in raids on illegal doping ring TVP World",
    "c": "Safety"
-  },
-  {
-   "t": "RFK Jr. Just Made Peptides Easier To Get—7 Things Patients Should Know - Forbes",
-   "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3VOdHRwRUtyUi13a3R2QmJfYUxyZlNNZW13eWs3QXRmLThHeFJpazN1VE1ydU4zd0NRSHM5MU5odjFVNDBiUmF2eXJ2dW1EY2RRYzB4dnowcXFTV0lQQkZoY0Vuemw4S2ZZOU1jQ2VEdVVybUpFc0oyeXdqV25JYk9FdlpaQXdfWVpIa3dlN1kybXBLS193S01iUDNiMEV4NFZGS3YwaDhPX191ZE4taHUtaHpPTU05VGZfRnlR?oc=5",
-   "d": "2026-11-05",
-   "s": "gnews",
-   "x": "RFK Jr. Just Made Peptides Easier To Get—7 Things Patients Should Know Forbes",
-   "c": "Industry"
   },
   {
    "t": "Importer of Controlled Substances Application: Diamond Animal Health, Inc.",
@@ -1746,14 +1746,6 @@ window.FEED={
    "d": "2026-02-12",
    "s": "fr-fda",
    "x": "The Food and Drug Administration (FDA or the Agency) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&C Act) debarring Jeremy Spencer Brown for a period of 5 years from importing or offering for import any drug into the United States. FDA bases this order…",
-   "c": "Regulation"
-  },
-  {
-   "t": "Product-Specific Guidances; Draft and Revised Draft Guidances for Industry; Availability",
-   "l": "https://www.federalregister.gov/documents/2025/12/05/2025-22131/product-specific-guidances-draft-and-revised-draft-guidances-for-industry-availability",
-   "d": "2025-12-05",
-   "s": "fr-fda",
-   "x": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of additional draft and revised draft product-specific guidances. The draft guidances provide product- specific recommendations on, among other things, the design of bioequivalence (BE) studies…",
    "c": "Regulation"
   }
  ]
