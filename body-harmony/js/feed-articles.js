@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-06T20:41Z",
+ "generated": "2026-12-07T08:29Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-06T20:41Z",
+   "checked": "2026-12-07T08:29Z",
    "ok": true,
-   "new": 94,
+   "new": 93,
    "seen": 117,
-   "lastOk": "2026-12-06T20:41Z"
+   "lastOk": "2026-12-07T08:29Z"
   },
   {
    "id": "epmc",
@@ -19,10 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-06T20:41Z",
-   "ok": true,
-   "new": 30,
-   "seen": 45,
+   "checked": "2026-12-07T08:29Z",
+   "ok": false,
+   "error": "The read operation timed out",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-06T20:41Z"
   },
   {
@@ -31,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-06T20:41Z",
+   "checked": "2026-12-07T08:29Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-06T20:41Z"
+   "lastOk": "2026-12-07T08:29Z"
   },
   {
    "id": "bpd",
@@ -43,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-06T20:41Z",
+   "checked": "2026-12-07T08:29Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-06T20:41Z"
+   "lastOk": "2026-12-07T08:29Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +56,30 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-06T20:41Z",
+   "checked": "2026-12-07T08:29Z",
    "ok": true,
    "new": 1,
    "seen": 10,
-   "lastOk": "2026-12-06T20:41Z"
+   "lastOk": "2026-12-07T08:29Z"
   }
  ],
  "items": [
+  {
+   "t": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access - herb.co",
+   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQkpwc1Bxb19YQmt1N3dpT1BqdVcxcTFGQTQ3ZTFGNDZ0dW1JRXNLdVBzLTdheEdHWlVkLVNWVmxnYjZ3MS1VbXVhZlJKNnFSQ1pocWc2bFNldw?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access herb.co",
+   "c": "Industry"
+  },
+  {
+   "t": "Are Peptides Legal in China? 2026 Regulations, Customs and Pharmaceutical Safety - Herb.co",
+   "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xalk3cEViXzJpTDZZZWhpQU5vd0pGVUJCOWJUTUdscjhHeE54RTVPRFNUVTJGa29pMHlBWE83Qk1ma1JiaXZPbDF1STZsQVBzajZTaW1R?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-gh",
+   "x": "Are Peptides Legal in China? 2026 Regulations, Customs and Pharmaceutical Safety Herb.co",
+   "c": "Industry"
+  },
   {
    "t": "Peptide Marketing Claims: 6 Rules Brands Must Follow - Everything-PR",
    "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GSHNtaUZfT1pJdnFIN2xWSjJNeFRNRGxMVmpHWmpNWmxmNWl4WTQ4VDJLOG1UMkdvcDBSS0ZXcDYtaDRBZTRXQzMyV1VJQ0xxR0VnWWQ2OEppQXViVFd3?oc=5",
@@ -77,6 +94,30 @@ window.FEED_ART={
    "d": "2026-12-06",
    "s": "gnews-a",
    "x": "Canada Peptides Direct Highlights Quality Standards and Reliable Research Peptide Supply Across Canada The Manila Times",
+   "c": "Industry"
+  },
+  {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-06",
+   "s": "gnews-gh",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
+  },
+  {
+   "t": "Are Peptides Legal in Australia? 2026 Rules, Customs and Where People Actually Buy Them - Herb.co",
+   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBdTZQZm5RY3ZJX2RnYzNsZGxPeVc3N0x4ajRGZ00xZ0dVeXBaMnlydThNcThNVHFTYnFpZE1fdzRGRG1yUUNpS1A3NW9VbGlmckN6d3NKNWVlcEE?oc=5",
+   "d": "2026-12-06",
+   "s": "gnews-a",
+   "x": "Are Peptides Legal in Australia? 2026 Rules, Customs and Where People Actually Buy Them Herb.co",
+   "c": "Industry"
+  },
+  {
+   "t": "Pharmacist 'sudden sight loss' warning to Wegovy and other GLP-1 users - 'you need to go to A&E' - The Mirror",
+   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU3NTV0pERFp1UEgzVGRpT2x3akpJQ1J4bER6SUJjdHktRXF0Y1dRSUc0MjZHVkhScnY3OU5SRFVDRGp0TjUzdzEzSF8yLS1CTTJ0NkpPTkcxaHVnNTJlb2trZTVlbEVydmh2Y29YQ0lQQmt0VTBsZHA1RUpST3R1QUhKSkVKXzVTVkHSAY8BQVVfeXFMUHZQMjdMR3d6U05RdWdTUXBsdl9xM1M4c0VhMnotUWN0QUF5QU5sLXhVNkhySjRJV29MRFYtbV96MEYydmZSdkpFQTZ4RmNkWjJUMzc2ejVwM09rT1pfb28tV0trSXVVU1NpY1BCV1R0b3l0ZUV3dzZlVlF4cV9FZUpHbnJvMVBCdnNoT0llc1E?oc=5",
+   "d": "2026-12-06",
+   "s": "gnews-a",
+   "x": "Pharmacist 'sudden sight loss' warning to Wegovy and other GLP-1 users - 'you need to go to A&E' The Mirror",
    "c": "Industry"
   },
   {
@@ -136,6 +177,14 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "Eli Lilly Steps Up Retatrutide Crackdown With Six New Lawsuits – CMO Hyman Says Drug Sold In Black Market Is ‘Not A Medicine’ - Stocktwits",
+   "l": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUE9yTUdtNFh1MTB5WXgwT1FneXJpY09WdXFHSWRJSkxiNmxMdXptTnBMNHFJcGJkNWJsQ283dkNJWDZHVEV2eS1wUm52RjEyNXEwdmFWQ0M5bkxsdVFrcGtneW4waVByS0dJb0NGNkt4MXl2WXE5QlY3MVZFcmhCbmpsUDdhb1FzRUozNlNLWTdDaTZ1VEVES2Q4dW5uUlp4ZzFydjVOVnB6Ylhid2ZHMmFkU2hWeUxNWVd6TFJ0RUdZdlF1bVA1dm9uT09KRWI0SUowQjZhY04wQTJkSTJQSUs3SDVPcUZhZ3V2U1dZTkgwZlZoVWIxQzlRZzNRZ2ZnMlhCNDBJUUFVUjlrcEdBM3lCQQ?oc=5",
+   "d": "2026-12-05",
+   "s": "gnews-a",
+   "x": "Eli Lilly Steps Up Retatrutide Crackdown With Six New Lawsuits – CMO Hyman Says Drug Sold In Black Market Is ‘Not A Medicine’ Stocktwits",
+   "c": "Industry"
+  },
+  {
    "t": "Ready or not, here we come: Third generation GLP-1 agonists are coming - Drexel Triangle",
    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KTUNwWFpMYjRqMzBHcmdOOTduSWpHRTYwS0ZJLVFndGlLRHFsZ1FJakp4c1dHU1pPVVVIU3dXRjh3blBiYUtCNHkyWGRTTGdmdmN6SmdDNW1uenNCN1VycTc5X1VMTWhLQUsxdEV3Z1UyN3M?oc=5",
    "d": "2026-12-04",
@@ -182,14 +231,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "J Steroid Biochem Mol Biol · Kuzminac I.",
    "c": "Research"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-04",
-   "s": "gnews-gh",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
-   "c": "Industry"
   },
   {
    "t": "Are Peptides Legal in Canada? 2026 Regulations, Customs and Lawful Medical Access - Herb.co",
@@ -245,6 +286,14 @@ window.FEED_ART={
    "d": "2026-12-03",
    "s": "gnews-a",
    "x": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance Yahoo Finance",
+   "c": "Industry"
+  },
+  {
+   "t": "Are Peptides Legal in Europe? 2026 EU Regulations, Customs and Medical Access - Herb.co",
+   "l": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOU0J3QWpDRndHejlfUEszNlF6NUFIUkJfcFc4LVVpWjNXQmJOSFdGX3hyaGNkUnVoRThuMWt3dllKdloySm5sY180T2NUZm9HSXQ5UFpRUQ?oc=5",
+   "d": "2026-12-03",
+   "s": "gnews-a",
+   "x": "Are Peptides Legal in Europe? 2026 EU Regulations, Customs and Medical Access Herb.co",
    "c": "Industry"
   },
   {
@@ -544,52 +593,12 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Certified-PepMex Brings U.S.-Manufactured Research Peptides to Mexico - openPR.com",
-   "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOUh0eHJIU1lCdWxUNnpKY3BuaV91OHB6enFOaGJxNF9SWmNnSl9QYXpHUWJtaXRYNTYwbzJ2Qm9pNkVlalA0d2RRSk12WUp6U01xdWs4UjNkWEozaE9scGQ5VWxqaHltNzdZaW1aUkQyLWVjYUtoNWNFc0VIdXZQUVQ4ZVhKV2pGUDh3VnJaRTZLM1JNM19QdDVB?oc=5",
-   "d": "2026-11-27",
-   "s": "gnews-a",
-   "x": "Certified-PepMex Brings U.S.-Manufactured Research Peptides to Mexico openPR.com",
-   "c": "Industry"
-  },
-  {
-   "t": "BPC-157 Prices in the UK: What a Fair Price per mg Looks Like - theflaremagazine.co.uk",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZVpKem02bnNYcnd1WE5QRWpUeUxLOGRWaUdKN2xVUmIxQlFuemVwM2pWWVNDTktIT282U2hIZ2RzMWk3UC04Ql9jRi1SVFFpSFBhZVBaN1VQcnpVRURIWkZHaGk0aERkT2lCcklRYXlBSE40QS1YOVJtc3p1NVVFWHpfNGJDTjB2Vk5NbU83NVlVOTdmbFpR?oc=5",
-   "d": "2026-11-26",
-   "s": "gnews-a",
-   "x": "BPC-157 Prices in the UK: What a Fair Price per mg Looks Like theflaremagazine.co.uk",
-   "c": "Industry"
-  },
-  {
-   "t": "Health Canada seizes semaglutide among unauthorized peptides - Benefits and Pensions Monitor",
-   "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWNfazBkWU5JR3lKazAzNTBydEdDNGJkVkpyb3JHcjI0Y0U5amFHOUcxc1VMLUw4OWRRZGMyUERvM3QxNk9YQ2VUYlJIMVU2ZVpxQTNUUW1SM2FBWElKSTlSWVJYeDFrN0dpM2lzWUFrSWhzRktzTmtCblA0Vk1Wa0ZBMkw0aXA1QWZhZFY4Q2p2Y2lDU0pNemc1YmVfeTNTWGptWWh3blpTR1MxNGJzUmxIX1liUG1pcVBTYTRGa181X0st?oc=5",
-   "d": "2026-11-26",
-   "s": "gnews-a",
-   "x": "Health Canada seizes semaglutide among unauthorized peptides Benefits and Pensions Monitor",
-   "c": "Industry"
-  },
-  {
-   "t": "Nuritas and 10X Health draw the line between food-derived and compounded peptides - Nutrition Insight",
-   "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWFhyeW5tVWF1RmFxdEcwVUVjLTUxaXlvaThFMXBmTE1XU1huV2h0aTdlY1g1QkM0bjNianlHaDQ1NzRiaXdteW9hc3JsTEdXNjcwbjFjU0ZaeG0tU29fX1BqaFVGendqdXI4NnhrTVBkaHRpWWFFdWRiZzZiRS0xSVJ1alhrcW1FYXBTZ1g2UHBxTzNVSklGeXFn?oc=5",
-   "d": "2026-11-26",
-   "s": "gnews-a",
-   "x": "Nuritas and 10X Health draw the line between food-derived and compounded peptides Nutrition Insight",
-   "c": "Industry"
-  },
-  {
    "t": "Pectoralis major tendon repair demonstrates good clinical outcomes and satisfaction, though lingering strength deficits at 12 months post-surgery: A case series.",
    "l": "https://doi.org/10.1016/j.jisako.2026.101257",
    "d": "2026-11-26",
    "s": "epmc",
    "x": "J ISAKOS · Ebert JR, Edwards PK, Malik SS, D'Alessandro PA.",
    "c": "Research"
-  },
-  {
-   "t": "Peptides Are All Over Social Media. Are They Prohibited In Tennis? - Legal 500",
-   "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQm1aenh1Nnh4MlBTQjRFQWFraUxvVkdCdmZqN3p6c0N0V2g1TlFQUFFESU16cGYxZXYwcFNCczhaUU1ZMUpUT3BCb0haQ3lUQXpLTlA4RGZwZHFJUDJBaDJJNWJHbVpISTVQaURvYlk0LXRPbV9kdlhUZDM0U1JYbGMzQWZaaHRHV08zclQxQTRQRTJZZzBDanhxa25WVWZvNFRyc3ZMRXNZRlRUcXk5YmVMTU5ibzYxQUpZcUxR?oc=5",
-   "d": "2026-11-26",
-   "s": "gnews-a",
-   "x": "Peptides Are All Over Social Media. Are They Prohibited In Tennis? Legal 500",
-   "c": "Industry"
   },
   {
    "t": "Living Better, Longer - City Lifestyle",
@@ -821,14 +830,6 @@ window.FEED_ART={
    "d": "2026-11-16",
    "s": "gnews-gh",
    "x": "RNs Opening Anti-Aging Clinics: What It Takes WorldHealth.net",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Building Indiana Business",
-   "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMURFYllJRXFzUUFnQzNxZG1oTG9XOFdodmVxd0xkZXd0dmdudF9tSWlYaDJUdGt2ZXR0XzU3ZUV2ZndENjF0VXlKbWJHTzRtU2hjMVFBODVsVUxJZ0c0REdpWEhfZDVqUjRHWkg4R3NfNFFLWGxFZ29XYmZOS1ExTEJHaVhJLTZOaTV1SXA0b0JleGxIY3Rza2ZFR0JLUk8xOUFLLWlrZXBsMFR6WkoweWFrYUxEOW1SLXc?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews-gh",
-   "x": "Are peptides legal now? What the new HHS policy really means Building Indiana Business",
    "c": "Industry"
   },
   {
