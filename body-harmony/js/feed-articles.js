@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-07T08:29Z",
+ "generated": "2026-12-08T02:15Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-07T08:29Z",
+   "checked": "2026-12-08T02:15Z",
    "ok": true,
-   "new": 93,
-   "seen": 117,
-   "lastOk": "2026-12-07T08:29Z"
+   "new": 112,
+   "seen": 131,
+   "lastOk": "2026-12-08T02:15Z"
   },
   {
    "id": "epmc",
@@ -19,7 +19,7 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-07T08:29Z",
+   "checked": "2026-12-08T02:15Z",
    "ok": false,
    "error": "The read operation timed out",
    "new": 0,
@@ -32,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-07T08:29Z",
+   "checked": "2026-12-08T02:15Z",
    "ok": true,
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-07T08:29Z"
+   "new": 3,
+   "seen": 3,
+   "lastOk": "2026-12-08T02:15Z"
   },
   {
    "id": "bpd",
@@ -44,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-07T08:29Z",
+   "checked": "2026-12-08T02:15Z",
    "ok": true,
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-07T08:29Z"
+   "new": 1,
+   "seen": 1,
+   "lastOk": "2026-12-08T02:15Z"
   },
   {
    "id": "gnews-gh",
@@ -56,20 +56,45 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-07T08:29Z",
-   "ok": true,
-   "new": 1,
-   "seen": 10,
+   "checked": "2026-12-08T02:15Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-07T08:29Z"
   }
  ],
  "items": [
   {
-   "t": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access - herb.co",
-   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQkpwc1Bxb19YQmt1N3dpT1BqdVcxcTFGQTQ3ZTFGNDZ0dW1JRXNLdVBzLTdheEdHWlVkLVNWVmxnYjZ3MS1VbXVhZlJKNnFSQ1pocWc2bFNldw?oc=5",
-   "d": "2026-12-07",
+   "t": "Lilly's retatrutide tops Zepbound in head-to-head obesity study - FirstWord Pharma",
+   "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZHV6WndOU18tb19WNkRaR3ZSV1ZyYzhRQ2R4RThfZjV3X01yZGx0UjJIMmFTdkExZkZUc0Y4czQ0U2ViV3drcFdpN0pLU0J3SDRV?oc=5",
+   "d": "2026-12-08",
    "s": "gnews-a",
-   "x": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access herb.co",
+   "x": "Lilly's retatrutide tops Zepbound in head-to-head obesity study FirstWord Pharma",
+   "c": "Industry"
+  },
+  {
+   "t": "Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says - The Washington Post",
+   "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaU81NGg2bXdsb2pmOGJSVEdjbHZNWlVvNzV0a0JJMnRRMDhlRWtZbndFdDNuZkJ1MkJpNDBCQzJ5LWM2TGlUaUFEbG9wa0UwclphdHdBZVYwV19BS003a1p0dEpUV29DQV90bjQwSlliaGJ0QkxUbkQyTFZBS2VZY2VtbzhrSXNiUnM0c0tnYmFUNGgwQ0VVWkdiemMwRFZxTWVUN3JkSWZWY093YktxZTZVVlVTd3pzMi1B?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says The Washington Post",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly touts results of new experimental GLP-1 drug - WTHR",
+   "l": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa2lUZWJfR203VElVZDFWNF9vRDdiTzNzWnMzRXlWY18zcGFGbFpDUGQ2VDY0Umxqc01ZR1l3RGtYckxCSXB5dWRxMVlwbDN0ekNsVGFIREdMTnFBSHdlem54c0ZmOTB2bFFDRDc2WVRONUZYbDVEMDFENEZ6bDJPSk9vM2dFaV91NWhTd19FN2VqWGRhR1hqa0RNTlJ2VmlUUzVqRmduc1JQbUxCTTF3QWdSZG1KaWdydUVqSV9haGY2TmZfY0YxZ2U2UllEUk1EYlNPcWJySGFURTk4SXhEQTBCWF8yQ1kwNHc?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Eli Lilly touts results of new experimental GLP-1 drug WTHR",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide: Eli Lilly's new obesity drug beats Zepbound - moneywise.com",
+   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVQtOFlEVWhCWkFNVnp2YWgzVjh1aEZmOXI0WTRFazNkTUFFZlVyX1RlUjlETzRxWVVJQ3hicE9WVGYtV29OSFZVMkVGNkhqNGRJbTFwUnZianBnN2VqZmprYmFFXzdPcmV4MzRvVUQxUi1UWUEyaENBNFE5UE9OREZZN0ZvOE8wamV0Q2NCdmZVXzlRQ3c?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Retatrutide: Eli Lilly's new obesity drug beats Zepbound moneywise.com",
    "c": "Industry"
   },
   {
@@ -81,59 +106,323 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Peptide Marketing Claims: 6 Rules Brands Must Follow - Everything-PR",
-   "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GSHNtaUZfT1pJdnFIN2xWSjJNeFRNRGxMVmpHWmpNWmxmNWl4WTQ4VDJLOG1UMkdvcDBSS0ZXcDYtaDRBZTRXQzMyV1VJQ0xxR0VnWWQ2OEppQXViVFd3?oc=5",
-   "d": "2026-12-06",
+   "t": "Eli Lilly Says Retatrutide Beats Zepbound in Phase 3 Study - WSJ",
+   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGIxUGFGRnVnQ241MVB6NnFFbGpjVlVreDNBRS1uZVE5b1BLcS05TVhoNXgxSVJVUjVXdlUzZmotQ1JMWUREaXEyUmJ3TU1QVTcyVHV5eUxrTHVEVzNmakd6YVZqeVY4cFViMXZJbEd4dzVoLVFlWWUtUVlPSnN5eTI0QXA3bUVUcmZJZDJWbEY1SDVZdW12eEpTOGtib1oxOXVZ?oc=5",
+   "d": "2026-12-07",
    "s": "gnews-a",
-   "x": "Peptide Marketing Claims: 6 Rules Brands Must Follow Everything-PR",
+   "x": "Eli Lilly Says Retatrutide Beats Zepbound in Phase 3 Study WSJ",
    "c": "Industry"
   },
   {
-   "t": "Canada Peptides Direct Highlights Quality Standards and Reliable Research Peptide Supply Across Canada - The Manila Times",
-   "l": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUhYWFVvUlQxQkRGdUxxd2dCWjZUVE5veXpwblB6MUE1eE5tTFdWdGY0dVYxekUwUEdmRlVRMDNrMjVGeXVyWlcxT1Q4cmZuUFpySHpHOUZtYThUeWZPR295QUtOZEdXWUpERG9SVVNJQkJJdU02SjcxR2w2b2hhM2hKa3JVcV9tSUhaSzE4bVk1SmlIME5MUEw1R05fbzY1NGFaQnJjNG42cjFfNXloTjl3NjdfMUFfTVhhblpYZ2RTQ0xtS25uMkNTQWhCMVp6WkRiUFdCYkozUHJ4NEZya2RtZjNyc0RISkJlS1EySk4yVEpGSFQ4bmE0RTFVWENfdXZj0gGIAkFVX3lxTFBNclBLaXpmRGNiR3VqOXRCM0JVZGk3S2QyNTdBajFDbVVVTGpvY1FCUkJReV8wQWtldFh3d2w3U2ZDR0JXODFEZ2dIZDZOczVkbklSeERfNGp3N1RjcHhUa1dySHllbTg0aEJFR3NZVmt0VTFZT1VhWUllRV9lUjVVYy00c1g0bTVRYWF6bkg3NGJDNEtzcm5jR2U5aTJKendqb2p1V1d5OWNMYWVBSEc2MldiWmpuR1JIbFZZQ2ZZUlM2azVtZnNTVjJUZWRtWjhEVTl2WHU5VVRqaXV3MXBjS3VWcGVnb25YVU05c0d1cm91eklUYnJ5bVdEOTVidDZLdnY2MjFzTA?oc=5",
-   "d": "2026-12-06",
+   "t": "TRIUMPH-5: Retatrutide Tops Tirzepatide on Weight Loss in Obesity - HCPLive",
+   "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNalhaSTFJbXF4R3Q0bkZ4RDNuQ3IwMTlrUl9JdFpLa2RDekFINTdlbmFxZjV4Y2t3SUh2RVFrSjJiSlFUWlVGSkZzejhJWjQ4SHlqc18zWlY4SHZDeG91TkZZY3ZldHA5S3ZjWlgwM3hrWC1HNXI2dUhFakZKZ0JsSHdEbzVHWDVlSzliOHNSQjRuamE4U3lGdw?oc=5",
+   "d": "2026-12-07",
    "s": "gnews-a",
-   "x": "Canada Peptides Direct Highlights Quality Standards and Reliable Research Peptide Supply Across Canada The Manila Times",
+   "x": "TRIUMPH-5: Retatrutide Tops Tirzepatide on Weight Loss in Obesity HCPLive",
    "c": "Industry"
   },
   {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-06",
-   "s": "gnews-gh",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "t": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial | Eli Lilly and Company - Eli Lilly",
+   "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcnMwcmxzcnJpMU5rbWg0V3d2d0x0LXdhU0lWZ2p1U2tPX3ZhUjFXN1FkakdQOFN1bUp4aHJZLU45aDU0TTJ4RTZZN3lPb2RsRmQyLVMzVDFpdDJHYTdmTXA1Ymp0TTFqTUk5VDVBcGdldXpEU3cyV2FiRFZLWWdtTnlscmVzaENSZ0xib2xYMXFsVzJNeDRxNUtNOWp6Y2V1cURKaEtxWEMxZVp4Z3VyN1ZWRmtLdXR2RzBNRXRpM3BvakFy?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial | Eli Lilly and Company Eli Lilly",
    "c": "Industry"
   },
   {
-   "t": "Are Peptides Legal in Australia? 2026 Rules, Customs and Where People Actually Buy Them - Herb.co",
-   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBdTZQZm5RY3ZJX2RnYzNsZGxPeVc3N0x4ajRGZ00xZ0dVeXBaMnlydThNcThNVHFTYnFpZE1fdzRGRG1yUUNpS1A3NW9VbGlmckN6d3NKNWVlcEE?oc=5",
-   "d": "2026-12-06",
+   "t": "Lilly’s retatrutide beats Zepbound in head-to-head trial - Clinical Trials Arena",
+   "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZEFoUi1DTmJkc2xSUHFZal8xUUdmdWEwX1BxWmYyaXFLbk9iODVDVWxWbzA5Y0U2Zng5MzNUS1JiX3hmdGxFd1NIUzhqWDVYNVY5Rnc2emhfUThIeHR0OGVfczlZcHhRRkNmY1E5V0JCa3lCT3E0cmEwS2hvX0dqMkYwLXk0UEhndldVNDVFVDNyLVd0bWlfMGR4eE00QQ?oc=5",
+   "d": "2026-12-07",
    "s": "gnews-a",
-   "x": "Are Peptides Legal in Australia? 2026 Rules, Customs and Where People Actually Buy Them Herb.co",
+   "x": "Lilly’s retatrutide beats Zepbound in head-to-head trial Clinical Trials Arena",
    "c": "Industry"
   },
   {
-   "t": "Pharmacist 'sudden sight loss' warning to Wegovy and other GLP-1 users - 'you need to go to A&E' - The Mirror",
-   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU3NTV0pERFp1UEgzVGRpT2x3akpJQ1J4bER6SUJjdHktRXF0Y1dRSUc0MjZHVkhScnY3OU5SRFVDRGp0TjUzdzEzSF8yLS1CTTJ0NkpPTkcxaHVnNTJlb2trZTVlbEVydmh2Y29YQ0lQQmt0VTBsZHA1RUpST3R1QUhKSkVKXzVTVkHSAY8BQVVfeXFMUHZQMjdMR3d6U05RdWdTUXBsdl9xM1M4c0VhMnotUWN0QUF5QU5sLXhVNkhySjRJV29MRFYtbV96MEYydmZSdkpFQTZ4RmNkWjJUMzc2ejVwM09rT1pfb28tV0trSXVVU1NpY1BCV1R0b3l0ZUV3dzZlVlF4cV9FZUpHbnJvMVBCdnNoT0llc1E?oc=5",
-   "d": "2026-12-06",
+   "t": "Retatrutide Tops Tirzepatide on Weight Loss in TRIUMPH-5 - Pharmacy Times",
+   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRG1zdGhBZ2E1MUM2LTlCQXIzUVZ5R2lSM0RFUWdmYWY3aklsSWktU3hnZ2kzRWhVV3JOWk5GVDRkMWE0Y2lJM3dnaGE2dVhMcl9oWnp0c0RMQjRvZHhqemRnVkJuRjc3aEk4VlpwdzJUVHpkTDRUTTNmV3Z5VWU5Q29JZjg1NDFoNXgyNjgwX0Q1XzRLM2c?oc=5",
+   "d": "2026-12-07",
    "s": "gnews-a",
-   "x": "Pharmacist 'sudden sight loss' warning to Wegovy and other GLP-1 users - 'you need to go to A&E' The Mirror",
+   "x": "Retatrutide Tops Tirzepatide on Weight Loss in TRIUMPH-5 Pharmacy Times",
    "c": "Industry"
   },
   {
-   "t": "FDA issues vision loss warning on GLP-1 medication: HealthLink - KING5.com",
-   "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmcxU1h5N2F0WXZCX2lFMWRaZG94NVpMbEJ4a3NiV0g0QkJCYWR2STNWMXQtVENlcEgweThvUUxyZVlhOWlDam56aWluYTdYNFF5OGlfaHdEMWZsVTAxcC1nZ1J3RHk4ZV9nejJZZG9JeG9oUE9xLTM1bHlhazRCOHd2TkhvQzhKbk9zRUNQSU9oY3huellwRDhVeFVFQVllR3RidGUxRFFvcXBob0xJLWJZME5QcEpQbE4yR1ZTdFhDSVBOSEtJU3NhX1lxSGpDUG5YU1JVTEtzY0dn?oc=5",
-   "d": "2026-12-05",
+   "t": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head - Fierce Biotech",
+   "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGF0OHM1VE5MajZUMEJFLWxVeTVCOTVfVGYxcmZ3TWlhajU5cjVrZXp1RUtzVHp4ejQzRUJqQ05VQjZ4UzlDSjNQQXRNbmNUOU9ZNUFYTmJiUld6bHVKbkh3ME5ucnRYUGlmZ0hVdlk1X0p2NXhmcjFRZ1VncE9JTzUydnZKYWdVYmpDNkxBQjZqTUVSRXNUd3c0cldsZWdCVEdYXzNTYw?oc=5",
+   "d": "2026-12-07",
    "s": "gnews-a",
-   "x": "FDA issues vision loss warning on GLP-1 medication: HealthLink KING5.com",
+   "x": "Lilly's triple-G agonist retatrutide bests blockbuster Zepbound in phase 3 weight loss head-to-head Fierce Biotech",
    "c": "Industry"
   },
   {
-   "t": "Peptide warning for Australians amid claims of a fake testing website and impure products being sold online - 7NEWS",
-   "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcnUxNVJjV2V2SUVfREhKX0RzbjdOc1NwTElDZVp3QzJoclFtQlBZTlZWTHlPN1ZOdEY1TlJmcTVJOUNxX0RlWjV0bHZ2al9uNHlvNG5HWG5DYVh1SUlvaTNFZER1cXZoYTJDNEVfNGlBb1IzSzJXRWxVNWV3RjZubG1YbnpuVGtPNndaMEdFQmlKY3NMTzhwSUFWSzc4cUNteTBPVkdVcmtPOFlXLWt6YmNpVmtaTXFmQndLRlowdzJVcFl0R3NtWVBQN3FMLXU1RUZwTElFMEhuaXg5ZmZJMHdOUDMxeURBcTR0UlhrOVlMd1U2UTBFYmZMSdIBgAJBVV95cUxNeVRiUFlTOTBEX1N0Rm5rRkhpdXZzMTh3akRKX29HcFkxZ0U3cjdvbWV3YzkwUXBHWUxkU2tEdy0wQkp1aU5xVVV2MGxaVDFqRGpHUUdiWHFTN2JFbUVvcFd4SEo1OERHdzB3OHg2YnlzdXRjVzNBakU5OEVCZDRBdkdENzZDZE1pYXVpUTBxSWpKanJaUzItY0FVZzZpM3UwbHFibWgycEZGQmVWeUZzb1dRZHRRZVY5d0o5Zk5PczFLaDhVV3NxNXJyVVVlaFZRTUZLV3o5UU8xeGt5cDR1WVJXaml4U19DNTNiNlQ3NXZ4RGRQUzBWUmhMWTFqZnJw?oc=5",
-   "d": "2026-12-05",
+   "t": "Retatrutide First to Top Tirzepatide for Weight Loss in Phase 3 Trial - Patient Care Online",
+   "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3I5c0c5d09LZG9RWWJYeFBmU0RUckFDb29rZDYyRHhWZEdGRXFpOHlfcWt1MEVQU3hxTXZKZldaaVpWbHd4YUFYR21vTmRjYWYtY1U5MU0yb3BwemZHU3hNbW5xS0s5dFkwTExkV0xqVDVtMFhNYmZvM09nYzhESmZlaXVHNXE3UWo4ZUlZRGh4M20yOGlaa0dQNUdfT1lGY1FnMDhiOWh3ejZh?oc=5",
+   "d": "2026-12-07",
    "s": "gnews-a",
-   "x": "Peptide warning for Australians amid claims of a fake testing website and impure products being sold online 7NEWS",
+   "x": "Retatrutide First to Top Tirzepatide for Weight Loss in Phase 3 Trial Patient Care Online",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide beats Zepbound in TRIUMPH-5 obesity trial - Drug Discovery & Development",
+   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYW0wWjJTbmVUWTF6dVJJZlhXRmlyRlNTSHhsY085QkdZRm1BQTNQMURhcHpsV3k1ZzVpZHhYOWRodXB4dVIycmpsaFBLandPZl9XUlhnOWJJRXFBejF4Z1B2bmxTeUpJU0dWX1hhUHJvVUgxZUlQV0J2elU2RDFzeDQtc3RPY1prcy1kVWx4ZW4xSTNiRlFfcTNHZk1sbmREc3Br?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Retatrutide beats Zepbound in TRIUMPH-5 obesity trial Drug Discovery & Development",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Outperforms Tirzepatide in Head-to-Head Obesity Trial - Medical Professionals Reference",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb2pqMXcwMlkwR1V6cVFFekh6TVJtRWxlYkdGOEc0VDBQOVh1LVF4WFNuZU1ZcVVWWm55RTdqTWNONUdLNHFoN0dQSi1SRHZGSUhSNTRlaFB2OGh1cElrTEcycVJockhRZUQ3MUo2cFpnRjhkdlBPaG80UVRpRHpUMHFsaG9Ba21fZVlMa3piUHIwQkJ5MXhz?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Retatrutide Outperforms Tirzepatide in Head-to-Head Obesity Trial Medical Professionals Reference",
+   "c": "Industry"
+  },
+  {
+   "t": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head - Ars Technica",
+   "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOenpGR2cyMHA4eGI1Y2FXY0Rzb1F6WF9QdExzZWIzeFdmeXh2V3lBMzlnb3RWT0ZUdUZNME9UUWhvWVg2REF2UHA2MWduTHcxM1RRal9fb2hsNDdmVHhybzFGREVJVE9MakxlS3lIYmh2aVZKcFJsV01BRXRTbDZwYnJiOU5yVHJNNkRMQ2MyNnRsOWhVZGtlaUZQR0JfZjNYdHlrY3hGTE9IY2JPU0hCUldpemFJZw?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head Ars Technica",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Beats Tirzepatide on Weight Loss in Head-to-Head Trial - AJMC",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVVNcW9sbmZfTmM3WWJPVDVDRnliZThxZHNxazhwa1MyMGhKeFB4ZXpFel81Q2F1LXh6M0dWUURzcEZ1N2JmREF3ekh4TEFFVDE5WWlsUUIwRUp5YVRYOXBxZnFuaUhnWG5Cbzh6Ri1QM3Znd0p5a3gxSUpyNzJSWTR1Q3BpYlk5TkRvTmx2ZElsX18zZ29r?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Retatrutide Beats Tirzepatide on Weight Loss in Head-to-Head Trial AJMC",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Beats Tirzepatide in Head-to-Head Phase 3 Weight Loss Study - The Dermatology Digest",
+   "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZjluYU8yNG5vTmxCemZGNWxqbHdxam5BZFhTVlFnVXRPNkdpZjFSRzZlNVdTcFEyOWtJcm14YkRyM3E2YzJPYlBDMUVaRXRxTXhMVnpEXzA2d2FCY0VtcHRWRFAwdWdBSTVjeW1YUEVGcjdkWnpqQzZRS2RhRVBqNlpNZG1jS2dNa2F6ckRkTE5kMkp1c1FpMU81OGw3YkE?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Retatrutide Beats Tirzepatide in Head-to-Head Phase 3 Weight Loss Study The Dermatology Digest",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide outperforms Zepbound on weight loss in adults with obesity and type 2 diabetes - Managed Healthcare Executive",
+   "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa1ZIbW1kdGNBcHhmV1J3bTBkbl9IRG5VQlBJc3J5ZlVwLUpyRk53NmUwSzYzMU1PTnk1ZjVHYTJ1S2hLdUhYbHY4R3hEVThGMTY5R3VvQkFkWURhMUdmY0w4amtiZnRkS3lYbVUwckdLbGp1dTFhOGY4QUpEUXd4WjZtT1Ywb0hwVjlBcjZlTkY4SmNxOTE5bWdtZXh5MmlzSFhRelRTSzJuMWI0c0EydkhYaDViOXJZeXg2cmFsa2RveUJ5RWNubzVPempQcTU2MEJidA?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Retatrutide outperforms Zepbound on weight loss in adults with obesity and type 2 diabetes Managed Healthcare Executive",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly's retatrutide bests Zepbound in weight-loss trial - pharmaphorum",
+   "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmJUM1F6VlpaSFJpR0hEX2NQdkExZXNGYW9KNUxTWklrZW14dU9FRm11XzhYOC1yY21YTzgyaHBHWlc2N3ZXZXkyX3FEVzZxWlFRVHhNN2s3VlhWWHZpUTB2T0NIYnlFdkNiYTV0bHNIS2xfVWJCZjIwbTQxOTVkeG9QZEp4NVNa?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Lilly's retatrutide bests Zepbound in weight-loss trial pharmaphorum",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Could Change Weight-Loss Drugs—Here’s What’s New - Newsweek",
+   "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0tGTktpeEp6cERTS3MwQ3BpWm5BejF4cnFhNF8waktIZUFRYjJ5M2lRZTJyM0pfLVBacm55TTA0X0hLT0NPVDJ0WC04TU5NalpSclRGa2JVSTBPMDVCMlZlSzZ0RV96dDFlVkRyZWJzQXNTTEU0MWFaZFpmNlhuYlNPR242OVBWbHhnOGNtRQ?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Retatrutide Could Change Weight-Loss Drugs—Here’s What’s New Newsweek",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly’s Retatrutide Beats Tirzepatide in Weight Loss Comparison - Inside Precision Medicine",
+   "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDJUTVBreW5EejA3UlA5RWxsUTRqcVg5aGk4N1l3d2hHR0NsX3VZU1E4a0lDeWJua2JmX0FZRlVhZGdqY19rWGp4QnZFQll3VFJMYVEyX2MyY2lycHlhY2JBNVBlWm1lWWs4aU56Tm53NUdIc1NqN1pwczhVSWF3cGJMVUFWTHhzQnYybmhCT1VXcFZ3cmNwYTdBc0xieDc3MXRFbGU2OWNQazdFdl9RNXNNSXhRVGFrNDRQQXk2U1I?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Lilly’s Retatrutide Beats Tirzepatide in Weight Loss Comparison Inside Precision Medicine",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptide Development Labs Taps Aurigene for BPC-157 API Development - Contract Pharma",
+   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVB1XzltOU5MaW9pMVBZNkQ0YXZYMmVVOHhzNklXaHZiYjBsdTBwRFJFbWZTakwtVWUzT1RBdmVGS2xWYXJvQkw1bjdLZEhxdmNWZ2E0MFRscWpfYU1MTnVIQkUtNVhESnNpLVVHR25jMUs3cFFzOHZUNEFnWXdzNWJjR1RTSWZvVGRKbDBHbGQ0OHAzU3BIdWFIOEZZSnF2RTZzV0xWTVdlVFdienByRlpR?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Peptide Development Labs Taps Aurigene for BPC-157 API Development Contract Pharma",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly's retatrutide won over Zepbound after years of trials - qz.com",
+   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBadlBOSE15NllFMmpLT0MyUnl0WWJ4NzljbHYxQTVqTEFLWU1KeFFqTGJGSUpfRW96aU5ueUxvV3h2QU9pNHZXZ3IzZmE3aTFUWVJsU09NYlVJaWFKT2xJb0lWU3YwUE4tSk9ZTHV2SzZuV3hfQUpsX2RMSHE1SU0?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Eli Lilly's retatrutide won over Zepbound after years of trials qz.com",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Outperforms Leading Obesity Drug in New Trial Data - Gizmodo",
+   "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXB2N2w2cTVlNmMweWZyYll6LWstUjdYTWdTa2ItTlpxUE03Z2VlMGw2bHR5WnN1enNWUXlsTW02YXlEXzBLMFF6OWdtbjFvbHo4OGo5LW8tcUd6cll5VWdDTTRuSHZXRjBZQnR4am0tT0w0QllMZXk0eFJHRGthQjhmaUxsZjFFbThEZnpncUltYTBIV0tlVQ?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Retatrutide Outperforms Leading Obesity Drug in New Trial Data Gizmodo",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Helped Adults With Obesity Lose More Than 75 Pounds in New Head-to-Head Trial With Tirzepatide - Everyday Health",
+   "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1B6UzlVVnBJLXhobFg3WjlfQl96QTNvbjd5WG5BcG83bG1MV3Y3N1BxQ0ZQbk5hcnc2RTBqNlBvRi13eVZiemV3RmZxNVhLdFpnT19fclRKaGZPTUZuaHZaRTBOVnlRMTZycHpZMGo3NVJXZXdxRXBNOFFJb2d1Qk8tV3FUZFc1RklkNHNjOW1tSkdxZ3YyblhqWEdic2tYVERhZUNWbWlfQQ?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Retatrutide Helped Adults With Obesity Lose More Than 75 Pounds in New Head-to-Head Trial With Tirzepatide Everyday Health",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly's retatrutide beat Zepbound in a trial, with more dropouts - qz.com",
+   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1o1TUdieTMxcF9nLWZJWEFSTTdhS0FLQ3FYS2FuUTNzaHBWZUUwR0VaTF9McVFKMDBuZzR2Skl0Z2daS3RxYXNESWZkNFpKNlB0U2VaYXBvTHV0VkZRclJkaHBiS0d2Tzh6ZHBiZXNTb21tR2o0Z0lxT2JQdl8tRDQyZ1haclBPYnZJU3ZCYUtiS0xxVWc?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Lilly's retatrutide beat Zepbound in a trial, with more dropouts qz.com",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly Says Obesity Drug Retatrutide Is the First to ‘Deliver Significantly Greater Weight Loss’ Than Zepbound - Flow Space",
+   "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcHBTRnRpV3VPQzZRUlZCSVd4UWhhNl9talpqa0p3WWZpYWloT090RkdJZnY3MWR4R280SVUzeVRUSlA5ZXdJX2ZHakRCeXZZaWZtZ1NKTXg4cDdQdVhzakxaNlZRc2h6RkpvU0l5Z0hOVGFhMXhKSVJBMjJLUS00UjhSNURpYmItR2hrQVNRVm11TzJLUTZzaVZWVndiX3diYTkybC1rS2V5dkt5bnVvNjRpVWJxZDBLV0w2LUQzSEtuVzZkbDBMbA?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Eli Lilly Says Obesity Drug Retatrutide Is the First to ‘Deliver Significantly Greater Weight Loss’ Than Zepbound Flow Space",
+   "c": "Industry"
+  },
+  {
+   "t": "New weight loss drug retatrutide shows 'superior' results - ABC7 New York",
+   "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CMEg1RW5JdS1ubkhxQm1qNXA3TnA5QUZuZURfaFozTEJIdGRRVk9tbG9yUTU1RWZfVUVCU0pwRDkxQmpKWGdCcjNYQnZKWm_SAVRBVV95cUxOXzFlUEJFVnBUUEtuVkJraU9mR0szTEJ5TVNuaEtjQkN3X2hWWHM5SXNXYkNBYjNscmt6SVAzWWNoX2lDQXhEODBqbWNvMEFYU29jcFc?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "New weight loss drug retatrutide shows 'superior' results ABC7 New York",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly says retatrutide beat Zepbound on weight loss in phase 3 trial - CASRAI",
+   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT1lzTWZHVkcwN1BXa2VsZ0ZYVk41YnNyQjFEQ2tMMDIyX2lLWGtUOWZRUnYwcmY0aFhIZzhMNWY5ejZTX1FOaVRPRlYyalJqSjJGbU9Ra3VRenEtWHp4RE1ra1U4bmhrOTJxNHhCQzY4cjVVYUZfeVFNS1JNOF9EOGU0ZG9haUdkdUNGZl9B?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Lilly says retatrutide beat Zepbound on weight loss in phase 3 trial CASRAI",
+   "c": "Industry"
+  },
+  {
+   "t": "New weight loss drug retatrutide shows 'superior' results - ABC7 New York",
+   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaHJZcWNhQjB3bklfNXM5ZkRkR2ZTZWFJalJwN1FlMlp6d015QjhBQUdWRnlfaHl1Um9hMmtfaFhPMExzLXI5MnJDcXMyRlVFX2dORzMxY3ZtT21qaUpDX1Z5akRCR2x6N3BjWkJlNlpXb01JcDlSVHVkelVfV0dtN1lUcnlHYUU4c1dYbWpGMmE0Smo3SGfSAVRBVV95cUxOXzFlUEJFVnBUUEtuVkJraU9mR0szTEJ5TVNuaEtjQkN3X2hWWHM5SXNXYkNBYjNscmt6SVAzWWNoX2lDQXhEODBqbWNvMEFYU29jcFc?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "New weight loss drug retatrutide shows 'superior' results ABC7 New York",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptide Development Labs Partners With Dr. Reddy's Aurigene To Advance BPC-157 - Nasdaq",
+   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNajZweDJBSHVJZHk2cDFGR2h2NUZfaFVtMGgtdTlHY1hMN282ZElGb1FVZjFjQ3I0UTE4RS14R2l2Y1d5ZUEwbGMzRzNwR0Z4TFp4YzVLenVRQUhGdzl6SVNPMFA3R2FMcTNlb1oxLVUzdDlrRGJveThQRXhEby1MLVJEYkNNVXQxNGVEU3RBTEQtNnh4c1JtMHlKeVdFaGJQS3c?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Peptide Development Labs Partners With Dr. Reddy's Aurigene To Advance BPC-157 Nasdaq",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly Says Retatrutide Beats Zepbound in Head-to-Head Phase 3 Trial: how 14 outlets framed it - NewsCord",
+   "l": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYVl3VldTNlRacm1SaDl1UHZOYmlKWnQwTUE4aGNwY3JsUVpUbmtKN2MzZVdQVGhpMHFsQk95QkNmMUdOajRrOWFZVWptSDduUXhvZm5yUVhsMXUtdEVBcWJ5aGhtVDZra1Jqa2FrS2pWUWhLTEtZbFVlU0toY01wTkloT3dLTmVUSVdjVmp6b0EweFdpVEhSR1duTUExSVJITDQyWS1pZFBieF9uai0xWnRfVTFUZWk1T091OGxMOEpIS29jR1pIbGNsWllzNE9CTHl2aDEwNC11RkpzY0E?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Eli Lilly Says Retatrutide Beats Zepbound in Head-to-Head Phase 3 Trial: how 14 outlets framed it NewsCord",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly's retatrutide drug beats Zepbound in head-to-head obesity trial - Yahoo",
+   "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxONWItUXJHVVlnRGlOYnd5SkowNTMzNko2cnR1QnphY1RrNElTWmVOcmRkNDZzd1ZwMHAzV280SkFIYWE0Y0k2VmxTRWxkOWtQREdNS1NlRFJhdjdoS1pQQWRBdFc2bWRYa3BMRmoxYlgxcHVLbXpWN0lNallWaUhYS1FBdjRrMGZ5NDV1LUxTRWhkd3gzTHcwUFdUYTllZw?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Lilly's retatrutide drug beats Zepbound in head-to-head obesity trial Yahoo",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly's retatrutide beats Zepbound as Innovation Day tests the stock's run - Startup Fortune",
+   "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkt0VnhxQjB4MC1tTmJLZG1lSFNqcTJsOEgyNGVFVjJRVnFQUVloMVV2QTZud0FTSllwYkRXZGVYVEJBOFpVTnozZDBhU0J1VXg4ZXh0TVlVaktYSzhscTNPZUtVMzVRTUpXRGsyUkk3b2NRMFhKSGxHUDgybnhZWlVFY2gtcUJkdW9zYlhIQThQREpuUkplbjF3T1QwejgyMnotTFl3RQ?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Eli Lilly's retatrutide beats Zepbound as Innovation Day tests the stock's run Startup Fortune",
+   "c": "Industry"
+  },
+  {
+   "t": "LLY Stock Wins Analyst Support With Retatrutide’s ‘Triple Threat’ Potential After It Beats Zepbound in Late-Stage Trial - TradingView",
+   "l": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQVZmd1BGenBCeVFuSWRROXo0MFQxSmU3cTlJenVtWmpaamxpd1BELXpENWFLQUdqenFtLThCVklycUN3ejNYT05GbnRiVlota3lGTkFGZzR5NUhITmpjdmE2empTQUg5cjlNWFl2UUNVNUpGTGhWN0hZNExHVEtzT1RuMmN1X3lqOXRrcFEtRzVZcklRZmx3YlU1ZThDQ0pzbkxCXzVxWjF1bm9UcVowTkZmQU16cGtCeDBrZ3BQbVg4LUtINWdyaGVPbWREYUxWUVQ3X2pvMmVVWURRNEU2Y0dVcUo3OTY1cWlMN1JhcmZUbUxtcDR1eXBHc0JGd0lTWU01MmMwRHRIM1hsbGcteTNlek5LSXFyYktwampWZnVKVVU?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "LLY Stock Wins Analyst Support With Retatrutide’s ‘Triple Threat’ Potential After It Beats Zepbound in Late-Stage Trial TradingView",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly's Retatrutide Tops Zepbound With 25.7% Weight Loss - Benzinga",
+   "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3VBQjVsTkE0NUEyNEhaNnhKejhLa3pPNVFmMW9aRUNKOVBld211d3ZSanpfVGl6bTg5OEFydWFKMG1yMElmUFEwM2hvR0xsMmZDcVVwZGJvRkJHODR4UVphZkd4TWI0Nm0tN0tJU0xBX2FieFFSUWN0WEFpX2FBSzhxY1ExR25acmtsWWxBY1B4U09UcXhOYXRxeC0xckh4SHdiMDM1UEJQRllHZ0lrYUZkVTE?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Eli Lilly's Retatrutide Tops Zepbound With 25.7% Weight Loss Benzinga",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly says retatrutide beat Zepbound on weight loss—but more patients stopped over side effects - Digg",
+   "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ic2NMb3ZLVVF3UllkbEVsdUU5cjdfUTdvTEhoRHdocnZCdmR2RkQzaG0yWHN4dV9Uai1xNFBSZzl4b09yVkVaRVBnUUdINkN3RFE?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Lilly says retatrutide beat Zepbound on weight loss—but more patients stopped over side effects Digg",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly Stocks Move Lower Despite Retatrutide Beating Zepbound Head-to-Head - TradingView",
+   "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDhSbXlIaVcwb01rQkNSS2pUVm5MMm9nR3ZvcTdJN0JiZE0yYzYteENlVnR1QXpCa05kc3pTUzBCenNoaXJvU3N0UEhoTDJ3a0tidTN5aHE0ZzNGUDlxdWxFQXNVSnZOWEpZdHY5dU9XTkZFcExVLVdMZFJLam9tZm82MFlwTTJSMDdYUk1aUGF2ZUNEOURtc3JPaHVKMmJPazNXVmJReEdRZ2IzbFdvcWpWT2swSWVHQnZ6SUVZa2xYZWxwV0tsNWdrSkJ1STVFeTR3?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Eli Lilly Stocks Move Lower Despite Retatrutide Beating Zepbound Head-to-Head TradingView",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly Plans To Submit BLA For Retatrutide To Treat Obesity To U.S. FDA By Q1 2027 - TradingView",
+   "l": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQkZpOFRtN01lMDBlbUpqX3hqVGJmNjFsakNXdzEzektWdmFzU3NHZHpSUldxbThhbkt0Ulp5dmJlTlJoMjBwR0VWU2JHT1lPNkxyQm5EUV9hVUpxejV4cEc0TUZmTzFIRjhCZVhneEd0ZDU4a2lmeWo2NUYta2dkUkJhYWVmOENyQXhYc0Zvc0NvZDA4cmRzQU0zQVNGS3BpUFE1UjZLaXlUQVhyTFBlRlJnRGNEbFNXRUJPZWltZExqWmNOaERrWGZrS2VkZTJSSXBnSnc2VzM2QU4tSTNPd21KVWE?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Lilly Plans To Submit BLA For Retatrutide To Treat Obesity To U.S. FDA By Q1 2027 TradingView",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly's Retatrutide Beats Zepbound in Head-to-Head Trial, Setting New Bar for Weight Loss Drugs - BigGo Finance",
+   "l": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bnk4bGhWV0pxVjRpSUFWUHkyOTBjNzdWZDkwellMWXpyYlphV0d6eGFDVF9DMDZaVmZpRmNLUXY2Z2l3b05INkpmV0tHN19sZnl0eEc0OEItR1FheE9TRE1Lc0xXc25PRVh2aF9zZXFObDhjdUE?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Lilly's Retatrutide Beats Zepbound in Head-to-Head Trial, Setting New Bar for Weight Loss Drugs BigGo Finance",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide vs Zepbound: Lilly trial finds greater weight loss and more side-effect withdrawals - finchannel",
+   "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVERleVBWZ1VzdFhNZ3dqVTVLOWUxQTUtMC14dlRzTWlpUkFkWHJJb1VTU00zVWcxUEZ5enN0RmpLUVhqOGh0QWNvS1ZlSXVBc3FDeHlGelNaNUxZbV9UNEw4c1ZpQVZtYWNKY3BrR0s5dTdqeE9KUFEwVmNUMF83cUFCeW1IS045OVdYbnJsdUdfcFhFYWwxZmhRSGhwcDVOZnlCeEt3OEs1MmNaUVZfVlBCZGtmdTl3WVZDNUtFVnQ3VEdLTWVQclhoX2lzT29yYWxBZUZpcTlpM1d6dGNHXw?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews-a",
+   "x": "Retatrutide vs Zepbound: Lilly trial finds greater weight loss and more side-effect withdrawals finchannel",
+   "c": "Industry"
+  },
+  {
+   "t": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
+   "l": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+   "d": "2026-12-07",
+   "s": "stat",
+   "x": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound.",
+   "c": "Industry"
+  },
+  {
+   "t": "STAT+: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more",
+   "l": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
+   "d": "2026-12-07",
+   "s": "stat",
+   "x": "Sanofi is \"lagging,” according to Paulo Fontoura, who took over R&D operations three months ago",
+   "c": "Industry"
+  },
+  {
+   "t": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+   "l": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+   "d": "2026-12-07",
+   "s": "stat",
+   "x": "Two of the most well-known GLP-1 telehealth companies have been cutting costs and loosening clinical standards, current and former clinicians say.",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+   "l": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+   "d": "2026-12-07",
+   "s": "bpd",
+   "x": "Expected to become a big seller, retatrutide helped study enrollees lose more than a quarter of their body weight, albeit at the cost of more side effects.",
    "c": "Industry"
   },
   {
@@ -142,22 +431,6 @@ window.FEED_ART={
    "d": "2026-12-05",
    "s": "gnews-gh",
    "x": "Longevity Clinics Are Booming. Here’s What Comes Nex Trend Hunter",
-   "c": "Industry"
-  },
-  {
-   "t": "8 Retatrutide Side Effects You Should Know About - GoodRx",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcEtMYXQ2bHBuVEZrdFZBWndOTXMtU0tHV1p3d015RWRIekIya1doVzF5b3htU2hybTNvVG00OEdOVXBvUHN0SFhoa19KV3NxUF90RGRSeXNRY0tZbk9IYkJRQmNCUV85M0NTUHpZSm43QnY1UGt3bDhn?oc=5",
-   "d": "2026-12-05",
-   "s": "gnews-a",
-   "x": "8 Retatrutide Side Effects You Should Know About GoodRx",
-   "c": "Industry"
-  },
-  {
-   "t": "Eli Lilly CEO Bets On Weight-Loss Medicine Retatrutide As Next Growth Driver, Says Firm’s Future Has ‘Never Been Brighter’ - Stocktwits",
-   "l": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQ2YwUXdHYjhqV2hkZFBKTFhDSk9BOVlLTXBBSXpKRU8wZndKb0ZkcGIzMTN4ckdoQWJnS282MHRNS1NLdFhBVHB5TVZXU0FEa3QzemFDNzNXNEozZnkzbUtnbDRVNFBuSkI0WDUxbU1GYWx6YVdENXN3aWZyeGVVcno1dWx2WVNlcVEtUGVvVng4Y3ZxSmprZ2xBRnltRFg2MlFuREFHeFZLYUl2Y0g2WHlFcHdmNk90UjM1bGhlNmlVcGJTTTZ5eWlPSFdJNVVxZHY2b3A0Z28tOGdNVUF3SnBhZ1ZGMUxBS2N1R05yc1ZHM0w2UndTYUpUNG5LNUUtbzdjb3lTM0ZlQWh3RGc?oc=5",
-   "d": "2026-12-05",
-   "s": "gnews-a",
-   "x": "Eli Lilly CEO Bets On Weight-Loss Medicine Retatrutide As Next Growth Driver, Says Firm’s Future Has ‘Never Been Brighter’ Stocktwits",
    "c": "Industry"
   },
   {
@@ -175,30 +448,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Int J Biochem Cell Biol · Ozdemir Z, Aslan G, Keskin S, Sahin K, Er B, Bozoglan MY, Sahna E.",
    "c": "Research"
-  },
-  {
-   "t": "Eli Lilly Steps Up Retatrutide Crackdown With Six New Lawsuits – CMO Hyman Says Drug Sold In Black Market Is ‘Not A Medicine’ - Stocktwits",
-   "l": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUE9yTUdtNFh1MTB5WXgwT1FneXJpY09WdXFHSWRJSkxiNmxMdXptTnBMNHFJcGJkNWJsQ283dkNJWDZHVEV2eS1wUm52RjEyNXEwdmFWQ0M5bkxsdVFrcGtneW4waVByS0dJb0NGNkt4MXl2WXE5QlY3MVZFcmhCbmpsUDdhb1FzRUozNlNLWTdDaTZ1VEVES2Q4dW5uUlp4ZzFydjVOVnB6Ylhid2ZHMmFkU2hWeUxNWVd6TFJ0RUdZdlF1bVA1dm9uT09KRWI0SUowQjZhY04wQTJkSTJQSUs3SDVPcUZhZ3V2U1dZTkgwZlZoVWIxQzlRZzNRZ2ZnMlhCNDBJUUFVUjlrcEdBM3lCQQ?oc=5",
-   "d": "2026-12-05",
-   "s": "gnews-a",
-   "x": "Eli Lilly Steps Up Retatrutide Crackdown With Six New Lawsuits – CMO Hyman Says Drug Sold In Black Market Is ‘Not A Medicine’ Stocktwits",
-   "c": "Industry"
-  },
-  {
-   "t": "Ready or not, here we come: Third generation GLP-1 agonists are coming - Drexel Triangle",
-   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KTUNwWFpMYjRqMzBHcmdOOTduSWpHRTYwS0ZJLVFndGlLRHFsZ1FJakp4c1dHU1pPVVVIU3dXRjh3blBiYUtCNHkyWGRTTGdmdmN6SmdDNW1uenNCN1VycTc5X1VMTWhLQUsxdEV3Z1UyN3M?oc=5",
-   "d": "2026-12-04",
-   "s": "gnews-a",
-   "x": "Ready or not, here we come: Third generation GLP-1 agonists are coming Drexel Triangle",
-   "c": "Industry"
-  },
-  {
-   "t": "Oath Research Adds November BPC-157 Test Record to Its Published Laboratory Archive - ACCESS Newswire",
-   "l": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaTdaXzR5UHBuTkt3T0s4LTh5ZGFwTGZ6T3M4dDJOUnJMVjNZN3dkUTNENEJVY3Nhel9ucU45ZGVqZWwwbGVYUFhVa3dtN2tvUVBVeUtyNE44b01NY3FlX3k3VnFQTElDUDZCTUhtU2hMUndEaGEyM2xKSXBUUFV6RTV5S0ZlUlE0Q3lWdmtJMlhWYjN1Yi1BbzZDYVVwRnQ2UWZrRFhGbU9GQ3I0LU4xbThZeklHRmdPVE1LY0lfbUpRSjZNNGJtaHhtZ1dqLWtEaVJGM3ZnU1ZoZUdMNGdyYThPUTA?oc=5",
-   "d": "2026-12-04",
-   "s": "gnews-a",
-   "x": "Oath Research Adds November BPC-157 Test Record to Its Published Laboratory Archive ACCESS Newswire",
-   "c": "Industry"
   },
   {
    "t": "Biohacking Clinics Hit the Mainstream. Here’s What the 2026 Menu Actually Costs - Trend Hunter",
@@ -241,30 +490,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Patients Losing Zepbound Coverage Are Turning to Store-Bought Tirzepatide Peptides—But Specialists Warn of Dosing and Sterility Risks - Medical Daily",
-   "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVNRT0F1a1BqSTF2S0FsMjY5Y1pVYXVOZTVFaDZrZ1BtSll1aEY1ZGVEbVI5UDI2ZmQ2eG8xVlIxUTZwcVU0em1lVGdpLUtkMmJXbVlfWndkZGU1bUtEdzBTMUk3QjBwRGNVNWF1QjBhRzR6MG9jcWxnSTVyUF9HSHhJbzY0eUkzX2pDU00tTzRsN0NPRDRCS1ZIa3Q?oc=5",
-   "d": "2026-12-03",
-   "s": "gnews-a",
-   "x": "Patients Losing Zepbound Coverage Are Turning to Store-Bought Tirzepatide Peptides—But Specialists Warn of Dosing and Sterility Risks Medical Daily",
-   "c": "Industry"
-  },
-  {
-   "t": "The Truth About BPC-157, TB-500, and Triathlon’s Peptide Boom - Yahoo Sports",
-   "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcXlrY2xZVUs3ZzBJeW95SDUtdXBNamNuaFdrQkRpTUhzbnRkaDZwa0NMSmtXeFdzZjdndWlHZWd5TnAyYVNzT1M0VFdsRkFOMGRzSGM0d2hOYmRCMDB6VkJSVjFJbnZCT2RUamUyRmlNTDBtRm5jMEh0dEdXanBtbFlLQQ?oc=5",
-   "d": "2026-12-03",
-   "s": "gnews-a",
-   "x": "The Truth About BPC-157, TB-500, and Triathlon’s Peptide Boom Yahoo Sports",
-   "c": "Industry"
-  },
-  {
-   "t": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance - The Manila Times",
-   "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTEdJWW9tem83bS0zbWhiejF5WU1KN0xiN3VMaE1mUWkydW95RTVWblV2THBVWk40ckxyb3B3NzgtQWdEdVZ6eFpMcmNhM2RsYm5yTnlGczFGbjJaaWpITndzR1c1Y3JZc0JydjVVSlpMMFFqaEZDbER1WGFKNnlXeEZ3RHlfMWFybFloSlZ6dWR3dURsQ1FfRHozYTdqQWZfNElhY0dfY0V1b0E3ZkxfZk5wR29fazJRRkZGX0dHYldVVUlkcFFCWkNjdFo4Y19uU1NoeVl1Z1FmSTVqUWszMWtvM3VvNnRrNlduZkpuN2zSAfABQVVfeXFMTUxHSVlvbXpvN20tM21oYnoxeVlNSjdMYjd1TGhNZlFpMnVveUU1Vm5VdkxwVVpONHJMcm9wdzc4LUFnRHVWenhaTHJjYTNkbGJuck55RnMxRm4yWmlqSE53c0dXNWNyWXNCcnY1VUpaTDBRamhGQ2xEdVhhSjZ5V3hGd0R5XzFhcmxZaEpWenVkd3VEbENRX0R6M2E3akFmXzRJYWNHX2NFdW9BN2ZMX2ZOcEdvX2syUUZGRl9HR2JXVVVJZHBRQlpDY3RaOGNfblNTaHlZdWdRZkk1alFrMzFrbzN1bzZ0azZXbmZKbjds?oc=5",
-   "d": "2026-12-03",
-   "s": "gnews-a",
-   "x": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance The Manila Times",
-   "c": "Industry"
-  },
-  {
    "t": "BPC-157 and other peptides: old and new hypes, challenges….",
    "l": "https://doi.org/10.1007/s10787-026-02406-z",
    "d": "2026-12-03",
@@ -281,59 +506,11 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance - Yahoo Finance",
-   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLTAwZVFBTXBERTRSWTBIV3E0aW1FanNKeWlzbEtCSDV3QldNa2dTeEh5NkVqMWlvRkxWTkJmbDBhWTY2NEFQcFNKZUtzeF9CWC0zQ2xxbUQzVXVtcmVOWkpmOEswZGJTWHR0WnlBQjhiZk5pWWFzQ0hyOHJEYXc2QWZvRVNLdGhqbWhCVkZTQmQ5UTdzUF9BLWg3bHNhcWNqcl9Z?oc=5",
-   "d": "2026-12-03",
-   "s": "gnews-a",
-   "x": "Kylo Peptides Highlights Retatrutide and GLP-3 Research as Phase 3 Trials Advance Yahoo Finance",
-   "c": "Industry"
-  },
-  {
-   "t": "Are Peptides Legal in Europe? 2026 EU Regulations, Customs and Medical Access - Herb.co",
-   "l": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOU0J3QWpDRndHejlfUEszNlF6NUFIUkJfcFc4LVVpWjNXQmJOSFdGX3hyaGNkUnVoRThuMWt3dllKdloySm5sY180T2NUZm9HSXQ5UFpRUQ?oc=5",
-   "d": "2026-12-03",
-   "s": "gnews-a",
-   "x": "Are Peptides Legal in Europe? 2026 EU Regulations, Customs and Medical Access Herb.co",
-   "c": "Industry"
-  },
-  {
-   "t": "New 'natural Ozempic' peptide helps shed a tenth of body weight in weeks - with fewer side effects - Daily Mail",
-   "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOODdFTTdDTjRLcmRaM0pUTjNqSTBWM2R3WEdUaGJLSVpaeHRBNWtvMGtkLXlYNmdSTHJlNExldk9jbXR4N1plRGxRbE9aMm1qUjMyNmZVSXVtVUswMUZfdl9KRWljVFFwVndYNi1hdzBYbnBFYm9mTl9MLXBWQmp2Vk1sSTMyRkdSdFlsZA?oc=5",
-   "d": "2026-12-02",
-   "s": "gnews-a",
-   "x": "New 'natural Ozempic' peptide helps shed a tenth of body weight in weeks - with fewer side effects Daily Mail",
-   "c": "Industry"
-  },
-  {
-   "t": "The big problem with doing your own peptide research - The Verge",
-   "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT29jTFZpTVRfdGZQZGlOU0NhTkJveUJ6SDJkZk5qemkxNVRJWVBXREZPR01BTlc2ZnhYUTg5MzdlWmJuX1E1aHhTWlBGTWRpSzdHQ0c2ZGNReGk2NHQ4YVVKLVlQc3M0eFlIOWdId3Z3eVN4dnlxcF83cW9yaERpUlJwQk8?oc=5",
-   "d": "2026-12-02",
-   "s": "gnews-a",
-   "x": "The big problem with doing your own peptide research The Verge",
-   "c": "Industry"
-  },
-  {
    "t": "Are peptide therapies worth the hype? St. Louis doctors weigh in - St. Louis Magazine",
    "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aWXIyTFUwVmo5SXRwQVR6RW9jWmxsd1E1WjlNVk5lM0YzZ0dYdlhuZlFWYUxRcWpuclZDU3F5UnlJbVNKUGQyd0tsdlhJZV93?oc=5",
    "d": "2026-12-02",
    "s": "gnews-gh",
    "x": "Are peptide therapies worth the hype? St. Louis doctors weigh in St. Louis Magazine",
-   "c": "Industry"
-  },
-  {
-   "t": "Olavita Tri-Lift Peptide Cream Reviews 2026 – Real Skincare Or Overhyped? What We Could Verify - New Pelican",
-   "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcFJ3M1NxNF9aWnNLY3NvaGNmT0R6aEpHTHhFOS1CYjlCX3VvX2lZaFF1UWpDZnp2ZWZxV2lQNHZWRFdLaC1ZX1VHUHhuLWhYMVR2aGlxUVItU2xZV2UyQVZTVmNFQ3ZMZHZqcTJtY1VrdDhZYXJidHQ1SUg4NDFCbVZadDgtVnZENFVVemJKeWl0VE9la3ZEdkJOWXppS1JpaUZmcGZOa3lRZ2UzUXVaQUlSMXRiRHZweV92dEZzSTAxVUR1Vkpr?oc=5",
-   "d": "2026-12-02",
-   "s": "gnews-a",
-   "x": "Olavita Tri-Lift Peptide Cream Reviews 2026 – Real Skincare Or Overhyped? What We Could Verify New Pelican",
-   "c": "Industry"
-  },
-  {
-   "t": "Gray-Market Peptides Boom Despite Major Clinical Data Gap - Dosya Haber",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTVMdUZJLXpjNGtoYk52WE0tQXNpX1M4WmtyYlpZbFExTldzMy1jeHBCbkViX2hrVVVrYm9OQXVKc3ROY2JqcWRMWkRoZ3V5YW0xZ1VubHdrbFB1aU1hdEV6T2tGa0tzelI0SHM2MTJlcmpJd0VKaGo0SVhLNDZOOXBLYlhIMjJhTklWeE1ITWNkVnpiUXNLXzNySy1odjEwb2c?oc=5",
-   "d": "2026-12-02",
-   "s": "gnews-a",
-   "x": "Gray-Market Peptides Boom Despite Major Clinical Data Gap Dosya Haber",
    "c": "Industry"
   },
   {
@@ -377,30 +554,6 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "Toronto Shop Called 'Not Peptides' Has Actual Peptides Seized by Health Canada - Fashion Times UK",
-   "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVm5yVE5pVXpPSkxGbFNYbHk0YkpuRjFnSEVITkxEVS0wWEtDakhtd0xPa2M4aTdWeW5QQ3RKRFF0WlRxLUFFQ0tsTXRieE1tckJIRnlac2g3R0xETFlNX0R4ZF81VHVBRERFc1lWbTVKQjRnYmJhdFg2SFNiRFpoZ0RVRXdXajU1N0xjR3hrMTVVWmc?oc=5",
-   "d": "2026-12-01",
-   "s": "gnews-a",
-   "x": "Toronto Shop Called 'Not Peptides' Has Actual Peptides Seized by Health Canada Fashion Times UK",
-   "c": "Industry"
-  },
-  {
-   "t": "BPC-157 in the UK: What Researchers Should Know Before Buying - The Hype Magazine",
-   "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS21WbFdYOEF1cC1XVTFzRm9UYW01b0xCbVFIdlJSd3Iwd3cza1Ezc2xuQ2RudkE0R0s1cFBmcjVoS3JRakd0RTY3bFRzNnFGNHBCazNCWHFDcUhBdnJMalB5UE9helpFQWlYSjRqTmdPN1ZxMjhUbktzbVhhTmV3MDFlaWtrTG1HbjVYZlp2T0lfaWZ5dWxjd1YyeHJjdk9hLTEtM2I5NA?oc=5",
-   "d": "2026-12-01",
-   "s": "gnews-a",
-   "x": "BPC-157 in the UK: What Researchers Should Know Before Buying The Hype Magazine",
-   "c": "Industry"
-  },
-  {
-   "t": "The Problem With Research Peptides in Men’s Wellness - Men's Fitness",
-   "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0xneUk0WjFPNE9pTk9OY2tua0Z0WExyMXlZTW1hLVFPUVpSODNObUF3SmF5YWFpRmJpb3BoeHN2ajYwZ2RsTzUyTGx0QVhsaEpoRHF1UUtleVZnNmpmaERnRWF0Yk5YNmlsT3dlYWlrZ3BndnNYU1VDNVJEZjJiWG1BN2xOb09GaWZzWF8zTWVBZw?oc=5",
-   "d": "2026-12-01",
-   "s": "gnews-a",
-   "x": "The Problem With Research Peptides in Men’s Wellness Men's Fitness",
-   "c": "Industry"
-  },
-  {
    "t": "OpenLoop Names Dr. Melissa Loseke Senior Director of Longevity and New Programs - The Detroit News",
    "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQjRlZ2pWTnNoNFhoZWh3YzJvMWJoNS1GelZ5UUFTYU9TY0ZYSHdFcFFBR1RodnRyWEIyQnhXZWdqRVl6eEFESk9WdFh1VTBiWFRqNE5wRHNrSkdvVk40bklCdWNjS0ZwZUd4clZSVDJveTB3cXJTbjdMUXNPQnU5SzAtcE5rRjRJLW95QlN0d29VV1ppUXY3WF9maGQzNm1yWTFvaVBEaE9pb05uWllUcU5WVXJlczFlZWZPb0JjVFpyWUp6WTVDMFNSRjEyazg?oc=5",
    "d": "2026-12-01",
@@ -417,22 +570,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "RFK Jr. Cleared 6 Unproven Peptides for Pharmacies. Your Insurance Didn’t Get the Memo - Money Talks News",
-   "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUVzdUZJZ3h6WjZkdUJDbE5meXRkdFlPeUE2YUlVbGgxV3VkN1VSN28xVUVwWTVtTi1LZVZqbXZSU2t1MFJSbXdveHlSNnZsdDR5eHNMM3pHcDJnRXBib3JVODZHMkdGYzZ5WDRZdkF5a0IzeGIzVUszVXdHNTI4SUVZbDhKVjRoQUhMXzYtWXFyd3NTMDdyRjJJdzBqT0wxMDh2anQxRE44VGNNeDVfSU9jYw?oc=5",
-   "d": "2026-12-01",
-   "s": "gnews-a",
-   "x": "RFK Jr. Cleared 6 Unproven Peptides for Pharmacies. Your Insurance Didn’t Get the Memo Money Talks News",
-   "c": "Industry"
-  },
-  {
-   "t": "Chinese counterfeit medicines are flooding the European market - Follow the Money - Platform for investigative journalism",
-   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY1dPY0JSRmpHVFY0QldqN1JXQlh2Q0FRUDZOMjBNQmtYVXRvSktVNzY1REpBY2g2czQ5Z200dnRqWVYwSWI2MGs3M2tsYVdNd0ViQnpzTmJoazczRkt6dDVTcWpxWF9Jc1d2N29yTFkxZkxRSnBTNzEwbkw5T2xrNHlTeVhIc3pvSkE?oc=5",
-   "d": "2026-12-01",
-   "s": "gnews-a",
-   "x": "Chinese counterfeit medicines are flooding the European market Follow the Money - Platform for investigative journalism",
-   "c": "Industry"
-  },
-  {
    "t": "Oral Peptide Approvals and Specialty Drug Demand Drive 6.9% - openPR.com",
    "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYkxVcElKQUp6ZXRNaTQtSVpnbXdSX0xYNGppanZsenZOU2RaV2NhR2htRzg3WVBfZGpxeDBTc2tvZFU5cDNCZ2QxMGJyNXg1a0x1bFVYMlgtRWIwS0g0bWtSNUF0SFpZLU54bXVTUGM3Z2VzR2I1VG1CSkVLUVR3SG1CVW0xYUIwcGo0RTl2YVprcWxKV21Zbkx3?oc=5",
    "d": "2026-12-01",
@@ -446,14 +583,6 @@ window.FEED_ART={
    "d": "2026-12-01",
    "s": "gnews-gh",
    "x": "From Treating Illness to Tracking Health: How Clinic Living Plus Is Rethinking Healthcare SugerMint",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptides: Miracle treatment or risky trend? - The Daily Iowan",
-   "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmItZHo2enVPdWxYZi1LX05Qc0lZR1Q0VFlMaC03Z0FkSlBBNTRmTTBOQ0FLY2o2VzlmQ0FYVURWclNlcXBKUVVuYVNMdk1JSEdjc0luNEFWUUFOam9sd3ZsN1dWYkJoMzAyUkJ5Ym8yWmwzZzl2ajlGYVBmZkxaZnpR?oc=5",
-   "d": "2026-12-01",
-   "s": "gnews-a",
-   "x": "Peptides: Miracle treatment or risky trend? The Daily Iowan",
    "c": "Industry"
   },
   {
@@ -486,110 +615,6 @@ window.FEED_ART={
    "d": "2026-11-30",
    "s": "gnews-gh",
    "x": "Erectile Dysfunction Clinics Franchise: A Practical Guide for Men Seeking Reliable Care - View vTHtOffdA Comité Asesor de Vacunas de la AEP",
-   "c": "Industry"
-  },
-  {
-   "t": "Is my compounded semaglutide or tirzepatide recalled? Greenwich Rx recalls 261 lots of injectables - Nacionale",
-   "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPemI3Z0tyX3ZuMUU5amdESzVKVldyVjhuaWljNG5EY3NMeTBBVmVZU2d0TEh6OGRSUWNTM0RBczZKaVJNMEFid0YwaDhJTkd0ZFktM0d1TDBpTE96X2R1S29UamxLb2M2M1BrdjR2LURjaTlDQjJ0dDFQX1hIbW9NaWlYTnl5Q0dyV3JZMURqNUZZN2dka3R4R3I1elY1dFdXTUJPaERYd0RIWFhGZkpwd1ZhUDlVd183YTN4TFBmT29rN3VSNnVZ?oc=5",
-   "d": "2026-11-29",
-   "s": "gnews-a",
-   "x": "Is my compounded semaglutide or tirzepatide recalled? Greenwich Rx recalls 261 lots of injectables Nacionale",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide Peptide Weight Loss: Realistic Outcomes and Key Considerations - Comité Asesor de Vacunas de la AEP",
-   "l": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQd0pJMnRnb3BuUEdUTDlIa3l4LXkyMFV3Y2RtMFRvRWxYMGZMa180WTJjOFZ4anZpUDBGMVBFRkJabkVmS1hyZHRGRVdPdkhUSnJVOVZBc1JHdldWbmxhSnZzQUZLaS1qUmROTmg5X1pfLWpJWC1uLXBZNWJBcnhPRHVSR2lvMktaZWhBWWxWNGFEMlpjeWZHa2JHZ2ltdmdUNVZNVW5vX25jX19PSEhwX2g2a2RCZHBpRV9SMmpNRk5uREpMQ2kxWjNkbzhqQkRlR0tvQlgtNkFoMTBkQlgxcXVtZTJFUU4tMWpPRjlCdWRsZw?oc=5",
-   "d": "2026-11-29",
-   "s": "gnews-a",
-   "x": "Retatrutide Peptide Weight Loss: Realistic Outcomes and Key Considerations Comité Asesor de Vacunas de la AEP",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide Weight Loss Trials: What the Latest Phase 3 Data Actually Shows for Consumers - Comité Asesor de Vacunas de la AEP",
-   "l": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORWFRaHRBS3c2b1NtZ3JSaDd3cTdZUlFPTHhkNTUtdmNTaXM2R3hKMDNlaHlGRHVnTmJJd2lWNUhfQ0txZmR3cWtkdXAwd1JEZklLcEZmUk0tNHc1anZkQm5JOG9tVndiLVRwVUpZQTRmbnZEb3hDd0pETERlczF4cU50ZDRWRURrRGJvRUptbVE2UndaMHFmbm5zM2lsMFVvNDNkZVBqSUxPd3k2aE1zamR4R3VwWmlUX1JmcHVkVm9aVTNOV0w2Zzk0ZHgtbzF0NHlWRVJ0RGYtR3ZTTDdla0lIRUgxTVlmZ1ZBNDRsNkZNdw?oc=5",
-   "d": "2026-11-29",
-   "s": "gnews-a",
-   "x": "Retatrutide Weight Loss Trials: What the Latest Phase 3 Data Actually Shows for Consumers Comité Asesor de Vacunas de la AEP",
-   "c": "Industry"
-  },
-  {
-   "t": "Opinion | Our Patients May Already Be Using Peptides. Counseling Matters. - MedPage Today",
-   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RcTA0X0NYejBoZnRzWGsydXItMjBWZnl1eVcxSlEtcTd6NDlFN0JtZ1Jqb0tNMXpiMldFcnowNmZFRDVGQVJaQzU0Nm1BSXJldjNpdFdVTFFOWnVWMHU3cnQ4RG5zVVYwaDc4?oc=5",
-   "d": "2026-11-28",
-   "s": "gnews-a",
-   "x": "Opinion | Our Patients May Already Be Using Peptides. Counseling Matters. MedPage Today",
-   "c": "Industry"
-  },
-  {
-   "t": "Designed Salivary Peptides Match Benchmark Enamel Binding Through Acidic Composition Alone - Bioengineer.org",
-   "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSGtkNHNQbi1XYmd4Tjl5bVZqc21aN3BkT2F6eVA5SWZlQVZMMzJNcC1jakZIa3E3UEhuTDdZcFltZFNTWG44cGhrNDUzRndqTmhxZGliMG0ycGpxZHpSMWJCa3hzLUNaV19SSW9fUGVpVTJZdnNoQ29fWW02dDlrSVZtdEowaEhPdVJBWnl5c3FTXy1Dc0lUMExqRkdNd3RuVEJ3eXdKTWtreUc5R0t0OHE1a3dMQQ?oc=5",
-   "d": "2026-11-28",
-   "s": "gnews-a",
-   "x": "Designed Salivary Peptides Match Benchmark Enamel Binding Through Acidic Composition Alone Bioengineer.org",
-   "c": "Industry"
-  },
-  {
-   "t": "The Wolverine effect hits cycling: peptides promise faster recovery but come under suspicion - Brujulabike.com",
-   "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT3FGdGVwWXpoVFhDZFlfMkh0ZjVneWtLMk5kU1BKOW1TRFpvT1BPbTJ5NmhUT2I3c2ZFWVFHdFhyUTZJaDc0RXVYRzVwSkx2ZE0zZUhyYS1GTkxtTG0yVFdNR3UxTkdzVWphVWlmd2ZnRWhEaGx0WE5VTjBMcGx3SnZJMVZCRXlvUXVxXzU2d2k2R2JlZWtTN3BpV0Y0X2tkUmdBbkgtaTdoNEpSMVd4aXZMRnFSb1pGMHdr?oc=5",
-   "d": "2026-11-28",
-   "s": "gnews-a",
-   "x": "The Wolverine effect hits cycling: peptides promise faster recovery but come under suspicion Brujulabike.com",
-   "c": "Industry"
-  },
-  {
-   "t": "FDA Advisory No.2026-1793 || Public Health Warning Against the Purchase and Use of the Unregistered Drug Product “Luhilo High and Low Molecular Weight HA, Amino Acids and Peptides Syringe x 2.5ml” -…",
-   "l": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPc0VtamY2dUdFNi1reE8wT0YxSjBrRXp6X0FDQmpxVHpDSnlQZHlVTnVWSnM2cGMxY2JnX052Rk44dHhEOUtIZHQ3SW9CNHp6MldyU01OY1dVRzBTdDJNU0l1bGlEMDNlZmNDV1h3cVBxZDIwWGc5TmVOUEEtMU9xLUFKZ3o3UnFoZGJteFBpeXBpYVVXTTJkczEwYXhJUVQ3dDd4S196eW1pc05PYzlPU2txOE03LVJyQXZMTEpnYzRrTnRuSkYyeGJkZDEtSF9EWXM2MHN6dU9rLUxZSFVFYldDSmsyQU15TDhuSWNSWWsyajVGeGFUS3NTRy1pOWtKREtuVDBYZ1NhWXdsT2hNOTRtejBJSG41QmJfMk9hZlI5cXJMQVlVaG15SzRlN1Jxc1U4cg?oc=5",
-   "d": "2026-11-27",
-   "s": "gnews-a",
-   "x": "FDA Advisory No.2026-1793 || Public Health Warning Against the Purchase and Use of the Unregistered Drug Product “Luhilo High and Low Molecular Weight HA, Amino Acids and Peptides Syringe x 2.5ml” - Food and Drug Administration https://www.fda.gov.ph/",
-   "c": "Industry"
-  },
-  {
-   "t": "UK Peptides Publishes 31 Batch-Specific Lab Certificates for Its Research Peptides - openPR.com",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSEFkZUw0RTQ2clQ3YmNWN1hBTnpVWTZScU5VQml6aVZBeWJ3a0ozZlF0cFJPc2wxZEs2bTJhU3VUaVRUVUs4aHBOdEpXa0ZtdnhWdkQ1b0JzZ0xSOHRZVXRVdFhfVnBfQ3hiMkNzUzVEaUM5V01MVllaWk0xMmdVSTRYaHF4X0FmNlF3c0dpVk90UWZJZWZv?oc=5",
-   "d": "2026-11-27",
-   "s": "gnews-a",
-   "x": "UK Peptides Publishes 31 Batch-Specific Lab Certificates for Its Research Peptides openPR.com",
-   "c": "Industry"
-  },
-  {
-   "t": "The Precision Peptide Company Sends 40,000 Needle-Free Weight-Management Patches Into U.S. Production as Tirzepatide and GLP3 Clear Testing - TradingView",
-   "l": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRGJ1NkpVcUtLM2Y1NGdnQnhBS3VFZ1d5UmxwaUM2MVZPWGVkQzZORHVsd0ZEQ0FDV0xwTXJleVNOV2tfLUJ4a1BDUklUQndMREZBblRGZkxrWkE1TVpYdXNlRkRRMHhpSHRSY3VlbW5UaHBBUzRkcWRmY2NRQmczWDk2UE1NNUs5dV8yUXBfMDF3MUI1QUdkNmVSeE9jamk2ZXBwZkdDLUIyODZzcHBaRnJLVHdkVHlCU1hzYlhBX2VkbTI0SnV5b090TkJwcnZoRmJWRlRuTDVkZ0toOEtfdzVadHY1OUk1N1JQeVhIT0h4NEFtOEJwN2tsOFJSaXR0bUNscHhobHZXVnkzSW1XZ0xOY0pId2t3b0tnNHZNMmRaWG9IcFVsbA?oc=5",
-   "d": "2026-11-27",
-   "s": "gnews-a",
-   "x": "The Precision Peptide Company Sends 40,000 Needle-Free Weight-Management Patches Into U.S. Production as Tirzepatide and GLP3 Clear Testing TradingView",
-   "c": "Industry"
-  },
-  {
-   "t": "Experimental Drug Retatrutide Helped Patients Lose More Than Twice as Much Weight as Ozempic - ZME Science",
-   "l": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUdEdDFKcU5sb1FERW9ZM1J6WFc2SUd1aFBtSjJRSmtZamh4ZmhDVHFudy1vSnB6QWxQVzJuUjhrWkpSYlljUGRSTDFTUGJTWUJGVGp6eFRwSlpZejZvWWVISm4za3JKb2taU2Jzby1oQ2RkaGtmd3RUR1NET3A4MkhNQVc2dw?oc=5",
-   "d": "2026-11-27",
-   "s": "gnews-a",
-   "x": "Experimental Drug Retatrutide Helped Patients Lose More Than Twice as Much Weight as Ozempic ZME Science",
-   "c": "Industry"
-  },
-  {
-   "t": "UK Peptides Publishes 31 Batch-Specific Lab Certificates for Its Research Peptides - WBOC TV",
-   "l": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQm0tNGMwUmVRMDlMSm9hTzFiX0tqZ3VPekpLT1pCcThwSlk4UzctT2NwYjlWVWZYNThDbW4wZ0F5eUdDRVFtbzVvTE5HdjZzSlkzYTNzOFJQSDhPTkJqMHIyRllYbHViX0VrUVM5RDNjUDNpaGExNnVIOGtZRFBTR2dwYWF2aEd5anBZQklqZVhwTEpZa0cwaWFHM3FZc0dIUW1lWmlmZHMzQVNXZ3JtQlBQZkp4MGM1UTkxd2J3QUhqcFlIVXI3NzNoQWpjUUloSDZOLWNqRUtVbFE0SzlwT2pGNUdLMzZ5WEhnc1dXai1id3dLdy02STFxZUdiLXRuMUUtWEdkM1NYSWpaOU50eVFB?oc=5",
-   "d": "2026-11-27",
-   "s": "gnews-a",
-   "x": "UK Peptides Publishes 31 Batch-Specific Lab Certificates for Its Research Peptides WBOC TV",
-   "c": "Industry"
-  },
-  {
-   "t": "Certified-PepMex Brings U.S.-Manufactured Research Peptides to Mexico - The Daily Tribune News",
-   "l": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNOG1JLUhTUmxQNlRRUERCY2RNVjU2Q3paMy0wUWhUcWtvYWczUGd0VWVwU1RYYzREN1dqVWpTTjZCUkFhYnJXQy01SDZSS280QjhaLXIyeVFpaFVTTmtIU21nUk9rZVJVOWNHdWkwYnY3WHc5ZFUwcFZYbEJWTGZvbGRBQm10ei1wclZjMzRkQTdVVkF6ZUtGbGlVTUc3NjczUVFWVUtUZ0Y0blhaUWdlMWp0dE93a1B1MjAybHBiU0pJTHJNLWFQdFFkdjZ4QlRsck5pMllyVWNCVnYzSGxLbHg5cDRyVHkwNUVlcHRNd1NONVdIVG0tTXZUWlQ5UzBsUHVhZE1kTFI3cHR1?oc=5",
-   "d": "2026-11-27",
-   "s": "gnews-a",
-   "x": "Certified-PepMex Brings U.S.-Manufactured Research Peptides to Mexico The Daily Tribune News",
-   "c": "Industry"
-  },
-  {
-   "t": "UK Peptides Publishes 31 Batch-Specific Lab Certificates for Its Research Peptides - www.hastingsstargazette.com",
-   "l": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNRnhBdWlrS000UDNuazM0RmFUaTR3TkEya3lacjFCUjhKSkR5a2EySU0xcEJaZ0dhTjQ0NmxjaFZXTnl1NWsxcExkcWNlYmJvT2ZnWng2OTFXSUNhWkZMRDYwYVVac05kaVBCQU5GdTFLOVAyT0RoVlpJMTktbHB2NXB5bkFfVUlvQXBFdkVZUFQwenlyZXhVOGFhSEx3MFc1a3dMaWllTklTRl9BTV9ROTNDMXVPblRYcG5zVEVDTzgxTnZ0NUF6Ty03V1hwMkUyQW5Kd1A4V0tDVXhMM2lfRmVCNlAydFNoNTJQMDFRbEg3NG1xSnZmR3RHZHJJazRzYVVlbEdRZEhIekVMQW1LQVgxcHhKWUJZNkdmRktNeEpHMV9lY2c?oc=5",
-   "d": "2026-11-27",
-   "s": "gnews-a",
-   "x": "UK Peptides Publishes 31 Batch-Specific Lab Certificates for Its Research Peptides www.hastingsstargazette.com",
    "c": "Industry"
   },
   {
