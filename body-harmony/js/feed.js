@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-08T02:15Z",
+ "generated": "2026-12-08T18:43Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 0,
    "seen": 2,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 15,
    "seen": 48,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "fierce",
@@ -67,11 +67,11 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
-   "new": 2,
-   "seen": 2,
-   "lastOk": "2026-12-08T02:15Z"
+   "new": 1,
+   "seen": 1,
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "gnews",
@@ -79,11 +79,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
-   "new": 171,
+   "new": 172,
    "seen": 194,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "fda-recalls",
@@ -91,11 +91,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "fda-consumer",
@@ -103,7 +103,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -115,11 +115,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "fr-hhs",
@@ -127,11 +127,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 0,
    "seen": 3,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "doj",
@@ -139,11 +139,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "usada",
@@ -151,11 +151,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "mhra",
@@ -163,11 +163,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-08T02:15Z"
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "gnews-state",
@@ -175,11 +175,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 0,
-   "seen": 11,
-   "lastOk": "2026-12-08T02:15Z"
+   "seen": 9,
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "gnews-anab",
@@ -187,11 +187,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 0,
-   "seen": 11,
-   "lastOk": "2026-12-08T02:15Z"
+   "seen": 10,
+   "lastOk": "2026-12-08T18:43Z"
   }
  ],
  "items": [
@@ -201,14 +201,6 @@ window.FEED={
    "d": "2026-12-08",
    "s": "fierce",
    "x": "Fierce Pharma is launching the weekly Oral GLP-1 Tracker, leveraging analysts’ notes and IQVIA data to monitor prescription trends and shifting market shares as Novo Nordisk's Wegovy pill and Eli Lilly's Foundayo vie to become the go-to oral weight-loss solution for millions.",
-   "c": "Industry"
-  },
-  {
-   "t": "",
-   "l": "https://www.fiercepharma.com/pharma/after-ozempic-pill-relaunch-novo-snags-fda-nod-higher-dose-diabetes",
-   "d": "2026-12-08",
-   "s": "fierce",
-   "x": "Looking to furnish type 2 diabetes patients with a wider arsenal of treatment options, Novo has scored an approval for a higher-dose version of its recently relaunched Ozempic pill.",
    "c": "Industry"
   },
   {
@@ -244,20 +236,20 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-06",
-   "s": "gnews",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
-   "c": "Industry"
-  },
-  {
    "t": "Benin 4.83 million FCFA in counterfeit bills seized in Péhunco, a merchant wanted - beninwebtv.com",
    "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWhWNTVoNmpKUEMtQTVCYlIyM0xHZEpFYXd1akJtQ3h5SWg4OXNJSWxDMEk0ajBOY2V3SXFDM0tEaUxCbi02NWtFTG01TTQ4OFpCQkROTGwybTdQbFpmSkt2UHJpMXBlR256TUhJd3ZuclpITmFHNkhTb2VXSGdrc0VHUmhiVHUyU1VFZ0J4YlNEaFhXeEZqYTlzdENqWGVaV05yeGl3c1B5MXM?oc=5",
    "d": "2026-12-05",
    "s": "gnews-anab",
    "x": "Benin 4.83 million FCFA in counterfeit bills seized in Péhunco, a merchant wanted beninwebtv.com",
    "c": "Safety"
+  },
+  {
+   "t": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access - Herb.co",
+   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQkpwc1Bxb19YQmt1N3dpT1BqdVcxcTFGQTQ3ZTFGNDZ0dW1JRXNLdVBzLTdheEdHWlVkLVNWVmxnYjZ3MS1VbXVhZlJKNnFSQ1pocWc2bFNldw?oc=5",
+   "d": "2026-12-05",
+   "s": "gnews",
+   "x": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access Herb.co",
+   "c": "Industry"
   },
   {
    "t": "Illegal steroid factories in Malaga and Sevilla raided with body-building products worth €3 million seized by police - Olive Press News Spain",

@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-08T02:15Z",
+ "generated": "2026-12-08T18:43Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
-   "new": 112,
-   "seen": 131,
-   "lastOk": "2026-12-08T02:15Z"
+   "new": 91,
+   "seen": 130,
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "epmc",
@@ -19,12 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-08T02:15Z",
-   "ok": false,
-   "error": "The read operation timed out",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-06T20:41Z"
+   "checked": "2026-12-08T18:43Z",
+   "ok": true,
+   "new": 27,
+   "seen": 45,
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
-   "new": 3,
-   "seen": 3,
-   "lastOk": "2026-12-08T02:15Z"
+   "new": 2,
+   "seen": 4,
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T02:15Z",
+   "checked": "2026-12-08T18:43Z",
    "ok": true,
    "new": 1,
-   "seen": 1,
-   "lastOk": "2026-12-08T02:15Z"
+   "seen": 2,
+   "lastOk": "2026-12-08T18:43Z"
   },
   {
    "id": "gnews-gh",
@@ -56,12 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T02:15Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
+   "checked": "2026-12-08T18:43Z",
+   "ok": true,
    "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-07T08:29Z"
+   "seen": 7,
+   "lastOk": "2026-12-08T18:43Z"
   }
  ],
  "items": [
@@ -90,11 +88,139 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Retatrutide: Eli Lilly's new obesity drug beats Zepbound - moneywise.com",
+   "t": "Retatrutide: Eli Lilly's new obesity drug beats Zepbound - MoneyWise.com",
    "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSVQtOFlEVWhCWkFNVnp2YWgzVjh1aEZmOXI0WTRFazNkTUFFZlVyX1RlUjlETzRxWVVJQ3hicE9WVGYtV29OSFZVMkVGNkhqNGRJbTFwUnZianBnN2VqZmprYmFFXzdPcmV4MzRvVUQxUi1UWUEyaENBNFE5UE9OREZZN0ZvOE8wamV0Q2NCdmZVXzlRQ3c?oc=5",
    "d": "2026-12-08",
    "s": "gnews-a",
-   "x": "Retatrutide: Eli Lilly's new obesity drug beats Zepbound moneywise.com",
+   "x": "Retatrutide: Eli Lilly's new obesity drug beats Zepbound MoneyWise.com",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Beats Tirzepatide on Weight Loss in Head-to-Head Trial - AJMC",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVVNcW9sbmZfTmM3WWJPVDVDRnliZThxZHNxazhwa1MyMGhKeFB4ZXpFel81Q2F1LXh6M0dWUURzcEZ1N2JmREF3ekh4TEFFVDE5WWlsUUIwRUp5YVRYOXBxZnFuaUhnWG5Cbzh6Ri1QM3Znd0p5a3gxSUpyNzJSWTR1Q3BpYlk5TkRvTmx2ZElsX18zZ29r?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Retatrutide Beats Tirzepatide on Weight Loss in Head-to-Head Trial AJMC",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide produced greater weight loss than tirzepatide in topline phase 3 results - 2 Minute Medicine",
+   "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNczNaR1hpZzdNRTkwckJ4UWxDLTM0OUVhUHZmdXJwTWk2ZEFQS0d2T3BjY1BEaG5VdUxGdllWVV80LW1fQkhYb2RfQzQ2amNYUWR1TUpoWXBkT2s2VE83NC1wVmhPdU1Pa0pTT2VhLUR3VkhEeXJnX1hNa21aWU1RbnYxVVBSVkhfRW8wX2NHNllRNFp2dGpXTklHbmtYemZpVHNXWUN2alVOX2RjQUhwZWhCT3lHQTYx?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Retatrutide produced greater weight loss than tirzepatide in topline phase 3 results 2 Minute Medicine",
+   "c": "Industry"
+  },
+  {
+   "t": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market - Medscape",
+   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHpjdnNraHZKdnNha3VhOTNQY2ZTTk9vd0FlVkJrdzV4bDhFV0lEUnZBMVVsckhuTXJGSHYzWFA5N3I2Ym9wTE56Zmlmd1Y3dWlHam83Q1ZBRzYyWVJFQmNXcFVXX1VuUjBFandfZ0hTdGNBSUkwbGcybjlidUhSRmgxdWxjUzZOcTJTeXNEcU1CcHY2TDRuOUEwZXBGdFRuTnc?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market Medscape",
+   "c": "Industry"
+  },
+  {
+   "t": "LLY's Retatrutide Outshines Zepbound in Phase III Head-to-Head Study - Nasdaq",
+   "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUzRGTDdlT2ZVT2QzZU9JbTcySDh0RExmUlRFaWhZNndrMVB0bEdqXzZJSnVQYi1HekZqWEFJcDFxZ0w3MHFkWm1YV1c1WGhGaWYwdGhidzQtQ3YyTEtoUWc2Vjl6aHVYNENLYUNCa0w3VldzeDRDRVdGeGlUZlJqSC1DNFJqemVSb0hnSktMYXZPdGtYQWRJTA?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "LLY's Retatrutide Outshines Zepbound in Phase III Head-to-Head Study Nasdaq",
+   "c": "Industry"
+  },
+  {
+   "t": "BPC-157: What To Know About Online Sales, Benefit Claims and Safety Concerns - Forbes",
+   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1TWRRWTZFeEFZV2VmeWhQc09oVjFNMU9RNUZPQ2hHZzFwcDVuYVFfUzI1UHMzRk9KZElLYVhUczBuc1U1bm5ScVpKcmh5bVBlbjdoOUtVWGxrZE0?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "BPC-157: What To Know About Online Sales, Benefit Claims and Safety Concerns Forbes",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Beat Zepbound in First Head-to-Head Trial, but Twice as Many Patients Quit Over Side Effects - Medical Daily",
+   "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkdKX3hsVjR4a0JrVGVocDZuMHhMQ1dZUEV4QVlJLXdQVU5XRVo3M3R1V1hPOWtkbGh5cjBGQjRJdE4xaTJNWDJmTVhTZEJzcjFLUDA5d244ODFhZzRmQVpjcU9VT3RQck9CZlBFU1RjaGd3anNoRE1JSnRDZE1wQk1ndzQydmtLUnBGX0JyOFk?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Retatrutide Beat Zepbound in First Head-to-Head Trial, but Twice as Many Patients Quit Over Side Effects Medical Daily",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly's retatrutide beats Zepbound in head-to-head obesity trial, with BLA incoming - The Pharma Letter",
+   "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUWl3RHdvS2V0dEUtT2NwT1VNQkpFd2JON1hjVEtGWElkNVpINGFBRW9WMlczaTBGUEo2amlFOUdRUTJPMjY0MTZ1YlpQcDZJMkJVTHQ5S2V0MXBZb2Y3UUptZUpBRF8yMk9MNEtUdU5ZSkZ6UFFMRXZqUFdfbFlwWkY2cGNjeFM2Y2pac1ZnZ2RqOF9laWtwcm5lSUliTFRxRXhWOG03RXNRRVdqck04T29vUm1pR2l3bS00cThFQnNZa1k?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Lilly's retatrutide beats Zepbound in head-to-head obesity trial, with BLA incoming The Pharma Letter",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly retatrutide trial shows more weight loss than Zepbound - qz.com",
+   "l": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdG45NFl1TlBldkFZMFBfdEhhRlRzNThCenlRSWM1M2ZyaF9nNU11LWdhOGFyVjhicHp3eVRzZ19OSE1rWWx2RElzTEtEUjRsR2R3V2ZhZzJoU21ldUFFMHpVUmgycHEtY3RldGpYeXpHMnhySlE0Vm9FMzVwMFRQLTF3cDZpZw?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Eli Lilly retatrutide trial shows more weight loss than Zepbound qz.com",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly’s Retatrutide Shows 25.7% Weight Loss, Outperforms Zepbound - BW Healthcare World",
+   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVU5UnhtbmROeHhCWFZ6UmtYWXo0T2pYSFJZZUZXNGRuVC1TTk5uV3NHYXJmWkUzRk5yYnhDc3drQ0NtYnBIbzM5QWVjSS04SWVVcFh2SWxYUnFrSWRNZzU5Y0EzbDJyQ0pkWWVBY3FYZEpWU0syR0ZlRUFCUE81MWx4d0dmSDduNDFxN3duUDNLczJvaGU1ZzE3d3BKbjJrTDhaWHdQYnFDRGQ5QWpZNWdn?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Lilly’s Retatrutide Shows 25.7% Weight Loss, Outperforms Zepbound BW Healthcare World",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly trial shows retatrutide beats Zepbound - UkrMedia News",
+   "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUlQ1Ni0wNmwyZ3JHN203NUZMV0IwZGI0eG1BUGw0YmlaVlhUdXB6dTN3M0hya3BCWG1nZVI4VTZ0VHVyRFFnWTRUbk56U0RCM1hiQi1HcmZaLVhaSDBrMmtrWE1acEhSanN4b3I5SlVlcjVmV3R3c2tyNnFGZEJpVXkxZE1ocDlvb2VBUVJfbU9lczFnTXBWLQ?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Eli Lilly trial shows retatrutide beats Zepbound UkrMedia News",
+   "c": "Industry"
+  },
+  {
+   "t": "Key facts: Lilly Raises Outlook; Retatrutide Results; Foundayo Approved - TradingView",
+   "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTDNLWkk0SlBSbEVoVDlXNkRTcHJnSHdxcnJMekxnNFFSek1fWEo2RWhuc0JwMnJRYm1xSWFrME9mSFRPeTVwVFhfcVZRYkoxeU50bTZoc0NSUG1JNENMMlpmc2xxM0J5Y2NEc0hvR3pzUlpkZjdZUlkwVDZJLUloYlhEWHFxQ1kyZFpaLV9VRUdIOEk1M01WeGdYUVJCTEdQZUVzOURRNi1WUVg2d2Q5QUs0NnZmQVN5LTk2dFI4RlhUeTZuSk1hYzRB?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Key facts: Lilly Raises Outlook; Retatrutide Results; Foundayo Approved TradingView",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptide Development Labs partners with Aurigene for development of investigational subcutaneous BPC-157 drug candidate - BioSpectrum India",
+   "l": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTExabml3ZUJMUS16WGJlRW9sZEhvS2NBYWwwMmtKeWdWNFBrTXpmU2NGaS1UMFlrMmZmMXlFVEEtU0ZKUDV0NVlwVV92aUZIemNrNExzaFJOV2xlWm83cDdNX2pnaXg0NHpoNVh2LXJzRkR3bW1mODNvM0Vtc2d2SjREZndHTUNxU3VadkhJSXZSMUZJMDdrYk1Ha3htczlhRGxNX3UwN1dyUERCM2tJVk82M2JpTExUa3l5VlBWQmZxNnZVSlFuQ2hCUHc2STFqSFhyWnFQV2dpOGJYUE9VamNoMkpUZzRQNXJQMUlzSFJEVE9RcWpsNTNQZlBtcTg?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Peptide Development Labs partners with Aurigene for development of investigational subcutaneous BPC-157 drug candidate BioSpectrum India",
+   "c": "Industry"
+  },
+  {
+   "t": "Efficacy and safety of retatrutide in adults with overweight, obesity, or type 2 diabetes: a systematic review and meta-analysis of randomized controlled trials.",
+   "l": "https://doi.org/10.1007/s00210-026-06170-3",
+   "d": "2026-12-08",
+   "s": "epmc",
+   "x": "Naunyn Schmiedebergs Arch Pharmacol · Abbas M, Abdelrahim SA, Yahya M, Fayyaz MMN, Khan MM, Amjad MM, Khan BW, Khan S, Shah SAB, Qazi TI, Rahman AAU.",
+   "c": "Research"
+  },
+  {
+   "t": "STAT+: Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research",
+   "l": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss",
+   "d": "2026-12-08",
+   "s": "stat",
+   "x": "In this edition of STAT's Health Tech: How Hawai’i becoming a hotspot for telehealth, big AI labs funding behavioral science research, and more.",
+   "c": "Industry"
+  },
+  {
+   "t": "STAT+: As telehealth takes off on the mainland, doctors in Hawaiʻi heed the call",
+   "l": "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/?utm_campaign=rss",
+   "d": "2026-12-08",
+   "s": "stat",
+   "x": "With a small but growing population of doctors licensed to practice across multiple U.S. states, Hawaii has become a telehealth hotspot.",
+   "c": "Industry"
+  },
+  {
+   "t": "Most seniors still don’t know about Medicare’s GLP-1 pilot, survey finds",
+   "l": "https://www.biopharmadive.com/news/medicare-glp1-bridge-program-wegovy-zepbound-foundayo/876528/",
+   "d": "2026-12-08",
+   "s": "bpd",
+   "x": "Most seniors want Medicare to cover GLP-1s for weight loss. Yet, nearly three-quarters still don’t know Medicare launched a pilot this summer expanding affordable access.",
    "c": "Industry"
   },
   {
@@ -186,19 +312,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Retatrutide Beats Tirzepatide on Weight Loss in Head-to-Head Trial - AJMC",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVVNcW9sbmZfTmM3WWJPVDVDRnliZThxZHNxazhwa1MyMGhKeFB4ZXpFel81Q2F1LXh6M0dWUURzcEZ1N2JmREF3ekh4TEFFVDE5WWlsUUIwRUp5YVRYOXBxZnFuaUhnWG5Cbzh6Ri1QM3Znd0p5a3gxSUpyNzJSWTR1Q3BpYlk5TkRvTmx2ZElsX18zZ29r?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Retatrutide Beats Tirzepatide on Weight Loss in Head-to-Head Trial AJMC",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide Beats Tirzepatide in Head-to-Head Phase 3 Weight Loss Study - The Dermatology Digest",
+   "t": "Retatrutide Beats Tirzepatide in Head-to-head Phase 3 Weight Loss Study - The Dermatology Digest",
    "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZjluYU8yNG5vTmxCemZGNWxqbHdxam5BZFhTVlFnVXRPNkdpZjFSRzZlNVdTcFEyOWtJcm14YkRyM3E2YzJPYlBDMUVaRXRxTXhMVnpEXzA2d2FCY0VtcHRWRFAwdWdBSTVjeW1YUEVGcjdkWnpqQzZRS2RhRVBqNlpNZG1jS2dNa2F6ckRkTE5kMkp1c1FpMU81OGw3YkE?oc=5",
    "d": "2026-12-07",
    "s": "gnews-a",
-   "x": "Retatrutide Beats Tirzepatide in Head-to-Head Phase 3 Weight Loss Study The Dermatology Digest",
+   "x": "Retatrutide Beats Tirzepatide in Head-to-head Phase 3 Weight Loss Study The Dermatology Digest",
    "c": "Industry"
   },
   {
@@ -303,94 +421,6 @@ window.FEED_ART={
    "d": "2026-12-07",
    "s": "gnews-a",
    "x": "New weight loss drug retatrutide shows 'superior' results ABC7 New York",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptide Development Labs Partners With Dr. Reddy's Aurigene To Advance BPC-157 - Nasdaq",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNajZweDJBSHVJZHk2cDFGR2h2NUZfaFVtMGgtdTlHY1hMN282ZElGb1FVZjFjQ3I0UTE4RS14R2l2Y1d5ZUEwbGMzRzNwR0Z4TFp4YzVLenVRQUhGdzl6SVNPMFA3R2FMcTNlb1oxLVUzdDlrRGJveThQRXhEby1MLVJEYkNNVXQxNGVEU3RBTEQtNnh4c1JtMHlKeVdFaGJQS3c?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Peptide Development Labs Partners With Dr. Reddy's Aurigene To Advance BPC-157 Nasdaq",
-   "c": "Industry"
-  },
-  {
-   "t": "Eli Lilly Says Retatrutide Beats Zepbound in Head-to-Head Phase 3 Trial: how 14 outlets framed it - NewsCord",
-   "l": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYVl3VldTNlRacm1SaDl1UHZOYmlKWnQwTUE4aGNwY3JsUVpUbmtKN2MzZVdQVGhpMHFsQk95QkNmMUdOajRrOWFZVWptSDduUXhvZm5yUVhsMXUtdEVBcWJ5aGhtVDZra1Jqa2FrS2pWUWhLTEtZbFVlU0toY01wTkloT3dLTmVUSVdjVmp6b0EweFdpVEhSR1duTUExSVJITDQyWS1pZFBieF9uai0xWnRfVTFUZWk1T091OGxMOEpIS29jR1pIbGNsWllzNE9CTHl2aDEwNC11RkpzY0E?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Eli Lilly Says Retatrutide Beats Zepbound in Head-to-Head Phase 3 Trial: how 14 outlets framed it NewsCord",
-   "c": "Industry"
-  },
-  {
-   "t": "Lilly's retatrutide drug beats Zepbound in head-to-head obesity trial - Yahoo",
-   "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxONWItUXJHVVlnRGlOYnd5SkowNTMzNko2cnR1QnphY1RrNElTWmVOcmRkNDZzd1ZwMHAzV280SkFIYWE0Y0k2VmxTRWxkOWtQREdNS1NlRFJhdjdoS1pQQWRBdFc2bWRYa3BMRmoxYlgxcHVLbXpWN0lNallWaUhYS1FBdjRrMGZ5NDV1LUxTRWhkd3gzTHcwUFdUYTllZw?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Lilly's retatrutide drug beats Zepbound in head-to-head obesity trial Yahoo",
-   "c": "Industry"
-  },
-  {
-   "t": "Eli Lilly's retatrutide beats Zepbound as Innovation Day tests the stock's run - Startup Fortune",
-   "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkt0VnhxQjB4MC1tTmJLZG1lSFNqcTJsOEgyNGVFVjJRVnFQUVloMVV2QTZud0FTSllwYkRXZGVYVEJBOFpVTnozZDBhU0J1VXg4ZXh0TVlVaktYSzhscTNPZUtVMzVRTUpXRGsyUkk3b2NRMFhKSGxHUDgybnhZWlVFY2gtcUJkdW9zYlhIQThQREpuUkplbjF3T1QwejgyMnotTFl3RQ?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Eli Lilly's retatrutide beats Zepbound as Innovation Day tests the stock's run Startup Fortune",
-   "c": "Industry"
-  },
-  {
-   "t": "LLY Stock Wins Analyst Support With Retatrutide’s ‘Triple Threat’ Potential After It Beats Zepbound in Late-Stage Trial - TradingView",
-   "l": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQVZmd1BGenBCeVFuSWRROXo0MFQxSmU3cTlJenVtWmpaamxpd1BELXpENWFLQUdqenFtLThCVklycUN3ejNYT05GbnRiVlota3lGTkFGZzR5NUhITmpjdmE2empTQUg5cjlNWFl2UUNVNUpGTGhWN0hZNExHVEtzT1RuMmN1X3lqOXRrcFEtRzVZcklRZmx3YlU1ZThDQ0pzbkxCXzVxWjF1bm9UcVowTkZmQU16cGtCeDBrZ3BQbVg4LUtINWdyaGVPbWREYUxWUVQ3X2pvMmVVWURRNEU2Y0dVcUo3OTY1cWlMN1JhcmZUbUxtcDR1eXBHc0JGd0lTWU01MmMwRHRIM1hsbGcteTNlek5LSXFyYktwampWZnVKVVU?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "LLY Stock Wins Analyst Support With Retatrutide’s ‘Triple Threat’ Potential After It Beats Zepbound in Late-Stage Trial TradingView",
-   "c": "Industry"
-  },
-  {
-   "t": "Eli Lilly's Retatrutide Tops Zepbound With 25.7% Weight Loss - Benzinga",
-   "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN3VBQjVsTkE0NUEyNEhaNnhKejhLa3pPNVFmMW9aRUNKOVBld211d3ZSanpfVGl6bTg5OEFydWFKMG1yMElmUFEwM2hvR0xsMmZDcVVwZGJvRkJHODR4UVphZkd4TWI0Nm0tN0tJU0xBX2FieFFSUWN0WEFpX2FBSzhxY1ExR25acmtsWWxBY1B4U09UcXhOYXRxeC0xckh4SHdiMDM1UEJQRllHZ0lrYUZkVTE?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Eli Lilly's Retatrutide Tops Zepbound With 25.7% Weight Loss Benzinga",
-   "c": "Industry"
-  },
-  {
-   "t": "Lilly says retatrutide beat Zepbound on weight loss—but more patients stopped over side effects - Digg",
-   "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ic2NMb3ZLVVF3UllkbEVsdUU5cjdfUTdvTEhoRHdocnZCdmR2RkQzaG0yWHN4dV9Uai1xNFBSZzl4b09yVkVaRVBnUUdINkN3RFE?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Lilly says retatrutide beat Zepbound on weight loss—but more patients stopped over side effects Digg",
-   "c": "Industry"
-  },
-  {
-   "t": "Eli Lilly Stocks Move Lower Despite Retatrutide Beating Zepbound Head-to-Head - TradingView",
-   "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRDhSbXlIaVcwb01rQkNSS2pUVm5MMm9nR3ZvcTdJN0JiZE0yYzYteENlVnR1QXpCa05kc3pTUzBCenNoaXJvU3N0UEhoTDJ3a0tidTN5aHE0ZzNGUDlxdWxFQXNVSnZOWEpZdHY5dU9XTkZFcExVLVdMZFJLam9tZm82MFlwTTJSMDdYUk1aUGF2ZUNEOURtc3JPaHVKMmJPazNXVmJReEdRZ2IzbFdvcWpWT2swSWVHQnZ6SUVZa2xYZWxwV0tsNWdrSkJ1STVFeTR3?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Eli Lilly Stocks Move Lower Despite Retatrutide Beating Zepbound Head-to-Head TradingView",
-   "c": "Industry"
-  },
-  {
-   "t": "Lilly Plans To Submit BLA For Retatrutide To Treat Obesity To U.S. FDA By Q1 2027 - TradingView",
-   "l": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQkZpOFRtN01lMDBlbUpqX3hqVGJmNjFsakNXdzEzektWdmFzU3NHZHpSUldxbThhbkt0Ulp5dmJlTlJoMjBwR0VWU2JHT1lPNkxyQm5EUV9hVUpxejV4cEc0TUZmTzFIRjhCZVhneEd0ZDU4a2lmeWo2NUYta2dkUkJhYWVmOENyQXhYc0Zvc0NvZDA4cmRzQU0zQVNGS3BpUFE1UjZLaXlUQVhyTFBlRlJnRGNEbFNXRUJPZWltZExqWmNOaERrWGZrS2VkZTJSSXBnSnc2VzM2QU4tSTNPd21KVWE?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Lilly Plans To Submit BLA For Retatrutide To Treat Obesity To U.S. FDA By Q1 2027 TradingView",
-   "c": "Industry"
-  },
-  {
-   "t": "Lilly's Retatrutide Beats Zepbound in Head-to-Head Trial, Setting New Bar for Weight Loss Drugs - BigGo Finance",
-   "l": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0bnk4bGhWV0pxVjRpSUFWUHkyOTBjNzdWZDkwellMWXpyYlphV0d6eGFDVF9DMDZaVmZpRmNLUXY2Z2l3b05INkpmV0tHN19sZnl0eEc0OEItR1FheE9TRE1Lc0xXc25PRVh2aF9zZXFObDhjdUE?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Lilly's Retatrutide Beats Zepbound in Head-to-Head Trial, Setting New Bar for Weight Loss Drugs BigGo Finance",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide vs Zepbound: Lilly trial finds greater weight loss and more side-effect withdrawals - finchannel",
-   "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVERleVBWZ1VzdFhNZ3dqVTVLOWUxQTUtMC14dlRzTWlpUkFkWHJJb1VTU00zVWcxUEZ5enN0RmpLUVhqOGh0QWNvS1ZlSXVBc3FDeHlGelNaNUxZbV9UNEw4c1ZpQVZtYWNKY3BrR0s5dTdqeE9KUFEwVmNUMF83cUFCeW1IS045OVdYbnJsdUdfcFhFYWwxZmhRSGhwcDVOZnlCeEt3OEs1MmNaUVZfVlBCZGtmdTl3WVZDNUtFVnQ3VEdLTWVQclhoX2lzT29yYWxBZUZpcTlpM1d6dGNHXw?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Retatrutide vs Zepbound: Lilly trial finds greater weight loss and more side-effect withdrawals finchannel",
    "c": "Industry"
   },
   {
@@ -1071,14 +1101,6 @@ window.FEED_ART={
    "d": "2026-11-04",
    "s": "epmc",
    "x": "Int J Mol Sci · Tero-Vescan A, Ștefănescu R, Ősz BE, Buț M, Pușcaș A, Slevin M.",
-   "c": "Research"
-  },
-  {
-   "t": "Next-generation incretin therapeutics for polyendocrine metabolic ovarian syndrome: navigating current pipeline and clinical considerations.",
-   "l": "https://doi.org/10.1080/14656566.2026.2760042",
-   "d": "2026-11-03",
-   "s": "epmc",
-   "x": "Expert Opin Pharmacother · Ozgen Saydam B, Yıldız BO.",
    "c": "Research"
   },
   {
