@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-08T18:43Z",
+ "generated": "2026-12-09T11:38Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-08T18:43Z"
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
-   "new": 0,
-   "seen": 2,
-   "lastOk": "2026-12-08T18:43Z"
+   "new": 17,
+   "seen": 17,
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-08T18:43Z"
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 15,
    "seen": 48,
-   "lastOk": "2026-12-08T18:43Z"
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-08T18:43Z"
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "fierce",
@@ -67,10 +67,11 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T18:43Z",
-   "ok": true,
-   "new": 1,
-   "seen": 1,
+   "checked": "2026-12-09T11:38Z",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-08T18:43Z"
   },
   {
@@ -79,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
-   "new": 172,
-   "seen": 194,
-   "lastOk": "2026-12-08T18:43Z"
+   "new": 168,
+   "seen": 192,
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "fda-recalls",
@@ -91,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-08T18:43Z"
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "fda-consumer",
@@ -103,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -115,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-08T18:43Z"
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "fr-hhs",
@@ -127,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
-   "new": 0,
-   "seen": 3,
-   "lastOk": "2026-12-08T18:43Z"
+   "new": 1,
+   "seen": 4,
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "doj",
@@ -139,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-08T18:43Z"
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "usada",
@@ -151,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "seen": 9,
-   "lastOk": "2026-12-08T18:43Z"
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "mhra",
@@ -163,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-08T18:43Z"
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "gnews-state",
@@ -175,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 0,
-   "seen": 9,
-   "lastOk": "2026-12-08T18:43Z"
+   "seen": 8,
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "gnews-anab",
@@ -187,21 +188,173 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 0,
-   "seen": 10,
-   "lastOk": "2026-12-08T18:43Z"
+   "seen": 9,
+   "lastOk": "2026-12-09T11:38Z"
   }
  ],
  "items": [
   {
-   "t": "",
-   "l": "https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill",
-   "d": "2026-12-08",
-   "s": "fierce",
-   "x": "Fierce Pharma is launching the weekly Oral GLP-1 Tracker, leveraging analysts’ notes and IQVIA data to monitor prescription trends and shifting market shares as Novo Nordisk's Wegovy pill and Eli Lilly's Foundayo vie to become the go-to oral weight-loss solution for millions.",
+   "t": "FDA flags 28 telehealth sellers for calling compounded GLP-1 drugs \"FDA-registered\" or \"proven\" - Medical Daily",
+   "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1NIMFpIRm9mNm9qV2RVa3hxSTEwTmhlSFNlaEpXTng5NDVWalY4dE1heUZmU1BYa1g0dlUyaVZTSndrM1lIZ1FTZzlIbjZkZFh6MDBDVlNtVk01YkNmZlZjdGNmOFowa3dHUEJ1MEh0dEVMd0Q3UGp6dWZnREs4TW8tdDBQM1NYOHdYVDZDMDlBZ28?oc=5",
+   "d": "2026-12-09",
+   "s": "gnews",
+   "x": "FDA flags 28 telehealth sellers for calling compounded GLP-1 drugs \"FDA-registered\" or \"proven\" Medical Daily",
    "c": "Industry"
+  },
+  {
+   "t": "Medical Devices; Orthopedic Devices; Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating",
+   "l": "https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with",
+   "d": "2026-12-09",
+   "s": "fr-hhs",
+   "x": "The Food and Drug Administration (FDA) is classifying the limb and joint salvage device with quaternary ammonium compound coating into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified…",
+   "c": "Regulation"
+  },
+  {
+   "t": "SamaritanMD - 736513 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/samaritanmd-736513-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Concierge Services PC dba The Remedy Realm - 736516 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/concierge-services-pc-dba-remedy-realm-736516-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Zyp Med - 736524 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zyp-med-736524-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False or Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Tablet LLC dba Tablet - 736515 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tablet-llc-dba-tablet-736515-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Script Solutions II LLC dba Team Wellcore - 736522 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/script-solutions-ii-llc-dba-team-wellcore-736522-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Wellmedr LLC dba Wellmedr. - 736523 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/wellmedr-llc-dba-wellmedr-736523-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "FormBlends - 736494 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/formblends-736494-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Ellie Health, Inc. dba EllieMD - 736493 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ellie-health-inc-dba-elliemd-736493-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Effecty LLC dba Effecty - 736492 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/effecty-llc-dba-effecty-736492-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "KP Innovations, LLC dba DrWell - 736491 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/kp-innovations-llc-dba-drwell-736491-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Dope Doctors LLC dba Dope Doctors - 736496 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dope-doctors-llc-dba-dope-doctors-736496-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "ReadyRx - 736511 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/readyrx-736511-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Pomegranate Health - 736509 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pomegranate-health-736509-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "PlexusDx - 736507 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/plexusdx-736507-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Good Life Meds - 736497 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/good-life-meds-736497-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Goal.MD - 736495 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/goalmd-736495-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Fridays - 736530 - 11/24/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fridays-736530-11242026",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "False & Misleading Claims/Misbranded (Telehealth)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Brazilian Jiu-Jitsu Athlete Pedro Pimenta Accepts Additional Sanction for Violating Period of Ineligibility",
+   "l": "https://www.usada.org/sanction/pedro-pimenta-accepts-sanction-violation/",
+   "d": "2026-12-08",
+   "s": "usada",
+   "x": "USADA announced today that Pedro Pimenta, of Rio de Janeiro, Brazil, an athlete in the sport of Brazilian Jiu-Jitsu, has accepted an additional two-month period of… The post Brazilian Jiu-Jitsu Athlete Pedro Pimenta Accepts Additional Sanction for Violating Period of…",
+   "c": "Safety"
   },
   {
    "t": "What's New Related to Drugs",
@@ -228,12 +381,20 @@ window.FEED={
    "c": "Safety"
   },
   {
+   "t": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access - Herb.co",
+   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQkpwc1Bxb19YQmt1N3dpT1BqdVcxcTFGQTQ3ZTFGNDZ0dW1JRXNLdVBzLTdheEdHWlVkLVNWVmxnYjZ3MS1VbXVhZlJKNnFSQ1pocWc2bFNldw?oc=5",
+   "d": "2026-12-07",
+   "s": "gnews",
+   "x": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access Herb.co",
+   "c": "Industry"
+  },
+  {
    "t": "Peptide Marketing Claims: 6 Rules Brands Must Follow - Everything-PR",
    "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GSHNtaUZfT1pJdnFIN2xWSjJNeFRNRGxMVmpHWmpNWmxmNWl4WTQ4VDJLOG1UMkdvcDBSS0ZXcDYtaDRBZTRXQzMyV1VJQ0xxR0VnWWQ2OEppQXViVFd3?oc=5",
    "d": "2026-12-06",
-   "s": "gnews-state",
+   "s": "gnews",
    "x": "Peptide Marketing Claims: 6 Rules Brands Must Follow Everything-PR",
-   "c": "Regulation"
+   "c": "Industry"
   },
   {
    "t": "Benin 4.83 million FCFA in counterfeit bills seized in Péhunco, a merchant wanted - beninwebtv.com",
@@ -242,14 +403,6 @@ window.FEED={
    "s": "gnews-anab",
    "x": "Benin 4.83 million FCFA in counterfeit bills seized in Péhunco, a merchant wanted beninwebtv.com",
    "c": "Safety"
-  },
-  {
-   "t": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access - Herb.co",
-   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQkpwc1Bxb19YQmt1N3dpT1BqdVcxcTFGQTQ3ZTFGNDZ0dW1JRXNLdVBzLTdheEdHWlVkLVNWVmxnYjZ3MS1VbXVhZlJKNnFSQ1pocWc2bFNldw?oc=5",
-   "d": "2026-12-05",
-   "s": "gnews",
-   "x": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access Herb.co",
-   "c": "Industry"
   },
   {
    "t": "Illegal steroid factories in Malaga and Sevilla raided with body-building products worth €3 million seized by police - Olive Press News Spain",
@@ -1068,19 +1221,19 @@ window.FEED={
    "c": "Industry"
   },
   {
+   "t": "DataMEDS AI Announces Corexa Pharmacy's First Commercial Sale of Compounded Peptides Under FDA Enforcement Discretion Policy - Columbia Daily Tribune",
+   "l": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSGtOZ0o2M1M5dmtld3UwVXA1LU5aRTFFUFp4bGdvYVAtZTBVZG9DckRJSUNRSTk0bUNrTEZFOHJtRW1IY203Tk9uNTd4Znc4bFZfU2ctZ3Mwd2E0M3RHU24ySUkyMzVpQzRTMW5XbkNodmhOeE5ITS1WU0VXMXJlX19GdENucmlsTUk5THBKQW8zVnhaQUw3dEZlQnJ1eVBOaDhteWF6dFRlX3FSODd0Y2QxZjVLZzB2NGc2YWJuQ1F2QTFHMm0wUDFaRmE2T0hNalFObThjTjBnV0dvTGx2dmw0TEpCOGJwWUcxT1VGOVEtZVNzWkxRdDNKRnllV0ozejdPSmxSTEx2Q2ZiVjVUdQ?oc=5",
+   "d": "2026-11-09",
+   "s": "gnews",
+   "x": "DataMEDS AI Announces Corexa Pharmacy's First Commercial Sale of Compounded Peptides Under FDA Enforcement Discretion Policy Columbia Daily Tribune",
+   "c": "Industry"
+  },
+  {
    "t": "Is BPC-157 legal now? What the new HHS peptide policy means if you want it - Nacionale",
    "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUJpX1VRSkM5X01rS1ZPWmtkVDMzTldRcXFrdDVxNjNZWktjWm83ZmpnZlpMZUdvSzUyam9FdEdqVkZ3ZGJla0pXOUpLVnpRdFJ4NUp1RmtPQmFJQW9yX3RlWTlBTGlOWTJidjNDbWd5cFR3elhGSkVwTjM2M2NoaUZLWmJ3cE9TYkwxMFA5S1lHSVFuUzN4ckdWRk5EOUVvZGtJdjY0Z3BqdU5Wa1E?oc=5",
    "d": "2026-11-08",
    "s": "gnews",
    "x": "Is BPC-157 legal now? What the new HHS peptide policy means if you want it Nacionale",
-   "c": "Industry"
-  },
-  {
-   "t": "RFK Jr.’s HHS Is Allowing These 6 Unapproved Peptides To Be Sold - Forbes",
-   "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ3JSaERMQUJOOEN2UTlOQVJLVFVSU25PZS1fQXdoc2tNaFRxRFpmeThwMy1iMFVuQzR4aWo4RE1VT0JCMnA1NUlYZG01WDVjM2plQ3g0Q082YzJYVUhuRTFZMlVvY1ZsejhYOW84N2MyRGZsQktEekhqeWJiV2wwdG9VR09uQTJhRW1hdzljTnpSbHBDNUMyc0M5Nm9UV2t0cFdFWVZLWFJvTzZEX19YNTNYekhtZFE?oc=5",
-   "d": "2026-11-07",
-   "s": "gnews",
-   "x": "RFK Jr.’s HHS Is Allowing These 6 Unapproved Peptides To Be Sold Forbes",
    "c": "Industry"
   },
   {
@@ -1106,22 +1259,6 @@ window.FEED={
    "s": "fr-dea",
    "x": "Diamond Animal Health, Inc., has applied to be registered as an importer of basic class(es) of controlled substance(s). Refer to Supplementary Information listed below for further drug information.",
    "c": "Regulation"
-  },
-  {
-   "t": "RFK Jr. Just Made Peptides Easier To Get—7 Things Patients Should Know - Forbes",
-   "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3VOdHRwRUtyUi13a3R2QmJfYUxyZlNNZW13eWs3QXRmLThHeFJpazN1VE1ydU4zd0NRSHM5MU5odjFVNDBiUmF2eXJ2dW1EY2RRYzB4dnowcXFTV0lQQkZoY0Vuemw4S2ZZOU1jQ2VEdVVybUpFc0oyeXdqV25JYk9FdlpaQXdfWVpIa3dlN1kybXBLS193S01iUDNiMEV4NFZGS3YwaDhPX191ZE4taHUtaHpPTU05VGZfRnlR?oc=5",
-   "d": "2026-11-05",
-   "s": "gnews",
-   "x": "RFK Jr. Just Made Peptides Easier To Get—7 Things Patients Should Know Forbes",
-   "c": "Industry"
-  },
-  {
-   "t": "HHS Announces Draft Enforcement Discretion Policy Paving Way For Pharmacies To Compound Certain Peptides While FDA Rulemaking Is Pending - Legal 500",
-   "l": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNM3kwQngtOWxUNW1aeGpoVHlXM0d3OF82M2tCZ3VjSi1IOEdiZmtWTXlfY3BhV2FqY0Q3RkFVT2Fyb0V3V3NfbDFPTXZwdTBtQmE2YlpPSGFNS3hERDhMZm9xc1l1ZEw3djdaeE1uanZXTFhJWHVIZmdyMVF5ZTFnbFJMcV9YU1BWYmdGQkN0bUFnVnJSYzhnR2wtT3pOSU5kNjd5YnFtbnVEWDhMbHQ3emNBRzRwWklBS0FSSEgtZGZKZVlwNERWVDdZV292Yk5kcnV3M3EzQ0hXMHBCWXVKNS1vdkg2dDR3Wm9uOTlwdVlwRWRVVWJxc0hXYjI0YXFQV0tEdUFleFYxTzdGM0kzUXRQT1hLVzlfdWtRSU9SVmV3V1hqVF9memZVUFZKbkViY2ZqXzlmNjcyZFBfS25ENzEtakNYdmc?oc=5",
-   "d": "2026-11-05",
-   "s": "gnews",
-   "x": "HHS Announces Draft Enforcement Discretion Policy Paving Way For Pharmacies To Compound Certain Peptides While FDA Rulemaking Is Pending Legal 500",
-   "c": "Industry"
   },
   {
    "t": "Peptides At A Crossroads: What Wellness Providers Need To Know About HHS And FDA Actions - Legal 500",
@@ -1345,13 +1482,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "Counterfeit Medicine",
-   "l": "http://www.fda.gov/drugs/buying-using-medicine-safely/counterfeit-medicine",
-   "d": "2026-10-16",
-   "s": "fda-drugs",
-   "x": "Counterfeit (fake or falsified) medicines may be harmful to your health because while being passed off as authentic, may contain the wrong ingredients, contain too much, too little or no active ingredient at all or contain other harmful ingredients."
-  },
-  {
    "t": "Advisory Committee; Cellular, Tissue, and Gene Therapies Advisory Committee; Renewal",
    "l": "https://www.federalregister.gov/documents/2026/10/14/2026-20989/advisory-committee-cellular-tissue-and-gene-therapies-advisory-committee-renewal",
    "d": "2026-10-14",
@@ -1390,13 +1520,6 @@ window.FEED={
    "s": "fr-cbp",
    "x": "This document proposes to amend the U.S. Customs and Border Protection regulations to modify filing requirements for informal entries of goods valued at $2,500 or less and to establish a new electronic informal entry type for merchandise entering through the mail environment.…",
    "c": "Regulation"
-  },
-  {
-   "t": "Pine Pharmaceuticals, LLC - 728537 - 08/07/2026",
-   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pine-pharmaceuticals-llc-728537-08072026",
-   "d": "2026-10-06",
-   "s": "fda-drugs",
-   "x": "Compounding Pharmacy/Adulterated Drug Products"
   },
   {
    "t": "Athlete Advisory: What’s New on the 2027 WADA Prohibited List?",

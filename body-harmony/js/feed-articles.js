@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-08T18:43Z",
+ "generated": "2026-12-09T11:38Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
-   "new": 91,
-   "seen": 130,
-   "lastOk": "2026-12-08T18:43Z"
+   "new": 84,
+   "seen": 123,
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "epmc",
@@ -19,10 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-08T18:43Z",
-   "ok": true,
-   "new": 27,
-   "seen": 45,
+   "checked": "2026-12-09T11:38Z",
+   "ok": false,
+   "error": "The read operation timed out",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-08T18:43Z"
   },
   {
@@ -31,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
-   "new": 2,
-   "seen": 4,
-   "lastOk": "2026-12-08T18:43Z"
+   "new": 0,
+   "seen": 1,
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "bpd",
@@ -43,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 2,
-   "lastOk": "2026-12-08T18:43Z"
+   "lastOk": "2026-12-09T11:38Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +56,38 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-08T18:43Z",
+   "checked": "2026-12-09T11:38Z",
    "ok": true,
    "new": 0,
-   "seen": 7,
-   "lastOk": "2026-12-08T18:43Z"
+   "seen": 8,
+   "lastOk": "2026-12-09T11:38Z"
   }
  ],
  "items": [
+  {
+   "t": "Wellness Peptides: Feds, pharma firms seek to crack down on unapproved injectables - NewsBreak: Local News & Alerts",
+   "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY1lLOTBYaUlRLTJzblVlZ1pwSmZWdllpYnlZU25qOGxiLWVQS1ZNczE4ajRsb0xOQVBvN0xuSl9ub3VWQ1ZOUVlUZy1td3ZfSXVYaGE5UmRjVDNidlJZRDN6V0VhRTZ1SnZKSHdfUkhTN0E1TzdpRlRiTDhmWVRXZnhPcWUzX09BRmZhZDVKQjh4X05WSk5mOHhGNUZaYVhOWXFsWm5HanNYaEw5ODhMYm92MnlNU0N4NnZSMlZBOVdQQzhuYVRZR3V5ZW1NZ0ZfZ1E?oc=5",
+   "d": "2026-12-09",
+   "s": "gnews-a",
+   "x": "Wellness Peptides: Feds, pharma firms seek to crack down on unapproved injectables NewsBreak: Local News & Alerts",
+   "c": "Industry"
+  },
+  {
+   "t": "What Is Retatrutide? How Does It Compare to Other Weight-Loss Medications? - University of Rochester",
+   "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNME9reEh6MjVtMTlvZ3FNbk1EZEpXNXJrUkdYYjhUSlhJTFRmX0E3cUUxMmtFSXczNVBoTnA4NTNzRUZld2l0akx1aTFMb19vaVlfTDNUcFVsLWRadWJBbTlkNWozWlloakozbEhSem5TajdrNVRXZHBTdWRSdE9sTVlxcVBFR0hDNHJR?oc=5",
+   "d": "2026-12-09",
+   "s": "gnews-a",
+   "x": "What Is Retatrutide? How Does It Compare to Other Weight-Loss Medications? University of Rochester",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly triple agonist retatrutide cuts 30.8 kg in phase 3 trial - DongA Science",
+   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52T0c0OGVhTU1rcVhIWDZvNG1kS0pvaVJta3dRUGtMOE13a1NJWE5LTG5YQzBKQndWbmphbldHblN2emhSNmNla1l6bnUwQzNRRU5jcQ?oc=5",
+   "d": "2026-12-09",
+   "s": "gnews-a",
+   "x": "Eli Lilly triple agonist retatrutide cuts 30.8 kg in phase 3 trial DongA Science",
+   "c": "Industry"
+  },
   {
    "t": "Lilly's retatrutide tops Zepbound in head-to-head obesity study - FirstWord Pharma",
    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZHV6WndOU18tb19WNkRaR3ZSV1ZyYzhRQ2R4RThfZjV3X01yZGx0UjJIMmFTdkExZkZUc0Y4czQ0U2ViV3drcFdpN0pLU0J3SDRV?oc=5",
@@ -224,6 +249,38 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Will retatrutide rule weight loss in 2027? - Managed Healthcare Executive",
+   "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWtId0U3R3RoZFRid0d1SGIxLUtXVmVwVHoyT1ZtVzdqaXc5RC0zU3h5MHNfQVUzaG4tVU1pN3dHYTRhZ3dwb0I2T3BDVkF6SmF2UXJNZUpKYjB4MllpZktHaEdLaU44WEhWSU5STUt6ODFvN3dKV2owdkJPY2FHLUF3?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Will retatrutide rule weight loss in 2027? Managed Healthcare Executive",
+   "c": "Industry"
+  },
+  {
+   "t": "LLY's Retatrutide Outshines Zepbound in Phase III Head-to-Head Study - Yahoo Finance",
+   "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLXRaUHRSVGY3N2JEMGdMQkZGeTVMWWFwbHJQMjIwOXhTbThNYU5DVk9LR3d2YS1xb2xNV05PWW9iajhCYTB5d0JXelFkWmRiei1faW5rbWVmZ3BhSTBhT2pHbmF2Y0R6NWRuOVpaemNaaEhTRl9nSFYwVGJ3eXlEdEI4THVNenZlY05Ial9YR0xQNTdRd3MzYzJWQXBnT3kxcmVzaQ?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "LLY's Retatrutide Outshines Zepbound in Phase III Head-to-Head Study Yahoo Finance",
+   "c": "Industry"
+  },
+  {
+   "t": "Hot Summers and Obesity; Retatrutide Tops Tirzepatide; Vaginal Menopause Devices - MedPage Today",
+   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYTVpQUEpXNTFnVjdONVNvRHdwLTZiT0NXaVRaaU9HQWZxS0JBa1hGMFM4dVdKNTF3cmk5QlRWdUVLZnFzMVNGWDBVNm9FdDdqV0trcW5QakhndmdpX0lNcVhBaHJreWN3SmNvdXB4U1JLb3B2NEhJQmR3?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Hot Summers and Obesity; Retatrutide Tops Tirzepatide; Vaginal Menopause Devices MedPage Today",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide — Eli Lilly’s New Triple-Action Obesity Drug Achieves 30.8kg Weight Loss - The Korea Daily",
+   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Rd0dCakZSemNvdDBqUGRXZm9Vbjhuajc2WFRMVG1SVHd5WXcya1Q4V0ZxWi04ZVRrRmkycENyaWlZMUlYbzNBVjFFNHhsNmFmcU5iTldpNTlvUVBmRWtnUFZEMl9uWTB2NHJIbGoycWU4aUk?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews-a",
+   "x": "Retatrutide — Eli Lilly’s New Triple-Action Obesity Drug Achieves 30.8kg Weight Loss The Korea Daily",
+   "c": "Industry"
+  },
+  {
    "t": "Are Peptides Legal in China? 2026 Regulations, Customs and Pharmaceutical Safety - Herb.co",
    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xalk3cEViXzJpTDZZZWhpQU5vd0pGVUJCOWJUTUdscjhHeE54RTVPRFNUVTJGa29pMHlBWE83Qk1ma1JiaXZPbDF1STZsQVBzajZTaW1R?oc=5",
    "d": "2026-12-07",
@@ -365,62 +422,6 @@ window.FEED_ART={
    "d": "2026-12-07",
    "s": "gnews-a",
    "x": "Eli Lilly's retatrutide won over Zepbound after years of trials qz.com",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide Outperforms Leading Obesity Drug in New Trial Data - Gizmodo",
-   "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXB2N2w2cTVlNmMweWZyYll6LWstUjdYTWdTa2ItTlpxUE03Z2VlMGw2bHR5WnN1enNWUXlsTW02YXlEXzBLMFF6OWdtbjFvbHo4OGo5LW8tcUd6cll5VWdDTTRuSHZXRjBZQnR4am0tT0w0QllMZXk0eFJHRGthQjhmaUxsZjFFbThEZnpncUltYTBIV0tlVQ?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Retatrutide Outperforms Leading Obesity Drug in New Trial Data Gizmodo",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide Helped Adults With Obesity Lose More Than 75 Pounds in New Head-to-Head Trial With Tirzepatide - Everyday Health",
-   "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1B6UzlVVnBJLXhobFg3WjlfQl96QTNvbjd5WG5BcG83bG1MV3Y3N1BxQ0ZQbk5hcnc2RTBqNlBvRi13eVZiemV3RmZxNVhLdFpnT19fclRKaGZPTUZuaHZaRTBOVnlRMTZycHpZMGo3NVJXZXdxRXBNOFFJb2d1Qk8tV3FUZFc1RklkNHNjOW1tSkdxZ3YyblhqWEdic2tYVERhZUNWbWlfQQ?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Retatrutide Helped Adults With Obesity Lose More Than 75 Pounds in New Head-to-Head Trial With Tirzepatide Everyday Health",
-   "c": "Industry"
-  },
-  {
-   "t": "Lilly's retatrutide beat Zepbound in a trial, with more dropouts - qz.com",
-   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1o1TUdieTMxcF9nLWZJWEFSTTdhS0FLQ3FYS2FuUTNzaHBWZUUwR0VaTF9McVFKMDBuZzR2Skl0Z2daS3RxYXNESWZkNFpKNlB0U2VaYXBvTHV0VkZRclJkaHBiS0d2Tzh6ZHBiZXNTb21tR2o0Z0lxT2JQdl8tRDQyZ1haclBPYnZJU3ZCYUtiS0xxVWc?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Lilly's retatrutide beat Zepbound in a trial, with more dropouts qz.com",
-   "c": "Industry"
-  },
-  {
-   "t": "Eli Lilly Says Obesity Drug Retatrutide Is the First to ‘Deliver Significantly Greater Weight Loss’ Than Zepbound - Flow Space",
-   "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcHBTRnRpV3VPQzZRUlZCSVd4UWhhNl9talpqa0p3WWZpYWloT090RkdJZnY3MWR4R280SVUzeVRUSlA5ZXdJX2ZHakRCeXZZaWZtZ1NKTXg4cDdQdVhzakxaNlZRc2h6RkpvU0l5Z0hOVGFhMXhKSVJBMjJLUS00UjhSNURpYmItR2hrQVNRVm11TzJLUTZzaVZWVndiX3diYTkybC1rS2V5dkt5bnVvNjRpVWJxZDBLV0w2LUQzSEtuVzZkbDBMbA?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Eli Lilly Says Obesity Drug Retatrutide Is the First to ‘Deliver Significantly Greater Weight Loss’ Than Zepbound Flow Space",
-   "c": "Industry"
-  },
-  {
-   "t": "New weight loss drug retatrutide shows 'superior' results - ABC7 New York",
-   "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CMEg1RW5JdS1ubkhxQm1qNXA3TnA5QUZuZURfaFozTEJIdGRRVk9tbG9yUTU1RWZfVUVCU0pwRDkxQmpKWGdCcjNYQnZKWm_SAVRBVV95cUxOXzFlUEJFVnBUUEtuVkJraU9mR0szTEJ5TVNuaEtjQkN3X2hWWHM5SXNXYkNBYjNscmt6SVAzWWNoX2lDQXhEODBqbWNvMEFYU29jcFc?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "New weight loss drug retatrutide shows 'superior' results ABC7 New York",
-   "c": "Industry"
-  },
-  {
-   "t": "Lilly says retatrutide beat Zepbound on weight loss in phase 3 trial - CASRAI",
-   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT1lzTWZHVkcwN1BXa2VsZ0ZYVk41YnNyQjFEQ2tMMDIyX2lLWGtUOWZRUnYwcmY0aFhIZzhMNWY5ejZTX1FOaVRPRlYyalJqSjJGbU9Ra3VRenEtWHp4RE1ra1U4bmhrOTJxNHhCQzY4cjVVYUZfeVFNS1JNOF9EOGU0ZG9haUdkdUNGZl9B?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "Lilly says retatrutide beat Zepbound on weight loss in phase 3 trial CASRAI",
-   "c": "Industry"
-  },
-  {
-   "t": "New weight loss drug retatrutide shows 'superior' results - ABC7 New York",
-   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaHJZcWNhQjB3bklfNXM5ZkRkR2ZTZWFJalJwN1FlMlp6d015QjhBQUdWRnlfaHl1Um9hMmtfaFhPMExzLXI5MnJDcXMyRlVFX2dORzMxY3ZtT21qaUpDX1Z5akRCR2x6N3BjWkJlNlpXb01JcDlSVHVkelVfV0dtN1lUcnlHYUU4c1dYbWpGMmE0Smo3SGfSAVRBVV95cUxOXzFlUEJFVnBUUEtuVkJraU9mR0szTEJ5TVNuaEtjQkN3X2hWWHM5SXNXYkNBYjNscmt6SVAzWWNoX2lDQXhEODBqbWNvMEFYU29jcFc?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews-a",
-   "x": "New weight loss drug retatrutide shows 'superior' results ABC7 New York",
    "c": "Industry"
   },
   {
