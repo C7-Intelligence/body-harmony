@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-10T03:17Z",
+ "generated": "2026-12-10T23:01Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,10 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-10T03:17Z",
-   "ok": true,
-   "new": 89,
-   "seen": 128,
+   "checked": "2026-12-10T23:01Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-10T03:17Z"
   },
   {
@@ -19,12 +20,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-10T03:17Z",
-   "ok": false,
-   "error": "The read operation timed out",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-08T18:43Z"
+   "checked": "2026-12-10T23:01Z",
+   "ok": true,
+   "new": 27,
+   "seen": 45,
+   "lastOk": "2026-12-10T23:01Z"
   },
   {
    "id": "stat",
@@ -32,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-10T03:17Z",
+   "checked": "2026-12-10T23:01Z",
    "ok": true,
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-10T03:17Z"
+   "new": 1,
+   "seen": 1,
+   "lastOk": "2026-12-10T23:01Z"
   },
   {
    "id": "bpd",
@@ -44,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-10T03:17Z",
+   "checked": "2026-12-10T23:01Z",
    "ok": true,
    "new": 0,
-   "seen": 2,
-   "lastOk": "2026-12-10T03:17Z"
+   "seen": 1,
+   "lastOk": "2026-12-10T23:01Z"
   },
   {
    "id": "gnews-gh",
@@ -56,14 +56,23 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-10T03:17Z",
-   "ok": true,
+   "checked": "2026-12-10T23:01Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "new": 0,
-   "seen": 6,
+   "seen": 0,
    "lastOk": "2026-12-10T03:17Z"
   }
  ],
  "items": [
+  {
+   "t": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+   "l": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
+   "d": "2026-12-10",
+   "s": "stat",
+   "x": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing.",
+   "c": "Industry"
+  },
   {
    "t": "Wellness Peptides: Feds, pharma firms seek to crack down on unapproved injectables - NewsBreak: Local News & Alerts",
    "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY1lLOTBYaUlRLTJzblVlZ1pwSmZWdllpYnlZU25qOGxiLWVQS1ZNczE4ajRsb0xOQVBvN0xuSl9ub3VWQ1ZOUVlUZy1td3ZfSXVYaGE5UmRjVDNidlJZRDN6V0VhRTZ1SnZKSHdfUkhTN0E1TzdpRlRiTDhmWVRXZnhPcWUzX09BRmZhZDVKQjh4X05WSk5mOHhGNUZaYVhOWXFsWm5HanNYaEw5ODhMYm92MnlNU0N4NnZSMlZBOVdQQzhuYVRZR3V5ZW1NZ0ZfZ1E?oc=5",
@@ -143,6 +152,14 @@ window.FEED_ART={
    "s": "gnews-a",
    "x": "Investigation finds safety concerns with unapproved peptides ABC7 New York",
    "c": "Industry"
+  },
+  {
+   "t": "Signaling pathways and therapeutic advances in obesity and metabolic syndrome.",
+   "l": "https://doi.org/10.1038/s41392-026-03114-4",
+   "d": "2026-12-09",
+   "s": "epmc",
+   "x": "Signal Transduct Target Ther · Xu Y, Li R, Wang X, Chen M, Xiong J, Cheng G.",
+   "c": "Research"
   },
   {
    "t": "Lilly's retatrutide tops Zepbound in head-to-head obesity study - FirstWord PHARMA",
@@ -337,6 +354,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Mitochondrial derived peptides mediate cell adhesion, migration, and laminin deposition by corneal epithelial cells.",
+   "l": "https://doi.org/10.1016/j.exer.2026.111360",
+   "d": "2026-12-08",
+   "s": "epmc",
+   "x": "Exp Eye Res · Lee H, Pal-Ghosh S, Majumdar HD, Hally J, Dimri S, Ghosh A, Stepp MA.",
+   "c": "Research"
+  },
+  {
    "t": "Are Peptides Legal in China? 2026 Regulations, Customs and Pharmaceutical Safety - Herb.co",
    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xalk3cEViXzJpTDZZZWhpQU5vd0pGVUJCOWJUTUdscjhHeE54RTVPRFNUVTJGa29pMHlBWE83Qk1ma1JiaXZPbDF1STZsQVBzajZTaW1R?oc=5",
    "d": "2026-12-07",
@@ -457,6 +482,22 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Pre-procedural Scalp Priming in Androgenetic Alopecia: A Mechanistic Literature Review and Proposed Multimodal Clinical Framework.",
+   "l": "https://doi.org/10.7759/cureus.120817",
+   "d": "2026-12-07",
+   "s": "epmc",
+   "x": "Cureus · Ismail AH.",
+   "c": "Research"
+  },
+  {
+   "t": "Berberine ameliorates septic cardiomyopathy through Tafazzin-mediated mitochondrial repair.",
+   "l": "https://doi.org/10.1002/ame2.70325",
+   "d": "2026-12-07",
+   "s": "epmc",
+   "x": "Animal Model Exp Med · Liu J, Liu H, Gao M, Yuan Y, Wang J, Li Z, Shen Q, Wang P, Luo Z, Zhang JF, Gao J, Jin J.",
+   "c": "Research"
+  },
+  {
    "t": "Longevity Clinics Are Booming. Here’s What Comes Nex - Trend Hunter",
    "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2ZNRkNhWVNwenY2U2dWQ3ZCWnZocHpzdEw0aDNnUlRwaGhJZkh3Z0xLUGc3ZDNzTHlLUUFYMUgtbWlTazRRUUthTXNNU2dFcExVRnhnNGZkNGxyQmxqVWpCYnJhd1AyM2JqMHdHVWpjX09oSFF4NWt2a2QtOENPVUgzNzJpTGFyYm11STBUMndQcHVMemh6Z2JQMDR5enk1Umc0clMwVlRiRld5WlRmcVd6azFYSF9SdG5pQld2dk43b2c?oc=5",
    "d": "2026-12-05",
@@ -519,6 +560,14 @@ window.FEED_ART={
    "s": "gnews-gh",
    "x": "Are Peptides Legal in Canada? 2026 Regulations, Customs and Lawful Medical Access Herb.co",
    "c": "Industry"
+  },
+  {
+   "t": "Obesity management strategies: from lifestyle and pharmacotherapy to surgery.",
+   "l": "https://doi.org/10.1093/eurheartjsupp/suag090",
+   "d": "2026-12-04",
+   "s": "epmc",
+   "x": "Eur Heart J Suppl · Van Gaal LF, Dirinck EL.",
+   "c": "Research"
   },
   {
    "t": "BPC-157 and other peptides: old and new hypes, challenges….",
@@ -630,6 +679,22 @@ window.FEED_ART={
    "d": "2026-12-01",
    "s": "epmc",
    "x": "Alzheimers Dement · Wu S, Lee C, Pike C.",
+   "c": "Research"
+  },
+  {
+   "t": "Sarcopenia and Type 2 Diabetes Mellitus: Global Burden, Bidirectional Pathophysiological Links, and Pharmacological Approaches to Preserve Skeletal Muscle.",
+   "l": "https://doi.org/10.1111/1753-0407.70293",
+   "d": "2026-12-01",
+   "s": "epmc",
+   "x": "J Diabetes · Lisco G, Zupo R, Triggiani D, Serripierri G, De Tullio A, Vozza A, Volpe S, Solfrizzi V, Triggiani V, Piazzolla G.",
+   "c": "Research"
+  },
+  {
+   "t": "Research Progress on Targeted Drug Delivery Systems for Myocardial Infarction: From Nanocarrier Design to Challenges in Clinical Translation Challenges.",
+   "l": "https://doi.org/10.1002/cbf.70354",
+   "d": "2026-12-01",
+   "s": "epmc",
+   "x": "Cell Biochem Funct · Ni Y, Luo Q.",
    "c": "Research"
   },
   {
@@ -1009,6 +1074,14 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "Next-generation incretin therapeutics for polyendocrine metabolic ovarian syndrome: navigating current pipeline and clinical considerations.",
+   "l": "https://doi.org/10.1080/14656566.2026.2760042",
+   "d": "2026-11-10",
+   "s": "epmc",
+   "x": "Expert Opin Pharmacother · Ozgen Saydam B, Yıldız BO.",
+   "c": "Research"
+  },
+  {
    "t": "STAT+: FDA warns GLP-1 drugs carry potential risk of rare eye condition",
    "l": "https://www.statnews.com/2026/11/09/glp-1-drugs-potential-risk-rare-eye-condition-naion-fda/?utm_campaign=rss",
    "d": "2026-11-09",
@@ -1038,70 +1111,6 @@ window.FEED_ART={
    "d": "2026-11-09",
    "s": "epmc",
    "x": "Arthrosc Sports Med Rehabil · Obana KK, Weiss DL, Chen JY, Levine SB, Chen AZ, Luzzi AJ, Trofa DP.",
-   "c": "Research"
-  },
-  {
-   "t": "Role of Extracellular Actin and Its Clearance System in Immune Mechanisms of Disease Development.",
-   "l": "https://doi.org/10.3390/ijms272110049",
-   "d": "2026-11-09",
-   "s": "epmc",
-   "x": "Int J Mol Sci · Sudakov NP, Moskaleva EV, Rychkova LV, Kolesnikov SI, Semenova NV, Kolesnikova LI.",
-   "c": "Research"
-  },
-  {
-   "t": "Pathophysiology-guided design of injectable hydrogels for myocardial infarction repair.",
-   "l": "https://doi.org/10.1016/j.mtbio.2026.103826",
-   "d": "2026-11-09",
-   "s": "epmc",
-   "x": "Mater Today Bio · Chen D, Yu H, Huang W, Zhao X, Gu Q, Chen H.",
-   "c": "Research"
-  },
-  {
-   "t": "From Glycemic Control to Obesity Management: A 20-year Systematic Evidence Map of GLP-1 Trials and Their Relevance to Metabolic and Bariatric Surgery.",
-   "l": "https://doi.org/10.1007/s11695-026-08980-z",
-   "d": "2026-11-09",
-   "s": "epmc",
-   "x": "Obes Surg · Hany M, Altabbaa H, Al-Momani H, El Shamarka A, Bessa A, Hussein MA, Jaheen HMZ, Sabry AA, Zidan MH.",
-   "c": "Research"
-  },
-  {
-   "t": "Weight management in people with HIV.",
-   "l": "https://doi.org/10.1016/s2352-3018(26)00229-8",
-   "d": "2026-11-09",
-   "s": "epmc",
-   "x": "Lancet HIV · Manne-Goehler J, Magodoro I, Crabtree Ramírez B, Venter WDF.",
-   "c": "Research"
-  },
-  {
-   "t": "Retatrutide Once Weekly in Adults with Knee Osteoarthritis Pain and Obesity.",
-   "l": "https://doi.org/10.1056/nejmoa2610676",
-   "d": "2026-11-08",
-   "s": "epmc",
-   "x": "N Engl J Med · Schnitzer TJ, Hunter DJ, Conaghan PG, Sharma AM, Pedersen SD, Chen K, Park SY, Makarova N, Giblin K, Forrester T, TRIUMPH-4 and TRIUMPH-1-OA Investigators.",
-   "c": "Research"
-  },
-  {
-   "t": "Ecdysterone concentrations in horses following treatment and withdrawal of this naturally occurring prohibited anabolic steroid.",
-   "l": "https://doi.org/10.1016/j.tvjl.2026.106959",
-   "d": "2026-11-07",
-   "s": "epmc",
-   "x": "Vet J · Li FI, Holt K, de Laat M, Harris P, Noble G, Coyle M, Fitzgerald D, Yu A, Stanley S, Sillence M.",
-   "c": "Research"
-  },
-  {
-   "t": "Acute coronary thrombosis following anabolic-androgenic steroid use in a female athlete: A case report.",
-   "l": "https://doi.org/10.1016/j.ancard.2026.102103",
-   "d": "2026-11-05",
-   "s": "epmc",
-   "x": "Ann Cardiol Angeiol (Paris) · Tlohi L, Wakil N, Mabchour Z, Dib H, Karrillon G.",
-   "c": "Research"
-  },
-  {
-   "t": "The Lactate-Mitokine Axis in Exercise Adaptation: Linking Glycolytic and Mitochondrial Stress Signaling.",
-   "l": "https://doi.org/10.3390/ijms27219871",
-   "d": "2026-11-04",
-   "s": "epmc",
-   "x": "Int J Mol Sci · Tero-Vescan A, Ștefănescu R, Ősz BE, Buț M, Pușcaș A, Slevin M.",
    "c": "Research"
   },
   {
