@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-09T11:38Z",
+ "generated": "2026-12-10T03:17Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
-   "new": 17,
-   "seen": 17,
-   "lastOk": "2026-12-09T11:38Z"
+   "new": 3,
+   "seen": 3,
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
    "new": 15,
    "seen": 48,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
-   "new": 168,
-   "seen": 192,
-   "lastOk": "2026-12-09T11:38Z"
+   "new": 172,
+   "seen": 191,
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 4,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
    "new": 0,
-   "seen": 8,
-   "lastOk": "2026-12-09T11:38Z"
+   "seen": 9,
+   "lastOk": "2026-12-10T03:17Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-09T11:38Z",
+   "checked": "2026-12-10T03:17Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-09T11:38Z"
+   "lastOk": "2026-12-10T03:17Z"
   }
  ],
  "items": [
@@ -210,6 +210,30 @@ window.FEED={
    "d": "2026-12-09",
    "s": "fr-hhs",
    "x": "The Food and Drug Administration (FDA) is classifying the limb and joint salvage device with quaternary ammonium compound coating into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified…",
+   "c": "Regulation"
+  },
+  {
+   "t": "2027 Compounding Quality Center of Excellence Annual Conference - 03/11/2027",
+   "l": "http://www.fda.gov/drugs/news-events-human-drugs/2027-compounding-quality-center-excellence-annual-conference-03112027",
+   "d": "2026-12-09",
+   "s": "fda-drugs",
+   "x": "The 2027 Compounding Quality Center of Excellence Conference will bring together outsourcing facilities, pharmacy compounders, regulators, health care providers, suppliers and other industry stakeholders to advance quality across the compounding industry. The conference is…",
+   "c": "Regulation"
+  },
+  {
+   "t": "Compounding Quality Center of Excellence | Annual Conference",
+   "l": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
+   "d": "2026-12-09",
+   "s": "fda-drugs",
+   "x": "Compounding Quality Center of Excellence Virtual Conference",
+   "c": "Regulation"
+  },
+  {
+   "t": "HHS Moves to Ease Compounding Restrictions on Six Unapproved Peptides - Telehealth.org",
+   "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdnJVWWhrSGFOWF85SUVfdWN1dU1qOVhBakZLWjFvbDJXV2lZWl8xWU9yYkplclBOMmVuMHhPZlc5WGVuZGwzZGlBaFZqY3lPendwam9JQ3JFci14Y0FNNjZMajZsaVNYSGNIanIzWWpQajlLWEhaN3NkSEpWeUs0TW1TbjFvNmVENU54NjdtVHhPMDh5NzV5U21Jd1JRYnM?oc=5",
+   "d": "2026-12-09",
+   "s": "gnews-state",
+   "x": "HHS Moves to Ease Compounding Restrictions on Six Unapproved Peptides Telehealth.org",
    "c": "Regulation"
   },
   {
@@ -357,6 +381,22 @@ window.FEED={
    "c": "Safety"
   },
   {
+   "t": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access - Herb.co",
+   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQkpwc1Bxb19YQmt1N3dpT1BqdVcxcTFGQTQ3ZTFGNDZ0dW1JRXNLdVBzLTdheEdHWlVkLVNWVmxnYjZ3MS1VbXVhZlJKNnFSQ1pocWc2bFNldw?oc=5",
+   "d": "2026-12-08",
+   "s": "gnews",
+   "x": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access Herb.co",
+   "c": "Industry"
+  },
+  {
+   "t": "CelestaPro - 718613 - 11/03/2025",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/celestapro-718613-11032025",
+   "d": "2026-12-08",
+   "s": "fda-drugs",
+   "x": "Unapproved New Drugs/Misbranded Botox",
+   "c": "Regulation"
+  },
+  {
    "t": "What's New Related to Drugs",
    "l": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "d": "2026-12-07",
@@ -381,20 +421,12 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access - Herb.co",
-   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQkpwc1Bxb19YQmt1N3dpT1BqdVcxcTFGQTQ3ZTFGNDZ0dW1JRXNLdVBzLTdheEdHWlVkLVNWVmxnYjZ3MS1VbXVhZlJKNnFSQ1pocWc2bFNldw?oc=5",
-   "d": "2026-12-07",
-   "s": "gnews",
-   "x": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access Herb.co",
-   "c": "Industry"
-  },
-  {
    "t": "Peptide Marketing Claims: 6 Rules Brands Must Follow - Everything-PR",
    "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GSHNtaUZfT1pJdnFIN2xWSjJNeFRNRGxMVmpHWmpNWmxmNWl4WTQ4VDJLOG1UMkdvcDBSS0ZXcDYtaDRBZTRXQzMyV1VJQ0xxR0VnWWQ2OEppQXViVFd3?oc=5",
    "d": "2026-12-06",
-   "s": "gnews",
+   "s": "gnews-state",
    "x": "Peptide Marketing Claims: 6 Rules Brands Must Follow Everything-PR",
-   "c": "Industry"
+   "c": "Regulation"
   },
   {
    "t": "Benin 4.83 million FCFA in counterfeit bills seized in Péhunco, a merchant wanted - beninwebtv.com",
@@ -600,9 +632,9 @@ window.FEED={
    "t": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s - MedShadow Foundation",
    "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXN2VHNpX0Q4ZmNGT2RNb0UtSWowd2pFck1icUZuMUFQVl94c010TmFlR3UxZ1ppdDRtemhaaVd4emFuNEVFRU9SaGlKSk9SYlB6aVFXLTB2dWJXakRiU2VzQ1BGQ0FnOXlYNlA1THpTN3FlMjQwb1pnM1JrTkwwT2RGU3ZINjByd1h5YW1yZGVkdE5Cdi1CWWFER1FYQkZwRzRyWjN6azNOaU1BQ3NXNmYyaU05RGtZdVRwaFpwbHdPb00?oc=5",
    "d": "2026-11-25",
-   "s": "gnews-state",
+   "s": "gnews",
    "x": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s MedShadow Foundation",
-   "c": "Regulation"
+   "c": "Industry"
   },
   {
    "t": "Pharmacies Inundated by Peptide Requests - Drug Topics",
@@ -981,12 +1013,12 @@ window.FEED={
    "c": "Industry"
   },
   {
-   "t": "Coronavirus Aid, Relief, and Economic Security Act (CARES Act) Drug Shortage Mitigation Efforts",
-   "l": "http://www.fda.gov/drugs/drug-shortages/coronavirus-aid-relief-and-economic-security-act-cares-act-drug-shortage-mitigation-efforts",
-   "d": "2026-11-13",
-   "s": "fda-drugs",
-   "x": "The Coronavirus Aid, Relief, and Economic Security Act (CARES Act) was signed into law on March 27, 2020 to aid response efforts and ease the economic impact of COVID-19.",
-   "c": "Regulation"
+   "t": "Are peptides legal now? What the new HHS policy really means - Cottage Grove Journal",
+   "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWl1NzRadUk5MDJpemZYV2lrSTdkdy04dEF6ZjV4Z3JRRGRwRExFZzJjM2U0UWRCaTNWSkNiSndHOTNYa0t1aHNQdEhYRzFTUGtFekhyZ2dDaUlWenc4eW50Y09zdFUxT001QU5DRmxUYlRkWkZQb25qMHZKRzl6cEZrUG9BY2l2bXpYNTA3MDJXd2hmdWh5T0RGVzZzUzhOSVJyMUc2am5tSjBER0RuM0tJdUZXQ3llRVZlNUhNY0NaOHp2YkE?oc=5",
+   "d": "2026-11-16",
+   "s": "gnews",
+   "x": "Are peptides legal now? What the new HHS policy really means Cottage Grove Journal",
+   "c": "Industry"
   },
   {
    "t": "HHS to allow sales of six FDA-unapproved peptides — Fortune - UA.NEWS",
@@ -1229,14 +1261,6 @@ window.FEED={
    "c": "Industry"
   },
   {
-   "t": "Is BPC-157 legal now? What the new HHS peptide policy means if you want it - Nacionale",
-   "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUJpX1VRSkM5X01rS1ZPWmtkVDMzTldRcXFrdDVxNjNZWktjWm83ZmpnZlpMZUdvSzUyam9FdEdqVkZ3ZGJla0pXOUpLVnpRdFJ4NUp1RmtPQmFJQW9yX3RlWTlBTGlOWTJidjNDbWd5cFR3elhGSkVwTjM2M2NoaUZLWmJ3cE9TYkwxMFA5S1lHSVFuUzN4ckdWRk5EOUVvZGtJdjY0Z3BqdU5Wa1E?oc=5",
-   "d": "2026-11-08",
-   "s": "gnews",
-   "x": "Is BPC-157 legal now? What the new HHS peptide policy means if you want it Nacionale",
-   "c": "Industry"
-  },
-  {
    "t": "Diuretics and Masking Agents: What Athletes Need to Know",
    "l": "https://www.usada.org/spirit-of-sport/diuretics-and-masking-agents/",
    "d": "2026-11-06",
@@ -1389,13 +1413,6 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "Statement on improving adverse event reporting of compounded drugs to protect patients",
-   "l": "http://www.fda.gov/news-events/press-announcements/statement-improving-adverse-event-reporting-compounded-drugs-protect-patients",
-   "d": "2026-10-26",
-   "s": "fda-drugs",
-   "x": "The FDA is working to improve adverse event reporting of compounded drugs to protect patients"
-  },
-  {
    "t": "Barry Backiewicz, D.D.S.; Decision and Order",
    "l": "https://www.federalregister.gov/documents/2026/10/26/2026-21725/barry-backiewicz-dds-decision-and-order",
    "d": "2026-10-26",
@@ -1426,13 +1443,6 @@ window.FEED={
    "s": "fda-medwatch",
    "x": "SWEDESBORO, N.J., (October 21, 2026) - Wedgewood Pharmacy LLC (\"Wedgewood\") is recalling certain compounded veterinary medications within expiry at the provider/customer level due to inconsistencies in the reliability of certain analytical testing data generated by their…",
    "c": "Safety"
-  },
-  {
-   "t": "Compounding Quality Center of Excellence | Discussion Series",
-   "l": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-discussion-series",
-   "d": "2026-10-21",
-   "s": "fda-drugs",
-   "x": "The Center of Excellence offers two discussion series - one for newly registered outsourcing facilities and one focused on quality, and we encourage outsourcing facilities and related stakeholders to get involved."
   },
   {
    "t": "Import Alert for Certain Olympus Medical Devices Manufactured in Japan - Letter to Health Care Providers",
