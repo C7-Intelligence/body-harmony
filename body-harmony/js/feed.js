@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-10T23:01Z",
+ "generated": "2026-12-11T15:20Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-10T23:01Z"
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
    "new": 0,
-   "seen": 3,
-   "lastOk": "2026-12-10T23:01Z"
+   "seen": 1,
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-10T23:01Z"
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
    "new": 15,
    "seen": 48,
-   "lastOk": "2026-12-10T23:01Z"
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-10T23:01Z"
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,12 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-10T23:01Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-10T03:17Z"
+   "checked": "2026-12-11T15:20Z",
+   "ok": true,
+   "new": 173,
+   "seen": 193,
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "fda-recalls",
@@ -93,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-10T23:01Z"
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "fda-consumer",
@@ -105,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -117,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
-   "new": 20,
+   "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-10T23:01Z"
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "fr-hhs",
@@ -129,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
    "new": 0,
    "seen": 4,
-   "lastOk": "2026-12-10T23:01Z"
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "doj",
@@ -141,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-10T23:01Z"
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "usada",
@@ -153,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-10T23:01Z"
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "mhra",
@@ -165,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-10T23:01Z",
+   "checked": "2026-12-11T15:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-10T23:01Z"
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "gnews-state",
@@ -177,12 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-10T23:01Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-10T03:17Z"
+   "checked": "2026-12-11T15:20Z",
+   "ok": true,
+   "new": 1,
+   "seen": 9,
+   "lastOk": "2026-12-11T15:20Z"
   },
   {
    "id": "gnews-anab",
@@ -190,15 +188,22 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-10T23:01Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-10T03:17Z"
+   "checked": "2026-12-11T15:20Z",
+   "ok": true,
+   "new": 3,
+   "seen": 11,
+   "lastOk": "2026-12-11T15:20Z"
   }
  ],
  "items": [
+  {
+   "t": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know - Medical Economics",
+   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXVMS3RCUUhJZmNkODJvTEtWV05GTlVyX2lYeGRZcTYzQ1g3OTFHcXhOYUh2UHUtSzV4LXJZWDg3cFRkQkdOcURTTFRGNlJXWFZsZzlFWjZsSzdFTG9HaVRaUGo1Q2JwS1NzLW5BTE9kMVFtWEZPd0xUaFlMOFprZGhmdjNsWmJpM3c?oc=5",
+   "d": "2026-12-11",
+   "s": "gnews",
+   "x": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know Medical Economics",
+   "c": "Industry"
+  },
   {
    "t": "What's New Related to Drugs",
    "l": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
@@ -222,6 +227,62 @@ window.FEED={
    "s": "fr-dea",
    "x": "Notice · Justice Department, Drug Enforcement Administration",
    "c": "Regulation"
+  },
+  {
+   "t": "Peptide parties are full of empty promises and real risks - American Council on Science and Health",
+   "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa3FjZWh6SVR1MjNJc0pMLWdFcFM4YmRUcVR4VElIS0NPV0c0LW02MVBBYm5DMGZqWElmdlZlekhSdnlNSWhOY05LZmNabGtyTWJYWmRBdkl4dTRJMnoyZVMyZmdXcVU1ODhtbkdPUFRPNk90QzFlLWlXYWdPdGpzYXY1YUduTnR0d1pYY282VGh6WFNiRmlEUFF1NGJqdw?oc=5",
+   "d": "2026-12-10",
+   "s": "gnews",
+   "x": "Peptide parties are full of empty promises and real risks American Council on Science and Health",
+   "c": "Industry"
+  },
+  {
+   "t": "Are Peptides Legal in the US? FDA Status, Research-Use-Only Labels and 2027 Regulatory Updates - Herb.co",
+   "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUVnRCR3JJMUxIUWNjOXFfVHpzZXRhUmhKQS1qcEswX3JwQURYaC1pbnotS1VLXzM3amtfbWIxQWR6dVdvZVZUSGxtcUhScm52TkE?oc=5",
+   "d": "2026-12-10",
+   "s": "gnews-state",
+   "x": "Are Peptides Legal in the US? FDA Status, Research-Use-Only Labels and 2027 Regulatory Updates Herb.co",
+   "c": "Regulation"
+  },
+  {
+   "t": "FDA cracks down on telehealth companies selling compounded weight loss drugs - Pharmaceutical Technology",
+   "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmxhSkVKTWFQS3FrME9JZkt6S2hpVnN4ck1WZkZyVm9acUN6M0VNRTJqUnd0cUtrb0NFWk5kcEMxUDRqS0llT19fT09WLS1BOENGUGxhX0ZKVFowTEM1VVBBRW93MHMtLU52dEd0ak5teG51T1Utdm45bVNhVjNLU1hiRkU1ZWtYX21rdVR2NHBYclUxS3Zsb3BJWGIzQTY0SUtKcUk1ZGxuekpXQmdkTklwc1g4dw?oc=5",
+   "d": "2026-12-10",
+   "s": "gnews",
+   "x": "FDA cracks down on telehealth companies selling compounded weight loss drugs Pharmaceutical Technology",
+   "c": "Industry"
+  },
+  {
+   "t": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers - STAT",
+   "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczl1UHk2U0pHU2VYZVllTm9URi1sMGlHaG5QMmxHbWltbVFCZUcyQnpKOVNfSGJVeUxnLTRsS3ZoaDNpOHl0NHBzUXJheUUtQXd6SjdDSDdIRnI2Q1E1VDBCbHRxM3ZPQmhxNnZCOWk4RmFZaUp0RGktQlJyWTFTTk52VXlRVVE2dV9FaXZ6WjFJTU5HTE1uUllxRlp6dGRJd01GVA?oc=5",
+   "d": "2026-12-10",
+   "s": "gnews",
+   "x": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers STAT",
+   "c": "Industry"
+  },
+  {
+   "t": "ABC News tests found safety, purity or dosing problems in 14 of 22 online peptide vials - Medical Daily",
+   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLVMxLXg3YnFxN2JSNVFNcW9WVmdYeEFveDdLdks3OUsyYTZCc0hVdHNPNVNUakxfWVFQYXQyMmM4djZQSk9TR294bzdNWERNSXczLVFqYnhBYUY5YlBweVBNU0MzaUlKbUhWYW9YQVpGUXpJMlRtTmd6c1YzekM0c2J5b2pUbng5bENiYkhR?oc=5",
+   "d": "2026-12-10",
+   "s": "gnews-state",
+   "x": "ABC News tests found safety, purity or dosing problems in 14 of 22 online peptide vials Medical Daily",
+   "c": "Regulation"
+  },
+  {
+   "t": "Drugs, anabolics and gun seized in large scale customs operation - Cyprus Mail",
+   "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZDZ1SlpHVDBORUVDc190dUFYLXc2bmxXeWtVbXlLdW5OdHlkTXJTd3dYMkI1QUc3cGV3YVJoUGRWYktMLTgzdG1zYUtWUTU1MjBBMnZSdEEzckJCRFBrWnRZSjNZbXJ5VXJLdEV2dEk0TGkyRjdIRDhmby1vdl9tSjMwVWdUVTNOandtZDNsSHl6R1VQWHVYcFNlZmhycnM?oc=5",
+   "d": "2026-12-10",
+   "s": "gnews-anab",
+   "x": "Drugs, anabolics and gun seized in large scale customs operation Cyprus Mail",
+   "c": "Safety"
+  },
+  {
+   "t": "Cannabis, poppies and airsoft pistol seized in customs sweep - Philenews",
+   "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM3oxYTY5bWY3V2kxcVRReWZzZ2Q5aXB5eEhSWm9iUU5TSU5tVWU4ekVRN0piR1hfZHdqXzltQW0wLUprbjFaTHBQcnNGOWZOaXBOaWNiQ1c3cE12UlBUTG55YTVjbnVvSFpHX09uQ0pUX2tzaThlRkkxLTFCZE40OVNVT1Z1RUQtbEwzQXBGQUdyVFQtN1ZLeGQ2Wk4?oc=5",
+   "d": "2026-12-10",
+   "s": "gnews-anab",
+   "x": "Cannabis, poppies and airsoft pistol seized in customs sweep Philenews",
+   "c": "Safety"
   },
   {
    "t": "FDA flags 28 telehealth sellers for calling compounded GLP-1 drugs \"FDA-registered\" or \"proven\" - Medical Daily",
@@ -262,6 +323,14 @@ window.FEED={
    "s": "gnews-state",
    "x": "HHS Moves to Ease Compounding Restrictions on Six Unapproved Peptides Telehealth.org",
    "c": "Regulation"
+  },
+  {
+   "t": "Wellness Peptides: What to know about the growing trend - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CX0ZZYXhUX2U3MWdkMWE5dzlzSkkzSVZ4ZC1qVTRRbVRDYkNFLWMxM3VVZk9LUzliWVp3M1EyYVZIOWZPTXNjZVB4OFlzY04tcTJTSkpyNGdQQU9ucEhqTzdEUVFpNkR3NjBUdzhKVkZZZng3REY2UmRLUHplQdIBgwFBVV95cUxNS3NFLUQtVzNCa3Z2QTRCYVdNRHJyVTc5MU5aTWh5M29keGoyaVY0VHA2aEhya05sRE5GRG40bGNuaUpsUTQtYWVMNlZQRVBZWWtOekxWbjExdkJSV3d3ck43c1doZjRtaGV0UUZua0RxRDNzcUw0S3huR0FILVVyM0dtUQ?oc=5",
+   "d": "2026-12-09",
+   "s": "gnews",
+   "x": "Wellness Peptides: What to know about the growing trend ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
   },
   {
    "t": "SamaritanMD - 736513 - 11/24/2026",
@@ -621,6 +690,14 @@ window.FEED={
    "d": "2026-11-26",
    "s": "gnews-anab",
    "x": "Nutrition Shop Raided For Illegally Storing Steroids Rediff.com",
+   "c": "Safety"
+  },
+  {
+   "t": "Illegally stored allopathy drugs seized from nutrition shop in Faridabad - ThePrint",
+   "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcWxTazV6UEJ1QVZ6SXFUeXBTLW5yaUpTSzJ0REZ1N0hYejFBVFAtUWZyN1drcHN4X3cyS2ZTb2ZQOGlEcW5CZnViR3c4aE9RUjk2UGtmUlhDa0FCRGg4dm5Ha0MtRlNYMFR0QVlENE5qd3BudjNfS1FVdG1RMExyOUlXM1hIUDhwdU8tVzY5aF9NMEszcUNyY24tOWhaZnJkMFZKdll4N2JxVzDSAbABQVVfeXFMTThlQ1huYWhyUk1DUnBPNEpPdDJfUHdRSERMRnhvN0ZZWmx6X2lldzktU1lLcm1BYm5aSUNOSWRNV2lkSHRWMUc1bmZNREgzXzktQnRhMjJ6QWdhM0tuWXNFbDZVdWw5OG9Qc2ZjaVZabkJJTkc2ay1XWVlaem03RWRLSl9lOXhGbnVSMTZFOFNxYVNtaS1wTVdmOEZZTGR2Z0l3bS01UzVFOWR6TzJSV1U?oc=5",
+   "d": "2026-11-26",
+   "s": "gnews-anab",
+   "x": "Illegally stored allopathy drugs seized from nutrition shop in Faridabad ThePrint",
    "c": "Safety"
   },
   {
@@ -1040,6 +1117,14 @@ window.FEED={
    "c": "Industry"
   },
   {
+   "t": "Are peptides legal now? What the new HHS policy really means - livingstonenterprise.net",
+   "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3hLSUtGbFBTT1l3QWlTcndCNjJ6MFFZZGRSODRHY0ItejFqd3dQZVMyYVNIb1R2OXhoY05JbjI2R1ppLW9JcWRhWllOYm1VRVBkSjQtcVdFQ0RDR2FjQVpNUW83Q2NaV01iM2xIZ3hucmFCTFNPMHExcVRuZmVub2ZZOHdUcEl4bmxzd3FnT294bllwcjNlMWpkWThGdVRaOEtDdm9ZdFVVTzdSZDR4OVhKdzN3MmhWR0pPajhwVzNpdUVxUEE?oc=5",
+   "d": "2026-11-16",
+   "s": "gnews",
+   "x": "Are peptides legal now? What the new HHS policy really means livingstonenterprise.net",
+   "c": "Industry"
+  },
+  {
    "t": "HHS to allow sales of six FDA-unapproved peptides — Fortune - UA.NEWS",
    "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUFkZjhJLWVhZGtKQ1BhejN6YjkzWFQ1MEVDbGVFNDIyOENzVGtxN2JhQ0VVUVJqeHRvMGxGOHlNRVJIY05iSTRHYmstN1RCMEE3c1pNMHpPMGl2dW9pdElvUkMybndtVTlaUWJWd0hveHZnWVpKZFBrQTUzNUdoeHkzZS1vYWt6QUIzc1BMOE5rNGJrRTg1YTFjQ0F4VWFVSDZ6enh4V3A?oc=5",
    "d": "2026-11-13",
@@ -1208,30 +1293,6 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "DataMEDS AI Announces Corexa Pharmacy's First Commercial Sale of Compounded Peptides Under FDA Enforcement Discretion Policy - The Detroit News",
-   "l": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUGZ0U2IzLTZGRUMzYmtTRnhqdGJscGkwbDBFRWUwLUtPX19VMUN5V2xwOWoydXNxdGRkRko3VG1HZmlneFR5a1I5REEyNkJkTktYUzNid3pxZVJqLTVEZlVoblJpdUhNOXRDYWJJYS1TOFdOcDA1Yjl3Y3cxNzl1bjVpcVhEWGhBN1N3UWxjR2dsTktYOEU3QW94Wm1JVjFzOUNRVE4xV0pVSnVZMXFwdU5zM19paHZfamU3c2FZWUs3Qi01UnFjQWFXMkJVYXJva2F0Q3NoTEM5YkJlOXdZZUlWR3lLeTFpNzAzVnMyUzZWbkktNGVKMzlWa3Z6dVVqU09pUVRfX21GTzQ?oc=5",
-   "d": "2026-11-09",
-   "s": "gnews",
-   "x": "DataMEDS AI Announces Corexa Pharmacy's First Commercial Sale of Compounded Peptides Under FDA Enforcement Discretion Policy The Detroit News",
-   "c": "Industry"
-  },
-  {
-   "t": "DataMEDS Completes First Compounded Peptide Sale - grafa.com",
-   "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUHdtUzE0WHNhczFoVkFZRjZpdGlCRGdvY3hWLUoyWERGNlhuQ00xd1RmdDVWRmxGZ0x1WE9SSTUyVXJldk5yS2VVX2l6LVNqSWZjNVJkMFJ6clZaVTRnX3BKQXFVeEpObGZEOW11OEhIeHBYQWJmSGVXYjR6d2tUTW5UZWdDQ2N1Z0FpRm9nT0YzNUFxWkRDUUJYLUV0UQ?oc=5",
-   "d": "2026-11-09",
-   "s": "gnews",
-   "x": "DataMEDS Completes First Compounded Peptide Sale grafa.com",
-   "c": "Industry"
-  },
-  {
-   "t": "A pharmacy made its first sale of a compounded peptide. The FDA has not approved these drugs. - Stock Titan",
-   "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHJHcmNaXy02dWNzamo5Ynl3djNwZTl2SktUeUdaVXlkMlYwMDg4UmxQM3FnckVxN0FtX2hvdnROcTZBV0tHZnVaVW5lWEU1LTE3enFGNHZoR2pGc0xqOHE5b2JZSzZORTZyUVBteE0temR1eHVUZ2NsaHhjLWZBbThtNHJkVFNQc3dVMlRjZHNPM3V1bWgwQnJ4NTBTdTF0bjRXQzR6WjN5QnE5Q1lKYXp3U08yZ2JTQlY1Rg?oc=5",
-   "d": "2026-11-09",
-   "s": "gnews",
-   "x": "A pharmacy made its first sale of a compounded peptide. The FDA has not approved these drugs. Stock Titan",
-   "c": "Industry"
-  },
-  {
    "t": "Middletown Police Sergeant Sentenced to Prison Term - Two River Times",
    "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWjRfWDB0ZUNGaXowXzlic051Mzl1TEZxNFZLTVVCdDloTDlVRWtuZzNZV0ExNnZEb2pGc2dRTUVLVWtFb0lTWmx5cEc3VTdoQWc1TmlWbV9KaWtPa1p5YkNscGUwTTExTTI5dURwNUg4Mm5pYmdiaFVYNnR2b21takFWcVo?oc=5",
    "d": "2026-11-09",
@@ -1248,36 +1309,12 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "November 9, 2026: Woman’s cancer returns after taking med spa peptides - Partnership for Safe Medicines",
-   "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45YWswR3RyMUM2MnVicU9hTzktUVVPUmJnWXpGYko3UkpxRUFIeUxQQ0ZhQlBfSzJpaFhpQzd0QkM5T2FuRHhEWFhDbTBkM1dGYkZWeURKMlBoR25BQTBMam9pRmNuQXZId2c?oc=5",
-   "d": "2026-11-09",
-   "s": "gnews",
-   "x": "November 9, 2026: Woman’s cancer returns after taking med spa peptides Partnership for Safe Medicines",
-   "c": "Industry"
-  },
-  {
    "t": "One federal policy, many potential state responses - Alliance for Pharmacy Compounding",
    "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWZm55Yk1IXzd2YWhmMk43bkpEQ2ZRX3JVR1ZYaFo3VnVrZGJCbklnSV9SQ0J2anh5c0FsWkphQXE1bHBlVHVYTUFGRUxoeDRFYXA4WUhZbFliWkRqUEExdF80T0s3MGpSMjhKa2ZsNi0zaHgyVUlGUmdfb9IBiwFBVV95cUxNODRPT1o1Yk1fMWdUZlM1ZjV0SEt3eGQyMEZvQjlyaVg2TGpaWGV0VjZFOHgyWUMyaVpLcGFQb2hEeEgyLTJLN19fTXhkS05uUEtuRWUzWUdrTFdoc2FvejJvMERnclRPXzU2eEVEbWhmWGg2T1VXWUlmYXdBc04zSHpiSmxiQzFBYWRn?oc=5",
    "d": "2026-11-09",
    "s": "gnews-state",
    "x": "One federal policy, many potential state responses Alliance for Pharmacy Compounding",
    "c": "Regulation"
-  },
-  {
-   "t": "DataMEDS AI Announces Corexa Pharmacy's First Commercial Sale of Compounded Peptides Under FDA Enforcement Discretion Policy - Reno Gazette Journal",
-   "l": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYU1XMXJxLWd0bXV6SmZFZk5jREhDODhZb3VzLWdzT3ZRcG1oUzlnWU9XYkRzWU9USTQ1OWRrejlvaWtYd1Nmb1ZUZkFDWC0xOWR0YXN3Qk52RmpiR0UzWWlqUzRRYmluSGZ4VnRud1FQSDVXQlFYdkVZV0doZ2ExRG9PbGFuMThzSEFEOF9MVkFJdTVnbEdRekozczJFZXB6T1Ria3Z3di1TTzBtRnJkdEt1U3poVGx3RkxFY3lXcUZMNlJJRXJob3NPRE9MenlJYmlZdWRwR2FaT2RuSnJKbWdONElYb1UzWkJPRDdPOE41ejc2OFdWdlV4dlZ1cTVj?oc=5",
-   "d": "2026-11-09",
-   "s": "gnews",
-   "x": "DataMEDS AI Announces Corexa Pharmacy's First Commercial Sale of Compounded Peptides Under FDA Enforcement Discretion Policy Reno Gazette Journal",
-   "c": "Industry"
-  },
-  {
-   "t": "DataMEDS AI Announces Corexa Pharmacy's First Commercial Sale of Compounded Peptides Under FDA Enforcement Discretion Policy - Columbia Daily Tribune",
-   "l": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSGtOZ0o2M1M5dmtld3UwVXA1LU5aRTFFUFp4bGdvYVAtZTBVZG9DckRJSUNRSTk0bUNrTEZFOHJtRW1IY203Tk9uNTd4Znc4bFZfU2ctZ3Mwd2E0M3RHU24ySUkyMzVpQzRTMW5XbkNodmhOeE5ITS1WU0VXMXJlX19GdENucmlsTUk5THBKQW8zVnhaQUw3dEZlQnJ1eVBOaDhteWF6dFRlX3FSODd0Y2QxZjVLZzB2NGc2YWJuQ1F2QTFHMm0wUDFaRmE2T0hNalFObThjTjBnV0dvTGx2dmw0TEpCOGJwWUcxT1VGOVEtZVNzWkxRdDNKRnllV0ozejdPSmxSTEx2Q2ZiVjVUdQ?oc=5",
-   "d": "2026-11-09",
-   "s": "gnews",
-   "x": "DataMEDS AI Announces Corexa Pharmacy's First Commercial Sale of Compounded Peptides Under FDA Enforcement Discretion Policy Columbia Daily Tribune",
-   "c": "Industry"
   },
   {
    "t": "Diuretics and Masking Agents: What Athletes Need to Know",
@@ -1336,14 +1373,6 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "TikTok Calls RAD 140 “Steroids for Your Brain and Biceps.” But There’s Zero Human Data, So If You Take It, You’re the Lab Rat - BoxLife Magazine",
-   "l": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sVEU5RHJsQV9QVlBxRDZlbEtCcmZHMTQwa2JtamhHNEpjeFRQZGR0NWxVT1ZPT2ZmRjRNRldxUzdlbWJud0hhN1hQUjRqUHlQaWhhcU1lam5QOUUzY19tT1dvTENFbnZjekhzbS05STZicG5Mamdodw?oc=5",
-   "d": "2026-10-31",
-   "s": "gnews-anab",
-   "x": "TikTok Calls RAD 140 “Steroids for Your Brain and Biceps.” But There’s Zero Human Data, So If You Take It, You’re the Lab Rat BoxLife Magazine",
-   "c": "Safety"
-  },
-  {
    "t": "Richard Norton's Doctor Cautioned as Coroner Urges Peptide Review in Australia - Around Prague",
    "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW5PdURPQUEyMDAzYnVXRXJOOGNweFNKazkyYkZyN2NLbjVWN0ROYUQ0WVd0WG1na0xxN1Y4Ym53cGkyUFA4X2pMYkxKTmxrUGUwWjRJMkwwNUF3cUk1T0FBYnUyWjBZOXpXS0lkcUJ4aVljZjRfZkF5T2JXUlBraGZTYXlad3F3V1ExT2lfRFh6ZFhoMHN5MTlvR0VodjNzNEk4ZDAzWnc3a1dCbkJfaEdCd0EtREU?oc=5",
    "d": "2026-10-31",
@@ -1376,14 +1405,6 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "Ex-Englishtown councilman and son indicted in money laundering scheme - Asbury Park Press",
-   "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUVOMktRMExHSUdwSEZGelRRTGZadlEwQ1QzU05maTV1Zm9IeGx2Mm9YUU9zWU1zazBsQXQ0NmUyUlRjSGRmR0VRakNNRUZfNkhoak1reDlTRWNpMFRaMnJXWWZzbnpFY3NOeENsUVg1TmV4ZWFCcjJsUmY3STZraUdpbTA4M0lwX1d1d1pwVGtXTUM5ZHAxQy1wdTB2OXBoazJyTTJjZ1FfZmFUOGlqRXFIdE1QQVBSd1JvVTdUZnBvQlNWTU9z?oc=5",
-   "d": "2026-10-30",
-   "s": "gnews-anab",
-   "x": "Ex-Englishtown councilman and son indicted in money laundering scheme Asbury Park Press",
-   "c": "Safety"
-  },
-  {
    "t": "Coroner calls for review of unapproved peptides following Australian man’s death - New Zealand Doctor",
    "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVhUaU9QLThQWG1BVnQ3UWRBUWhBZmR1S1NRRlgxU3FWbEpSQ1VDdEpxNWMzaXlld09BcFAwRnJYNlotalpEa1QxbExFMm5TWW9NZ2lCYTlGcmxObEJvSVdVN2lPQW12X1BSalEtT3B4QVM1QVhzUTc2Q1FtaGJ3U0Y2dVZDV1pDY0prMWdobWNRZ0ZBdlY1X2x4ZnV0M3Y2TUlRR3NzOE13TWRveDM5ZW1R?oc=5",
    "d": "2026-10-30",
@@ -1406,30 +1427,6 @@ window.FEED={
    "s": "gnews-state",
    "x": "Coroner links death to unapproved peptides in Aust. first The Daily Aus",
    "c": "Regulation"
-  },
-  {
-   "t": "Actor dies suddenly after injecting peptides — despite doctor’s approval - New York Post",
-   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVdsLW5OUEVkUFBwc2dCM21USDVycVE1ZWFqTlp3ZGdPa0NFM2kwdGNsWTBKWDhjaGRGWHZjSm1lUk5vT1kzQ1dpUG1vS0VxSGZsZXFuZjBuUVFUMTl2QXNwMnVwd2t2M1pkcGloNmE3VzV2WW14UEJWdEM1ZFVkbGdOdXg4YTN0MkhPcTFFMDI1SExxT2c?oc=5",
-   "d": "2026-10-29",
-   "s": "gnews-state",
-   "x": "Actor dies suddenly after injecting peptides — despite doctor’s approval New York Post",
-   "c": "Regulation"
-  },
-  {
-   "t": "Recon: FDA approves Stada’s Lucentis biosimilar; Lilly says ‘triple-G’ candidate bests Ozempic in diabetes - RAPS",
-   "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDlfZEhYbnA4ZFQwUjBzUmF5ZHlEYnZlaUIxcjlDNTRsS0I4WWRRZVVwdW9zTnBEbDVTOWNYSld6ODVRZlpaaUZqXzkwRkh5ckt5RVFETWlxcXBjcy0xQzczNVIyODJvVGZ1T3YxZ3JldmhEWExpbzFKR3JzVENUaTN1NGNHWWVzV0xQcEJ5eV9uUjBqNG5hdlN2SXc3T0xvSkI4ZEdGRUtjUHJIRFo5d2VxQnY0Nmkyc0Q0aHVIaWE3RWNOQlJrX0FaX01MV2ZJMXZv?oc=5",
-   "d": "2026-10-29",
-   "s": "gnews-state",
-   "x": "Recon: FDA approves Stada’s Lucentis biosimilar; Lilly says ‘triple-G’ candidate bests Ozempic in diabetes RAPS",
-   "c": "Regulation"
-  },
-  {
-   "t": "Can SARMs Cause Erectile Dysfunction? - View ZfUOg2OeM - Tuniscope",
-   "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc0gwRHFDT284aXBUZFBrTEtNUEVDTjFKcTIzSXZZbW50bnVubnFyc0FGOUtJUzhHVVBlMnlKa2ktYXFhY2I2cEliS2p4SWVvSTYyVWlVTTNPOHhkRDR0YjZoVXhxR1BBRGR2dkVQR1Bxek1LeXVubjBmejk4RUJnSS1rZTRKRlFWX2lkZFotTEhwSHdvN2tlTzlybVc5TUhubXc3bjdPM3VZbGgxNWpLdTg3c2FQek52VVpCWGFwdEd6VmVjWUtMYkJ1MU5ZOXl1RXFvRnd0ZThxQQ?oc=5",
-   "d": "2026-10-27",
-   "s": "gnews-anab",
-   "x": "Can SARMs Cause Erectile Dysfunction? - View ZfUOg2OeM Tuniscope",
-   "c": "Safety"
   },
   {
    "t": "Barry Backiewicz, D.D.S.; Decision and Order",
