@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-11T15:20Z",
+ "generated": "2026-12-12T09:43Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,10 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-11T15:20Z",
-   "ok": true,
-   "new": 113,
-   "seen": 153,
+   "checked": "2026-12-12T09:43Z",
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-11T15:20Z"
   },
   {
@@ -19,12 +20,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-11T15:20Z",
-   "ok": false,
-   "error": "The read operation timed out",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-10T23:01Z"
+   "checked": "2026-12-12T09:43Z",
+   "ok": true,
+   "new": 23,
+   "seen": 45,
+   "lastOk": "2026-12-12T09:43Z"
   },
   {
    "id": "stat",
@@ -32,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-11T15:20Z",
+   "checked": "2026-12-12T09:43Z",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "seen": 1,
-   "lastOk": "2026-12-11T15:20Z"
+   "lastOk": "2026-12-12T09:43Z"
   },
   {
    "id": "bpd",
@@ -44,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-11T15:20Z",
+   "checked": "2026-12-12T09:43Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-11T15:20Z"
+   "lastOk": "2026-12-12T09:43Z"
   },
   {
    "id": "gnews-gh",
@@ -56,10 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-11T15:20Z",
-   "ok": true,
-   "new": 1,
-   "seen": 7,
+   "checked": "2026-12-12T09:43Z",
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-11T15:20Z"
   }
  ],
@@ -134,6 +135,14 @@ window.FEED_ART={
    "d": "2026-12-11",
    "s": "gnews-a",
    "x": "Clovis wellness business touts peptides as Action News investigation raises safety concerns ABC30 Fresno",
+   "c": "Industry"
+  },
+  {
+   "t": "STAT+: NIH to study Ozempic as long Covid treatment",
+   "l": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+   "d": "2026-12-11",
+   "s": "stat",
+   "x": "NIH will study Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid.",
    "c": "Industry"
   },
   {
@@ -215,6 +224,14 @@ window.FEED_ART={
    "s": "gnews-gh",
    "x": "Human Error, Contaminated Treatments: The Dangers of Wellness Clinics The New York Times",
    "c": "Industry"
+  },
+  {
+   "t": "Emerging Incretin Receptor Polyagonists for the Management of Metabolic Dysfunction-Associated Steatotic Liver Disease.",
+   "l": "https://doi.org/10.1111/dom.71613",
+   "d": "2026-12-10",
+   "s": "epmc",
+   "x": "Diabetes Obes Metab · Polyzos SA, Kountouras J.",
+   "c": "Research"
   },
   {
    "t": "Wellness Peptides: Feds, pharma firms seek to crack down on unapproved injectables - NewsBreak: Local News & Alerts",
@@ -521,7 +538,7 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "Ischemic Postconditioning Attenuates Myocardial Ischemia/Reperfusion Injury and Alters Ferroptosis- and Mitochondrial Quality Control-Associated Markers in Rats.",
+   "t": "Ischemic postconditioning attenuates myocardial ischemia/reperfusion injury and alters ferroptosis- and mitochondrial quality control-associated markers in rats.",
    "l": "https://doi.org/10.1016/j.biocel.2026.107090",
    "d": "2026-12-05",
    "s": "epmc",
@@ -1111,14 +1128,6 @@ window.FEED_ART={
    "s": "bpd",
    "x": "For $550 million up front, Argenx will take control of Unnatural Products’ “macrocyclic peptide” technology and direct it to develop oral, durable medicines for serious immune-mediated diseases.",
    "c": "Industry"
-  },
-  {
-   "t": "Patients Use Google to Ask Questions About the Structure, Function, and Risks of Peptide Use in Orthopaedic Surgery.",
-   "l": "https://doi.org/10.1002/ars2.70084",
-   "d": "2026-11-09",
-   "s": "epmc",
-   "x": "Arthrosc Sports Med Rehabil · Obana KK, Weiss DL, Chen JY, Levine SB, Chen AZ, Luzzi AJ, Trofa DP.",
-   "c": "Research"
   },
   {
    "t": "STAT+: Pharmalittle: We’re reading about a new policy for compounding peptides, a PBM disclosure rule, and more",
