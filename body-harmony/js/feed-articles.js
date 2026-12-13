@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-13T04:38Z",
+ "generated": "2026-12-13T21:53Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
-   "new": 109,
-   "seen": 148,
-   "lastOk": "2026-12-13T04:38Z"
+   "new": 99,
+   "seen": 137,
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
-   "new": 22,
+   "new": 23,
    "seen": 45,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "gnews-gh",
@@ -55,28 +55,28 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
-   "new": 2,
-   "seen": 9,
-   "lastOk": "2026-12-13T04:38Z"
+   "new": 0,
+   "seen": 8,
+   "lastOk": "2026-12-13T21:53Z"
   }
  ],
  "items": [
+  {
+   "t": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma",
+   "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkF4eFdqbHlkM1lpVWlpWjBvOVllLTktdFgtYTl6b3R2U0wtaUJLS05CY0wwZEVpMDgtTjM1NXg0SXAzUFFHS1lqaF9aV3ZJTm13?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews-a",
+   "x": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians FirstWord Pharma",
+   "c": "Industry"
+  },
   {
    "t": "Peptides: Injecting Hope or Harm? - Central Oregon Daily",
    "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWEY5d3FPY2R6VWUyRjYwbm1EZGRLUjcyTzhpUWtrNlV4a2dVMDlsZUVnWEZhOE5tR1RMQ0pTaVdpeXN1NE9TV2UwN0VsTDlZM3BlaUdPWnJPa3BoWHBxV3R1NGs5cEE3YUlaUUY4U3V1N2NLZ25TMTRFQXV6aTZuVnZKWWQ4cEZKMlpCNzI4aWpRSFZoY2xFOGlNSXJHUDB4NVBDN1BTOGJaemFTZUlGVmFJVHFHMXI4eFVRZEtOdENBVEx0SXJGVm1wSFk?oc=5",
    "d": "2026-12-12",
    "s": "gnews-a",
    "x": "Peptides: Injecting Hope or Harm? Central Oregon Daily",
-   "c": "Industry"
-  },
-  {
-   "t": "PROJECT: BLACK MARKET GLP-1 MEDICATIONS - SUSPECT ARRESTED - Mike Bolhuis Specialised Security Services",
-   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzlxU2NQQlFyUWdtOHo4YVd4SFF0Zk4zM3p5VVdLRjRqU0FfY3ZRLWJoU0lSbjRvdGFpMUFzS2UwR2tBaV9aQTBPR3RmXzNITXBZM2k2LUtXS1BZRktRZWxMYXJYc2VjZ2VfR2pCLV9RVHg1cDBDa2lPcDRFYzRtSWJPbVZLMjFTb2thdG9zX0ZjS0tL?oc=5",
-   "d": "2026-12-12",
-   "s": "gnews-a",
-   "x": "PROJECT: BLACK MARKET GLP-1 MEDICATIONS - SUSPECT ARRESTED Mike Bolhuis Specialised Security Services",
    "c": "Industry"
   },
   {
@@ -93,6 +93,30 @@ window.FEED_ART={
    "d": "2026-12-12",
    "s": "gnews-gh",
    "x": "Rooted Stem Longevity Clinic’s approach to optimal health focuses on personalized, comprehensive care San Diego Union-Tribune",
+   "c": "Industry"
+  },
+  {
+   "t": "The promise—and potential perils—of peptides - Medical Xpress",
+   "l": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YTjBpYkxFc3lvOUFkeGtfcVhwemNRTXh5X0xhZ2xTbW1ZdHo0Q1FaaUhkdm81bU5LaGZndjRJenJJLWFvWVZCWjRHQklVRjlqaWZRT3hJUEM4Y05qdFRTQzlNY2tkNGdFVGdFbDNUODFaaFhsVVNyUw?oc=5",
+   "d": "2026-12-12",
+   "s": "gnews-a",
+   "x": "The promise—and potential perils—of peptides Medical Xpress",
+   "c": "Industry"
+  },
+  {
+   "t": "Biased Agonism and Receptor Trafficking in Incretin-Based Therapeutics: From Molecular Mechanisms to Clinical Translation.",
+   "l": "https://doi.org/10.1016/j.diabet.2026.101817",
+   "d": "2026-12-12",
+   "s": "epmc",
+   "x": "Diabetes Metab · Wen S, Xu Z, Dong M, Chen L, Xu C, Yuan Y, Li Y, Ren Y, Zhou L, Li J.",
+   "c": "Research"
+  },
+  {
+   "t": "PROJECT: BLACK MARKET GLP-1 MEDICATIONS - SUSPECT ARRESTED - Mike Bolhuis Specialised Security Services",
+   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzlxU2NQQlFyUWdtOHo4YVd4SFF0Zk4zM3p5VVdLRjRqU0FfY3ZRLWJoU0lSbjRvdGFpMUFzS2UwR2tBaV9aQTBPR3RmXzNITXBZM2k2LUtXS1BZRktRZWxMYXJYc2VjZ2VfR2pCLV9RVHg1cDBDa2lPcDRFYzRtSWJPbVZLMjFTb2thdG9zX0ZjS0tL?oc=5",
+   "d": "2026-12-11",
+   "s": "gnews-a",
+   "x": "PROJECT: BLACK MARKET GLP-1 MEDICATIONS - SUSPECT ARRESTED Mike Bolhuis Specialised Security Services",
    "c": "Industry"
   },
   {
@@ -248,6 +272,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-11",
+   "s": "gnews-gh",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
+  },
+  {
    "t": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
    "l": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
    "d": "2026-12-10",
@@ -336,6 +368,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Injecting hope or harm? Investigation dives into largely unregulated gray market of peptides - 6abc Philadelphia",
+   "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QdDlHQ000S2pxMl91ajZCNXpSREl5NVVBSFFHUm9fSlNzRjdONDZsbXoyS3lCQWpJYkNkN2JvUmdYdmVSVERfS2Y5YXY?oc=5",
+   "d": "2026-12-10",
+   "s": "gnews-a",
+   "x": "Injecting hope or harm? Investigation dives into largely unregulated gray market of peptides 6abc Philadelphia",
+   "c": "Industry"
+  },
+  {
    "t": "Wellness Peptides: Feds, pharma firms seek to crack down on unapproved injectables - NewsBreak: Local News & Alerts",
    "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY1lLOTBYaUlRLTJzblVlZ1pwSmZWdllpYnlZU25qOGxiLWVQS1ZNczE4ajRsb0xOQVBvN0xuSl9ub3VWQ1ZOUVlUZy1td3ZfSXVYaGE5UmRjVDNidlJZRDN6V0VhRTZ1SnZKSHdfUkhTN0E1TzdpRlRiTDhmWVRXZnhPcWUzX09BRmZhZDVKQjh4X05WSk5mOHhGNUZaYVhOWXFsWm5HanNYaEw5ODhMYm92MnlNU0N4NnZSMlZBOVdQQzhuYVRZR3V5ZW1NZ0ZfZ1E?oc=5",
    "d": "2026-12-09",
@@ -408,36 +448,12 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Investigation finds safety concerns with unapproved peptides - ABC7 New York",
-   "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3dCZjhPWFdxdV82b0lpS1o5NXFNZUk3QVRDV3VydHg2cFQ2NzVvT2U2YjVWU0NZR1JtYkdmMXJJLUFiVGdEcVBhU2ItdVQxMFdDamFRVFJiS3JUT0tfVGJuczkwY2NQRWd1NUFfdlVBWVo5cXNrYnBGUVp2djQyVGFNcE5qOXIweDFHVi1aeTAzeFHSAZgBQVVfeXFMTklsSjV6MW9Zb2w1eVV5Nm41NzJDMGltMGtzcUtTLWxWaWw0Z1ZBRmN3b1VaWDJMZUpRR19JN21WZVpWVTBoYUdIVXE4RlotUzBNWVF1dVVlZmZMSkVkSjgzc1kwWElQbS1ubHBRLUtvVDJvbHhvbk9yNXEwY1dRZzJ5QU1vOHJWT3pYcnhQVDducm1jbUFabXQ?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "Investigation finds safety concerns with unapproved peptides ABC7 New York",
-   "c": "Industry"
-  },
-  {
    "t": "Signaling pathways and therapeutic advances in obesity and metabolic syndrome.",
    "l": "https://doi.org/10.1038/s41392-026-03114-4",
    "d": "2026-12-09",
    "s": "epmc",
    "x": "Signal Transduct Target Ther · Xu Y, Li R, Wang X, Chen M, Xiong J, Cheng G.",
    "c": "Research"
-  },
-  {
-   "t": "13 Investigates sends injectable peptides sold online for testing - ABC13 Houston",
-   "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNW80NkRDTlpnaDEwX0l5Tmd6YnZCRUh0TmJkeG5ESU9NZElsdWNlT1JpNFVmQWZqTGRSZEhBOUszcUVhdGhwSUxMdkZRZGJOYzNBd3Q5WFlwMXZ1Rl9OV2c3TlRUNEVYVjF5cGpOdjhWaXlneG1RRXpTSHJIMHZCbVJOMkF3dmpfdzB0QVI2eGtqZ3cwRXVWQlJuNA?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "13 Investigates sends injectable peptides sold online for testing ABC13 Houston",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptides Collective Highlights Batch-Verified KPV Peptide for Laboratory Research - openPR.com",
-   "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVTZnTXhTNGxDaE1ydjB6WDNlVkZKTld2M01Lb043bGFKUnVBdzhUTzNCLUR5QXZrc0hsNTZIUUNHM093eXItM0g2SVFKcDh2alc1Q05ET05DbU9NNlFvSHRsNXd3aU0yYkJlcXp3TTl2WG9LeXFMQ2FZcjg1eVFuUm5tUGNteS1RN00zU2NQRFN6Rl90LWR2UQ?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "Peptides Collective Highlights Batch-Verified KPV Peptide for Laboratory Research openPR.com",
-   "c": "Industry"
   },
   {
    "t": "Efficacy and safety of retatrutide in adults with overweight, obesity, or type 2 diabetes: a systematic review and meta-analysis of randomized controlled trials.",
@@ -536,6 +552,14 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "Brazilian Guideline for Heart Failure - 2026.",
+   "l": "https://doi.org/10.36660/abc.20260830",
+   "d": "2026-12-07",
+   "s": "epmc",
+   "x": "Arq Bras Cardiol · Simões MV, Moura LZ, Alves SMM, Mourilhe-Rocha R, Danzmann LC, Figueiredo Neto JA, Marcondes-Braga FG, Oliveira Junior MT, Albuquerque DC, Freitas AF, Ferraz AS, Sales ALF, Zimerman A, Barretto ACP, Lira CNL, Polanczyk CA, Montenegro CEL, Santos CCD, Valerio…",
+   "c": "Research"
+  },
+  {
    "t": "Longevity Clinics Are Booming. Here’s What Comes Nex - Trend Hunter",
    "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2ZNRkNhWVNwenY2U2dWQ3ZCWnZocHpzdEw0aDNnUlRwaGhJZkh3Z0xLUGc3ZDNzTHlLUUFYMUgtbWlTazRRUUthTXNNU2dFcExVRnhnNGZkNGxyQmxqVWpCYnJhd1AyM2JqMHdHVWpjX09oSFF4NWt2a2QtOENPVUgzNzJpTGFyYm11STBUMndQcHVMemh6Z2JQMDR5enk1Umc0clMwVlRiRld5WlRmcVd6azFYSF9SdG5pQld2dk43b2c?oc=5",
    "d": "2026-12-05",
@@ -624,6 +648,14 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "Advances in Key Mechanisms and Targeted Therapies for Metabolic Dysfunction-Associated Steatotic Liver Disease.",
+   "l": "https://doi.org/10.3390/biology15232256",
+   "d": "2026-12-03",
+   "s": "epmc",
+   "x": "Biology (Basel) · Zhang Q, Yang MQ, Shen KC, Lu X, Chen F, Wang MJ.",
+   "c": "Research"
+  },
+  {
    "t": "Are peptide therapies worth the hype? St. Louis doctors weigh in - St. Louis Magazine",
    "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aWXIyTFUwVmo5SXRwQVR6RW9jWmxsd1E1WjlNVk5lM0YzZ0dYdlhuZlFWYUxRcWpuclZDU3F5UnlJbVNKUGQyd0tsdlhJZV93?oc=5",
    "d": "2026-12-02",
@@ -653,6 +685,14 @@ window.FEED_ART={
    "d": "2026-12-02",
    "s": "epmc",
    "x": "Neuron · Wang R, Barone C, Cooke S, Hu D, Wang E, Wang Q, Xu R, Sun X, Ferreira R, Li Q, Miranda H, Surewicz W, Barmada S, Pieper A, Qi X.",
+   "c": "Research"
+  },
+  {
+   "t": "TDP43 dysfunction and mitochondrial ATAD3A loss form a neurodegenerative feedback loop in amyotrophic lateral sclerosis.",
+   "l": "https://doi.org/10.1016/j.neuron.2026.11.002",
+   "d": "2026-12-02",
+   "s": "epmc",
+   "x": "Neuron · Wang R, Barone C, Cooke S, Hu D, Wang EJ, Wang Q, Xu R, Sun X, Ferreira RS, Li Q, Miranda HC, Surewicz WK, Barmada SJ, Pieper AA, Qi X.",
    "c": "Research"
   },
   {
@@ -765,6 +805,14 @@ window.FEED_ART={
    "d": "2026-12-01",
    "s": "epmc",
    "x": "Molecules · Büttiker P, Boukherissa A, Stefano G, Anders M, Raboch J, Weissenberger S.",
+   "c": "Research"
+  },
+  {
+   "t": "Computational Prediction of a Putative UL144-MOTS-c Interface: A Comparative Structural Modeling Study with Human TNFRSF14.",
+   "l": "https://doi.org/10.3390/molecules31234391",
+   "d": "2026-12-01",
+   "s": "epmc",
+   "x": "Molecules · Büttiker P, Boukherissa A, Stefano GB, Anders M, Raboch J, Weissenberger S.",
    "c": "Research"
   },
   {
@@ -992,14 +1040,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Are peptides legal now? What the new HHS policy really means - Rio Grande Guardian",
-   "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVNtbklVWUpfMXpKQUJBbk5RUExHMW1qaGljeFQ1NVpQZnBkNmxqOGF2NDNIMXlTY25Jbjl0YWFuSmxZTnM4TmFpTmFZSnVXVl8yREI0LTBmbUFPSXlqTGw4RGxISnhZQmJCM1hnSXdqc3ZHSHloRDhadmdHdHhmZzFfVVdBSzZScGRwVURPaFJxdTR4LXpFcGg3Q1lpeUE0WllXYTVJejBiODNIQm9rcmR6dnpoa2h2YzFn?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews-gh",
-   "x": "Are peptides legal now? What the new HHS policy really means Rio Grande Guardian",
-   "c": "Industry"
-  },
-  {
    "t": "Analytical strategies for distinguishing endogenous and exogenous anabolic androgenic steroids in doping control.",
    "l": "https://doi.org/10.1039/d6ay01634k",
    "d": "2026-11-16",
@@ -1013,22 +1053,6 @@ window.FEED_ART={
    "d": "2026-11-15",
    "s": "epmc",
    "x": "Adv Healthc Mater · Wu Y, Guo J, Qi Q, Liang Z, Wang H, Tao J, Wang R, Wang L.",
-   "c": "Research"
-  },
-  {
-   "t": "Quantitative proteomic approaches to studying redox post-translational modifications in skeletal muscle.",
-   "l": "https://doi.org/10.1113/ep093434",
-   "d": "2026-11-14",
-   "s": "epmc",
-   "x": "Exp Physiol · Broome SC, Reisman EG, Jackson MJ, Hawley JA.",
-   "c": "Research"
-  },
-  {
-   "t": "Telomeres, Aging and Neurodegenerative Diseases: Molecular Mechanisms, Clinical Evidence and Therapeutic Perspectives.",
-   "l": "https://doi.org/10.3390/ijms272210228",
-   "d": "2026-11-14",
-   "s": "epmc",
-   "x": "Int J Mol Sci · Grasso M, Mascali C, L'Episcopo F.",
    "c": "Research"
   },
   {
@@ -1048,14 +1072,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Diclofenac in Urine Samples Deactivates the GC/C/IRMS Reactor and Compromises the Determination of δ<sup>13</sup>C Values of Steroids.",
-   "l": "https://doi.org/10.1002/dta.70179",
-   "d": "2026-11-13",
-   "s": "epmc",
-   "x": "Drug Test Anal · Mengmeng Y, Chao W, Kuan Y, Tianshuo Z, Congcong M, Zhanliang W.",
-   "c": "Research"
-  },
-  {
    "t": "Blackstone bets $1.5B on Pfizer’s obesity drug",
    "l": "https://www.biopharmadive.com/news/blackstone-pfizer-berobenatide-deal/874483/",
    "d": "2026-11-12",
@@ -1070,22 +1086,6 @@ window.FEED_ART={
    "s": "bpd",
    "x": "The deal gives AstraZeneca a simpler way to make conjugate vaccines. Elsewhere, a psychedelic depression drug was submitted to the FDA and an autoimmune disease-focused biotech’s shares collapsed.",
    "c": "Industry"
-  },
-  {
-   "t": "Detecting GHRH Analogue Tesamorelin and Its Metabolites in Post-Administration Human Urine and Serum Using LC-HRMS/MS.",
-   "l": "https://doi.org/10.1002/dta.70189",
-   "d": "2026-11-11",
-   "s": "epmc",
-   "x": "Drug Test Anal · Colpaert T, Miller G, Goodrum J, Nair V, Crouch A, Van Eenoo P, Deventer K.",
-   "c": "Research"
-  },
-  {
-   "t": "Exploiting the transient matrix effect for improved GC-MS analysis of drugs in human plasma.",
-   "l": "https://doi.org/10.1007/s11419-026-00790-3",
-   "d": "2026-11-11",
-   "s": "epmc",
-   "x": "Forensic Toxicol · Dybowski MP, Siwek KJ.",
-   "c": "Research"
   },
   {
    "t": "STAT+: GLP-1s are given an FDA warning for rare eye condition risk",

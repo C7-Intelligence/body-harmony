@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-13T04:38Z",
+ "generated": "2026-12-13T21:53Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 3,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 15,
    "seen": 48,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 169,
-   "seen": 192,
-   "lastOk": "2026-12-13T04:38Z"
+   "seen": 193,
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 4,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   },
   {
    "id": "gnews-anab",
@@ -188,14 +188,30 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T04:38Z",
+   "checked": "2026-12-13T21:53Z",
    "ok": true,
-   "new": 1,
+   "new": 2,
    "seen": 10,
-   "lastOk": "2026-12-13T04:38Z"
+   "lastOk": "2026-12-13T21:53Z"
   }
  ],
  "items": [
+  {
+   "t": "Two arrested for illegal sale of steroids and anabolic tablets in Hyderabad - Telangana Today",
+   "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tdlJOOUtkMEhWVHM2TjZpc0luX2VlRkdtb3R0M0kxdm1LNlFZMXpNU3o4Slp4ZDgxeXNjeE1qZkVDbEpHcnczVHc2V1VubG9DMzNwNTdqMzV5TU1fc01JQkplREswYUE?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews-anab",
+   "x": "Two arrested for illegal sale of steroids and anabolic tablets in Hyderabad Telangana Today",
+   "c": "Safety"
+  },
+  {
+   "t": "Hyderabad police seize 259 bodybuilding injections, arrest two in Mangalhat - Hyderabad Mail",
+   "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcmdRZXVIcGRIYU12dG16SEI3UENadk0tMlNlUWpPdlRPX2FUWUlJdHljMWF2aDNYRllNbkw1SV83UVpRUDA3bmVSLW9sODBXZ3VsNHkzMjFVcDNGZDBXNVkyMTNuempMaV9nNmJVUmgyX255cEZEXzh0b1VGMEc4VHN4SkU4NlE?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews-anab",
+   "x": "Hyderabad police seize 259 bodybuilding injections, arrest two in Mangalhat Hyderabad Mail",
+   "c": "Safety"
+  },
   {
    "t": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know - Medical Economics",
    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXVMS3RCUUhJZmNkODJvTEtWV05GTlVyX2lYeGRZcTYzQ1g3OTFHcXhOYUh2UHUtSzV4LXJZWDg3cFRkQkdOcURTTFRGNlJXWFZsZzlFWjZsSzdFTG9HaVRaUGo1Q2JwS1NzLW5BTE9kMVFtWEZPd0xUaFlMOFprZGhmdjNsWmJpM3c?oc=5",
@@ -227,6 +243,14 @@ window.FEED={
    "s": "fda-drugs",
    "x": "FDA Approves New Oral GLP-1 Treatment for Type 2 Diabetes Mellitus",
    "c": "Regulation"
+  },
+  {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-11",
+   "s": "gnews",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
   },
   {
    "t": "Isaac Corney, M.D.; Decision And Order",
@@ -744,9 +768,9 @@ window.FEED={
    "t": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s - MedShadow Foundation",
    "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdXN2VHNpX0Q4ZmNGT2RNb0UtSWowd2pFck1icUZuMUFQVl94c010TmFlR3UxZ1ppdDRtemhaaVd4emFuNEVFRU9SaGlKSk9SYlB6aVFXLTB2dWJXakRiU2VzQ1BGQ0FnOXlYNlA1THpTN3FlMjQwb1pnM1JrTkwwT2RGU3ZINjByd1h5YW1yZGVkdE5Cdi1CWWFER1FYQkZwRzRyWjN6azNOaU1BQ3NXNmYyaU05RGtZdVRwaFpwbHdPb00?oc=5",
    "d": "2026-11-25",
-   "s": "gnews",
+   "s": "gnews-state",
    "x": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s MedShadow Foundation",
-   "c": "Industry"
+   "c": "Regulation"
   },
   {
    "t": "Pharmacies Inundated by Peptide Requests - Drug Topics",
@@ -1301,14 +1325,6 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "Arms Trends in Ukraine: 02 November - 08 November, 2026 - Ukraine's Arms Monitor",
-   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GMlBFdldZQXdDaDJJR1FkNXYxU0NydFAwU1MzWmN6a0lzVURFaWNVUE5pc3ZWSzBxMDB0RTdTbjhNVUpGSU9oeVMyLVB1LW9LWUxPbmVYbG9kRjJFT1k1T0dQa2t3ZlpvTldiazQ0X1hpM2pVRWJITUJRdWdDRkU?oc=5",
-   "d": "2026-11-09",
-   "s": "gnews-anab",
-   "x": "Arms Trends in Ukraine: 02 November - 08 November, 2026 Ukraine's Arms Monitor",
-   "c": "Safety"
-  },
-  {
    "t": "One federal policy, many potential state responses - Alliance for Pharmacy Compounding",
    "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWZm55Yk1IXzd2YWhmMk43bkpEQ2ZRX3JVR1ZYaFo3VnVrZGJCbklnSV9SQ0J2anh5c0FsWkphQXE1bHBlVHVYTUFGRUxoeDRFYXA4WUhZbFliWkRqUEExdF80T0s3MGpSMjhKa2ZsNi0zaHgyVUlGUmdfb9IBiwFBVV95cUxNODRPT1o1Yk1fMWdUZlM1ZjV0SEt3eGQyMEZvQjlyaVg2TGpaWGV0VjZFOHgyWUMyaVpLcGFQb2hEeEgyLTJLN19fTXhkS05uUEtuRWUzWUdrTFdoc2FvejJvMERnclRPXzU2eEVEbWhmWGg2T1VXWUlmYXdBc04zSHpiSmxiQzFBYWRn?oc=5",
    "d": "2026-11-09",
@@ -1322,14 +1338,6 @@ window.FEED={
    "d": "2026-11-06",
    "s": "usada",
    "x": "Under the World Anti-Doping Agency (WADA) Prohibited List, there is a category of prohibited substances called Diuretics and Masking Agents, which are prohibited at all times.… The post Diuretics and Masking Agents: What Athletes Need to Know appeared first on U.S. Anti-Doping…",
-   "c": "Safety"
-  },
-  {
-   "t": "‘Serious threat to health’: Polish police seize steroids in raids on illegal doping ring - TVP World",
-   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlluVVBCRnRUaE1YX3lwS1hwVWRUV3kwRjlaUUhHYUlxOG1nTndTRV8zMFJNLXVRazFGOEdfVmFxUDFKZXhxdmdJSk9qM3hPODF5dGxJSjRSUHAzZ1RzamhZdkxnT0dCdjFzSnFDNkQzT0ZsMTdCVjVqc21oclBELUFXc3BBQzY5d1JuSGVVSVhwc0NI?oc=5",
-   "d": "2026-11-05",
-   "s": "gnews-anab",
-   "x": "‘Serious threat to health’: Polish police seize steroids in raids on illegal doping ring TVP World",
    "c": "Safety"
   },
   {
