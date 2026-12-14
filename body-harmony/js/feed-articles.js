@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-13T21:53Z",
+ "generated": "2026-12-14T14:26Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,10 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T21:53Z",
-   "ok": true,
-   "new": 99,
-   "seen": 137,
+   "checked": "2026-12-14T14:26Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-13T21:53Z"
   },
   {
@@ -19,10 +20,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-13T21:53Z",
-   "ok": true,
-   "new": 23,
-   "seen": 45,
+   "checked": "2026-12-14T14:26Z",
+   "ok": false,
+   "error": "The read operation timed out",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-13T21:53Z"
   },
   {
@@ -31,11 +33,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "bpd",
@@ -43,11 +45,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +57,22 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "seen": 8,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   }
  ],
  "items": [
+  {
+   "t": "Could Dissolving Peptide Strips Be an Alternative to Needles? - Trend Hunter",
+   "l": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUUc1Y2xfal9SZ3BGT3c4Y0ZMVWJPVW82VXlyOEFEQmNDU3dsNlNTNXJnWmlOWG5WcUJqN3ZhcHUydXpLR2t5bFF6U2ppMjBwdnQ2SXBKLW00cjJBX19oY2pWYzZrQnRDdzRkLTlLdXB2a2VxUXI5bDNxWVVWQ0ZsbWpsNkxyVzItSTBsdUdtSUQ5c2g5OHVKeUY3NWljN1JnREtaYjhTSExKWmdlakRmRW1adFVJbC1wWUExSTdqQXlKTnBNOTZtNS1QM3hneVE0V0FfcmhNLXNUTWZRLVhrZUhheFRpZkdWTDJSRkplTGliWUVOcWdSZ0hZeG5TSFlZb05VdE5iZ29oV2JmVS1kbjcyMGdpZFg0enFVbzlCOERpOTBUZHlKODBGdGQ0Z2pfZTBTdktzbWI?oc=5",
+   "d": "2026-12-14",
+   "s": "gnews-gh",
+   "x": "Could Dissolving Peptide Strips Be an Alternative to Needles? Trend Hunter",
+   "c": "Industry"
+  },
   {
    "t": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma",
    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkF4eFdqbHlkM1lpVWlpWjBvOVllLTktdFgtYTl6b3R2U0wtaUJLS05CY0wwZEVpMDgtTjM1NXg0SXAzUFFHS1lqaF9aV3ZJTm13?oc=5",
@@ -1029,14 +1039,6 @@ window.FEED_ART={
    "d": "2026-11-16",
    "s": "stat",
    "x": "During July and August 2025, approximately 1 in 10 U.S. adults reported taking a GLP-1 medication during the previous year",
-   "c": "Industry"
-  },
-  {
-   "t": "Specialty Care Linked to Greater Migraine Therapy Progression in US Veterans - Bioengineer.org",
-   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX1NNMzZQR0RWcXZVdHQzTXZCR1BZWk83QjVSeHI5R0J3eENvMlRvVktkb1plaHI3YXVnY0t4WXpkSmdHNnNrcjVLNEphVUdHX0l6b1M0OXY4Mkhuai16cWlyYWJIdE45RTJNUHZkcGQta1hKOEtnWlJUaXI5QmM0UnpUSmtlaTFuZWtBRlplczBuMGxPNUhPM2ZmRUxKdUxsTVJj?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews-gh",
-   "x": "Specialty Care Linked to Greater Migraine Therapy Progression in US Veterans Bioengineer.org",
    "c": "Industry"
   },
   {

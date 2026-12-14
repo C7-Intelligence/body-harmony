@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-13T21:53Z",
+ "generated": "2026-12-14T14:26Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
-   "seen": 3,
-   "lastOk": "2026-12-13T21:53Z"
+   "seen": 4,
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 15,
    "seen": 48,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,10 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-13T21:53Z",
-   "ok": true,
-   "new": 169,
-   "seen": 193,
+   "checked": "2026-12-14T14:26Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-13T21:53Z"
   },
   {
@@ -92,11 +93,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +105,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +117,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +129,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
    "seen": 4,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "doj",
@@ -140,11 +141,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "usada",
@@ -152,11 +153,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "mhra",
@@ -164,11 +165,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +177,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
-   "new": 0,
-   "seen": 9,
-   "lastOk": "2026-12-13T21:53Z"
+   "new": 1,
+   "seen": 10,
+   "lastOk": "2026-12-14T14:26Z"
   },
   {
    "id": "gnews-anab",
@@ -188,14 +189,30 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-13T21:53Z",
+   "checked": "2026-12-14T14:26Z",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "seen": 10,
-   "lastOk": "2026-12-13T21:53Z"
+   "lastOk": "2026-12-14T14:26Z"
   }
  ],
  "items": [
+  {
+   "t": "Compounding Quality Center of Excellence | Annual Conference",
+   "l": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
+   "d": "2026-12-14",
+   "s": "fda-drugs",
+   "x": "Compounding Quality Center of Excellence Virtual Conference",
+   "c": "Regulation"
+  },
+  {
+   "t": "Kentucky Board of Pharmacy warns ‘Don’t Buy It. Don’t Inject It. Report It’ about ‘research only’ peptides - NKyTribune",
+   "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRnZXZTEyNllXRXVCeGJ1OFl3ZHRuRHZha0VXanhKWVQxdlFBaDFhZk54UEVfXzZpelBnQmdpWlo2T0dQVUpialM4ajNZYk5rRUFWZlk3VFR5UUw2alAyVF8yNDFJdFdXZHFxREliR0tlMWFsQy1RcmZLS2xqQUgtSm1YUVFYVXIzTmNZRzcyOW4ySEQwOW5IUmtOSDVnbWdoaWppTElqNWlfSjg0MGlQODVLVVVnYUI1VktyY0prZUJsaDIyTXhFcmJB?oc=5",
+   "d": "2026-12-14",
+   "s": "gnews-state",
+   "x": "Kentucky Board of Pharmacy warns ‘Don’t Buy It. Don’t Inject It. Report It’ about ‘research only’ peptides NKyTribune",
+   "c": "Regulation"
+  },
   {
    "t": "Two arrested for illegal sale of steroids and anabolic tablets in Hyderabad - Telangana Today",
    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tdlJOOUtkMEhWVHM2TjZpc0luX2VlRkdtb3R0M0kxdm1LNlFZMXpNU3o4Slp4ZDgxeXNjeE1qZkVDbEpHcnczVHc2V1VubG9DMzNwNTdqMzV5TU1fc01JQkplREswYUE?oc=5",
@@ -346,14 +363,6 @@ window.FEED={
    "d": "2026-12-09",
    "s": "fda-drugs",
    "x": "The 2027 Compounding Quality Center of Excellence Conference will bring together outsourcing facilities, pharmacy compounders, regulators, health care providers, suppliers and other industry stakeholders to advance quality across the compounding industry. The conference is…",
-   "c": "Regulation"
-  },
-  {
-   "t": "Compounding Quality Center of Excellence | Annual Conference",
-   "l": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
-   "d": "2026-12-09",
-   "s": "fda-drugs",
-   "x": "Compounding Quality Center of Excellence Virtual Conference",
    "c": "Regulation"
   },
   {
@@ -1418,14 +1427,6 @@ window.FEED={
    "d": "2026-10-30",
    "s": "gnews-state",
    "x": "‘Mad Max’ Actor Richard Norton Died After Unapproved Peptide Injection—He’d Been Taking Twice the Prescribed Dose AOL.ca",
-   "c": "Regulation"
-  },
-  {
-   "t": "Coroner links death to unapproved peptides in Aust. first - The Daily Aus",
-   "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYkFDUG5KY2laRmRQNWVwNmFlMnhmRUxjbWFkN05GOGNSN1hfeXpYLVdTc0FZSmNuS1d4WkZuTGkwTWdPUEpQMlU5RElqQXBBa19lRmRBQThoRVhhTERQNEN2ZjlxNkVWWUpwTExsNHpGd1lNNHdZTWFtTnF6QTZoWHR1SlFqekFibk5B?oc=5",
-   "d": "2026-10-29",
-   "s": "gnews-state",
-   "x": "Coroner links death to unapproved peptides in Aust. first The Daily Aus",
    "c": "Regulation"
   },
   {
