@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-14T14:26Z",
+ "generated": "2026-12-15T14:06Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,12 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-14T14:26Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-13T21:53Z"
+   "checked": "2026-12-15T14:06Z",
+   "ok": true,
+   "new": 104,
+   "seen": 141,
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "epmc",
@@ -20,7 +19,7 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": false,
    "error": "The read operation timed out",
    "new": 0,
@@ -33,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
-   "new": 0,
-   "seen": 1,
-   "lastOk": "2026-12-14T14:26Z"
+   "new": 2,
+   "seen": 2,
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "bpd",
@@ -45,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-14T14:26Z"
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "gnews-gh",
@@ -57,11 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-14T14:26Z"
+   "lastOk": "2026-12-15T14:06Z"
   }
  ],
  "items": [
@@ -74,11 +73,83 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "\"Clinically Proven\" and \"FDA-Registered\": Risky Wellness, Telehealth Marketing Draws FDA's Eye - Holland & Knight",
+   "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3JzeWpVRG40bHg3UGNGV2FOZFBZcU1kZzl0ZFZ3VDU2bDc5enZpcFR5RnowNEljTmx3R0JKR1kta2h1WWtncXQzZ1BPLUhfaVg3WmVuR0E2c0NCam0teGswQVAxaE9ubWU2N3IzUFg4RHVYUmhod0VjTmZfOC1NanU5RkdrS2RPZm1YVU12eXZYOURhM3hnd0hFeXI1T2I0Y1g0WVVjVmJZOXV6dWlqeEVlSjFLR0FmQXc?oc=5",
+   "d": "2026-12-14",
+   "s": "gnews-gh",
+   "x": "\"Clinically Proven\" and \"FDA-Registered\": Risky Wellness, Telehealth Marketing Draws FDA's Eye Holland & Knight",
+   "c": "Industry"
+  },
+  {
+   "t": "Kentucky Board of Pharmacy warns ‘Don’t Buy It. Don’t Inject It. Report It’ about ‘research only’ peptides - NKyTribune",
+   "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRnZXZTEyNllXRXVCeGJ1OFl3ZHRuRHZha0VXanhKWVQxdlFBaDFhZk54UEVfXzZpelBnQmdpWlo2T0dQVUpialM4ajNZYk5rRUFWZlk3VFR5UUw2alAyVF8yNDFJdFdXZHFxREliR0tlMWFsQy1RcmZLS2xqQUgtSm1YUVFYVXIzTmNZRzcyOW4ySEQwOW5IUmtOSDVnbWdoaWppTElqNWlfSjg0MGlQODVLVVVnYUI1VktyY0prZUJsaDIyTXhFcmJB?oc=5",
+   "d": "2026-12-14",
+   "s": "gnews-a",
+   "x": "Kentucky Board of Pharmacy warns ‘Don’t Buy It. Don’t Inject It. Report It’ about ‘research only’ peptides NKyTribune",
+   "c": "Industry"
+  },
+  {
+   "t": "Diabetes Dialogue: Oral GLP-1 Approvals, Retatrutide Data, and NAION Risk - HCPLive",
+   "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHVxM2NNZEVYNWlnSk0xT3hrTlBHMERSa2UwUHI1RFh4dkpFRW5fSENTVEJYM0FFc3lOX3REeU5ZOVJPRmI3aFVkZGtsckRMUnpQV3VOS3NjT3dTY1RmVFRCNFE3a1Z5VjVnSzBteDJiN1BrX2VBNVZHZHhINV9pZ2FjdWRHajV4UEpRUlVzOHJodlNTWHJTb0J4OXJob29Q?oc=5",
+   "d": "2026-12-14",
+   "s": "gnews-a",
+   "x": "Diabetes Dialogue: Oral GLP-1 Approvals, Retatrutide Data, and NAION Risk HCPLive",
+   "c": "Industry"
+  },
+  {
+   "t": "GLP-1s are getting a boost: What to know about the next wave of weight loss drugs - NBC News",
+   "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDRabkRjaFJRQnZSaTdPZEN1UDRmWU1pc0RUWklJbmQwUGJTUzZmLWtOR0Q0bVVUNWN5ckNPS2ZsWmJCdXRKMU9QczNfamdpQUd3LThjVUlESkQ0R2xJYjFoTjJrSC1WY3FWOUxOY1BqQVoya0lKRG5OekRTTWdfQlVhczRzQkRCOGpHZ3BDbFlPZGRSbjAxSzlHRmFUTkZaaDJBRnhHVW8?oc=5",
+   "d": "2026-12-14",
+   "s": "gnews-a",
+   "x": "GLP-1s are getting a boost: What to know about the next wave of weight loss drugs NBC News",
+   "c": "Industry"
+  },
+  {
+   "t": "STAT+: Lilly’s GLP-1 pill wins another FDA approval",
+   "l": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
+   "d": "2026-12-14",
+   "s": "stat",
+   "x": "On Friday, the FDA approved Eli Lilly’s GLP-1 pill, Foundayo, for Type 2 diabetes — opening up a massive market for the obesity drug.",
+   "c": "Industry"
+  },
+  {
+   "t": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
+   "l": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss",
+   "d": "2026-12-14",
+   "s": "stat",
+   "x": "AstraZeneca is nearing a deal to acquire Rhythm Pharmaceuticals, which would complement its ongoing development efforts for anti-obesity GLP-1 drugs",
+   "c": "Industry"
+  },
+  {
    "t": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma",
    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkF4eFdqbHlkM1lpVWlpWjBvOVllLTktdFgtYTl6b3R2U0wtaUJLS05CY0wwZEVpMDgtTjM1NXg0SXAzUFFHS1lqaF9aV3ZJTm13?oc=5",
    "d": "2026-12-13",
    "s": "gnews-a",
    "x": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians FirstWord Pharma",
+   "c": "Industry"
+  },
+  {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews-gh",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly Reports Retatrutide Shows Higher Weight-Loss Efficacy Than Zepbound in Clinical Trials - GeneOnline",
+   "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVNiV21JcW5iQjA0SkI4N3BqZDFPaHh2bGJwRldGOVBJMG9xZUcxb09iUG5vNko3b2o3bWp0X0Y1Sk9hdXFEUGpSZEUwSk9Oc3Z0NlpIUk95WF83VGxLbjl5NmtXallENTNObmJyV3M5Z2xNMC03RUpVVzQzbnZzZmxMeFllMnkxNXRzT2tsS1lxa1dmWFJRNFZzcFV3NmdwTW01ckk4RWNtYWhsRGpnaWxrbmZPVTUxZWRCcmk3QXRqQQ?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews-a",
+   "x": "Eli Lilly Reports Retatrutide Shows Higher Weight-Loss Efficacy Than Zepbound in Clinical Trials GeneOnline",
+   "c": "Industry"
+  },
+  {
+   "t": "Enhanced Group backs FDA committee vote on six key peptides - scanx.trade",
+   "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGRTTkpNR2FyaFctQ0NFZWlJZVZaTkFjSVItazI2aWVsbXBoQlR2eV9VLW5tYy1Na3VZZlpQODBOVVYtbWlPZm8zRGRKUWRwamEwWmVwUlBoS1ZEdzAtYXNKM3U4RGlvMklUSk9fOXVnRTktYkhVUzk3RHdfZU1DNHdkMEFTYVBpMzN3N2g2Nk1WZGg4Vl9jbkJGMjdtSmpQcE5NZE5VQ1p6OFBOMnBBWUlKUUpkX2s?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews-a",
+   "x": "Enhanced Group backs FDA committee vote on six key peptides scanx.trade",
    "c": "Industry"
   },
   {
@@ -146,11 +217,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Aussie mums accused of giving teenage children black-market peptides to boost their sporting careers - Daily Mail",
+   "t": "Aussie mums accused of giving teens black-market peptides for sport - Daily Mail",
    "l": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOU1pCMGFTbDZaWEJseHVLcGtUdlNPRmlheUZucVgycjMwQlVibkxlVGp2NUc0QUtQeGxJTzUyVmQ0WDdLcU5sXzBxSEwtYjlJblJramlaeGpaZjdwUGtGM0dWalk3Q2FzRFVQVjdJdkRLUE5aeTNWRlhObzFVbE1KekppY1d5S1R2ZE11cml2cDZSOVlJQkpTenBsUUVJd0E2Ykhkc1FwdmhBRE9XQkl3Zm05dTFKbThCUXNCRmhiYmppR2xzVndhQ0c2UkJsRE5wbGRBd3hlekFTeWpxTGFpcFVMMmNpQ2dhazZiS1N6TldjTFcxM3FFZkJJSk5mRFdwNmlVVmM0Yzhkd2Fici1uUTQwUTRpQjFwYXEzdWxQX3YxTVU0QXA1aWdrUQ?oc=5",
    "d": "2026-12-11",
    "s": "gnews-a",
-   "x": "Aussie mums accused of giving teenage children black-market peptides to boost their sporting careers Daily Mail",
+   "x": "Aussie mums accused of giving teens black-market peptides for sport Daily Mail",
    "c": "Industry"
   },
   {
@@ -282,11 +353,19 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "t": "A super popular peptide is made from human gastric juice — and was originally nicknamed ‘Substance God Help Me’ - New York Post",
+   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTY0OUdKNE05ZTlvVFV3QU1kcEJ5cjhVVU10aTgzNE1VVW9qQkUzTEdKOE9aemtnclJUOEZCZXc0UnVWRlcxbDdxeFJYcGRiSVhYQ1NiTkYzSVRvT2J4UW5jTDJPNzJ4M1ZXRmI4dDlOcU9nYXZMVGRCYzNWU0Y5OC1jdGhLNTBfcGk0ZTI5emFrc19R?oc=5",
    "d": "2026-12-11",
-   "s": "gnews-gh",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "s": "gnews-a",
+   "x": "A super popular peptide is made from human gastric juice — and was originally nicknamed ‘Substance God Help Me’ New York Post",
+   "c": "Industry"
+  },
+  {
+   "t": "The ‘Godzilla’ of GLP-1s hasn’t hit markets, but it beat Zepbound in a trial - Global News",
+   "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5VWFiVGNsY1NNS2llNjVFbXF5SlpmMlZmSUMtUGo5YS11eDktMDB5dlJMTzZXQlpUc1ZjaTF1Y2lrRXhYZ3lsdmRnM1VYMkNvTTRaRktYOHB6SVdWdnZtLVdDb1JJeUNGQlMxUUJUaE5pbzJfUmRXMVZHcmQ?oc=5",
+   "d": "2026-12-11",
+   "s": "gnews-a",
+   "x": "The ‘Godzilla’ of GLP-1s hasn’t hit markets, but it beat Zepbound in a trial Global News",
    "c": "Industry"
   },
   {
@@ -399,62 +478,6 @@ window.FEED_ART={
    "d": "2026-12-09",
    "s": "gnews-a",
    "x": "What Is Retatrutide? How It Compares to Other Weight-Loss Medications University of Rochester",
-   "c": "Industry"
-  },
-  {
-   "t": "Eli Lilly triple agonist retatrutide cuts 30.8 kg in phase 3 trial - DongA Science",
-   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52T0c0OGVhTU1rcVhIWDZvNG1kS0pvaVJta3dRUGtMOE13a1NJWE5LTG5YQzBKQndWbmphbldHblN2emhSNmNla1l6bnUwQzNRRU5jcQ?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "Eli Lilly triple agonist retatrutide cuts 30.8 kg in phase 3 trial DongA Science",
-   "c": "Industry"
-  },
-  {
-   "t": "﻿Peptides: ABC11 I-Team investigation reveals potential dangers of wellness peptides sold online - ABC11 News",
-   "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa1lCVUFuX1RrZlVUOWwzby1lOTlzM3hubkQyVXpfNEZENmloTkgzWkNyT0xqSDRZbWNGTTB4R0xIY29fRWxvVmtZeWdJRWFTcFc0VW5IN0JkLUM5d1V6TVpOdjBnVlJENFVKSzdrVGk4NmxPQjZrQmlQMWloZl9wTzlMSjlMRF9JVEtXQ01JM05uazVpaFBWQW5TNVFCZE50dUZaeHloemt2YzF3azduQ0cyMmdWZExm0gG4AUFVX3lxTE1rWUJVQW5fVGtmVVQ5bDNvLWU5OXMzeG5uRDJVel80RkQ2aWhOSDNaQ3JPTGpINFltY0ZNMHhHTEhjb19FbG9Wa1l5Z0lFYVNwVzRVbkg3QmQtQzl3VXpNWk52MGdWUkQ0VUpLN2tUaTg2bE9CNmtCaVAxaWhmX3BPOUxKOUxEX0lUS1dDTUkzTm5rNWloUFZBblM1UUJkTnR1Rlp4eWh6a3ZjMXdrN25DRzIyZ1ZkTGY?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "﻿Peptides: ABC11 I-Team investigation reveals potential dangers of wellness peptides sold online ABC11 News",
-   "c": "Industry"
-  },
-  {
-   "t": "Lilly says retatrutide beats Zepbound in weight loss trial - The Rundown AI",
-   "l": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjRHeTZTUlpUNTBOa3Z6N3hGeDJMdzlvTEFHOTVaX1NzLXgwbHVfcVBXRUhaODA5TENoQjdxb1pMZTEyaXBOR3Q0ZkV2cmszRU4xQUxHM2RBbVhEVTBMNHNJT2lubV9SUDNhSF9EZkM2SWNwWmEwQ0toY0o0aEdvRA?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "Lilly says retatrutide beats Zepbound in weight loss trial The Rundown AI",
-   "c": "Industry"
-  },
-  {
-   "t": "10 things to know about Eli Lilly's retatrutide ahead of FDA filing - qz.com",
-   "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUlPV0ZOSGFoSXR4cGlwOER0ZF9LRFdxREdyaEpPMjJnVHp0UEV1V0pqUy1haEtPUHJtYkJyUUdlbmtNUy1JMkNLRkFCYXFPY1dHbXVpeFZjaVFnVHlWVGRFM3FzemVQc0ZXQWdBNXRkdTZWSmtqMEliS0EtcURlYjB3TEloWGpmaDBWM2lJNVpfMm4yR3NYTQ?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "10 things to know about Eli Lilly's retatrutide ahead of FDA filing qz.com",
-   "c": "Industry"
-  },
-  {
-   "t": "Wellness Peptides: Feds, pharma firms seek to crack down on unapproved injectables - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFuLWRRdUR3N25ITWZ0cUlWdUxSVGYzQV9JcmdMaFJ0dVU1UlU4d3pweXZGNEhDTlNtZmdHQ3kza2tKeTFkZFQxYzRaVEozOGQxNHF2UXAyMThyTDUwcS15WFF0M05FS0tCZENuWnl2Q1VoY0dJNlFtdXM5Z1lxX3NQRENxXzJ6RmdiNXhmekhyc2J3WWVHQ1FuVFBiVjdi0gGmAUFVX3lxTE5RS0R6MW95bEthUUpURVpBY1VJZmIwdFJPWWdOZUtSM3dHbUdzRlQ5bEFwbkxjdjJSalQxNUR1Zjg0NkVZLU84c3ZQNmFvdUpKODUyMUt2dVhrWE94TGYxZjI0XzdPSXAxaHZCYWdKdU9oNzlQbVZyNU1UbjFvenpiS1prOFRIWFFiX2dOem4wUEJkZG1IYTFmTW1YYnc2VlNhTnNKU0E?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "Wellness Peptides: Feds, pharma firms seek to crack down on unapproved injectables ABC News - Breaking News, Latest News and Videos",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide vs Zepbound: Triple G Wins | KFI AM 640 | Tim Conway Jr - KFI AM 640",
-   "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQm1Bci1yUDJ3cFplbkYtM3NvOU53QXQxMEZQV3FEeUNWOHYwX3p2U3pKNkRmT2tuZTNpRnJ2cUx6U1VDZnRUT2ZCNXEwREQwSnVESDY5RklDbXI4SXk2X2xUcXpyOGxvZHptdzJOMzR4cEZOOFhpd1g5bXhJWFQydXI0dWl5THRRbURyZnAybWZ4RlBMT1hPUl9vQVpYVjRraXpWTllFbk5waU44VjYtNUdrTURYcGpwREVMeEE3djBhM2d2NjcxMzhYU2JKTDdw?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "Retatrutide vs Zepbound: Triple G Wins | KFI AM 640 | Tim Conway Jr KFI AM 640",
-   "c": "Industry"
-  },
-  {
-   "t": "﻿Peptides: ABC11 I-Team investigation reveals potential dangers of wellness peptides sold online - ABC11 News",
-   "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZERZREdBMnlVTG0yZlRvWWpQRlFZdmZWRG1SUENQQUhfZ1VwMHhMOTN2aDRjVE5PYURDNElkZ2phYWxjZ1U3Z0dQQkJkemRVczdpY0FhNExLbW9qRWtZVjFTZ3hNdXdMMlcwX1NRTFRaUmIwRWI2aUp1MWREb1phX1JTVlJLRGNtN2lhaThOcUcyQldIRWxxX1k1dVlRWVRJc0FwYmVqR2loeE1kVDFEQWlwa9IBuAFBVV95cUxNa1lCVUFuX1RrZlVUOWwzby1lOTlzM3hubkQyVXpfNEZENmloTkgzWkNyT0xqSDRZbWNGTTB4R0xIY29fRWxvVmtZeWdJRWFTcFc0VW5IN0JkLUM5d1V6TVpOdjBnVlJENFVKSzdrVGk4NmxPQjZrQmlQMWloZl9wTzlMSjlMRF9JVEtXQ01JM05uazVpaFBWQW5TNVFCZE50dUZaeHloemt2YzF3azduQ0cyMmdWZExm?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "﻿Peptides: ABC11 I-Team investigation reveals potential dangers of wellness peptides sold online ABC11 News",
    "c": "Industry"
   },
   {
@@ -1015,14 +1038,6 @@ window.FEED_ART={
    "d": "2026-11-18",
    "s": "gnews-gh",
    "x": "Wellness peptides explained: why the research gap makes them risky WHOOP",
-   "c": "Industry"
-  },
-  {
-   "t": "Celebrating 10 years of helping men and women take control of their health - News4JAX",
-   "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUJUUW5aeUd6S3AwNXl3cTdSTkxpZF9ZX29tREsyTy0zNFdEU0VrVWJzMmMtOFRqWHEtQzdHQ2tubkFaaVhRYWdIbDVJWS02RURzbEhlUTQxazkwSTFZYlJ6QnRyOV9pRGVBTThyck9Ja1B2d1VPSk16UjU0T1V1c204VEVXLTNweXZkUHNaSFJlUm1pX19qZG5qXzNRMS1xeUl1U2w5RnJWcnYzdjZPRi1jRmJfWGFoVzBHRDhSX19tVnlTbVE?oc=5",
-   "d": "2026-11-17",
-   "s": "gnews-gh",
-   "x": "Celebrating 10 years of helping men and women take control of their health News4JAX",
    "c": "Industry"
   },
   {

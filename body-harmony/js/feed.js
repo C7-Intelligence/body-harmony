@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-14T14:26Z",
+ "generated": "2026-12-15T14:06Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-14T14:26Z"
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
-   "seen": 4,
-   "lastOk": "2026-12-14T14:26Z"
+   "seen": 2,
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-14T14:26Z"
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 15,
    "seen": 48,
-   "lastOk": "2026-12-14T14:26Z"
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-14T14:26Z"
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,12 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-14T14:26Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-13T21:53Z"
+   "checked": "2026-12-15T14:06Z",
+   "ok": true,
+   "new": 170,
+   "seen": 193,
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "fda-recalls",
@@ -93,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
-   "seen": 1,
-   "lastOk": "2026-12-14T14:26Z"
+   "seen": 0,
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "fda-consumer",
@@ -105,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -117,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-14T14:26Z"
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "fr-hhs",
@@ -129,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
-   "seen": 4,
-   "lastOk": "2026-12-14T14:26Z"
+   "seen": 6,
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "doj",
@@ -141,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-14T14:26Z"
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "usada",
@@ -153,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-14T14:26Z"
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "mhra",
@@ -165,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-14T14:26Z"
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "gnews-state",
@@ -177,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
-   "new": 1,
-   "seen": 10,
-   "lastOk": "2026-12-14T14:26Z"
+   "new": 0,
+   "seen": 13,
+   "lastOk": "2026-12-15T14:06Z"
   },
   {
    "id": "gnews-anab",
@@ -189,14 +188,22 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-14T14:26Z",
+   "checked": "2026-12-15T14:06Z",
    "ok": true,
    "new": 0,
-   "seen": 10,
-   "lastOk": "2026-12-14T14:26Z"
+   "seen": 8,
+   "lastOk": "2026-12-15T14:06Z"
   }
  ],
  "items": [
+  {
+   "t": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
+   "l": "https://www.federalregister.gov/documents/2026/12/15/2026-25439/amendments-to-the-final-rule-regarding-the-list-of-bulk-drug-substances-that-can-be-used-to-compound",
+   "d": "2026-12-15",
+   "s": "fr-hhs",
+   "x": "The Food and Drug Administration (FDA, the Agency, or we) is proposing to amend the list of bulk drug substances that can be used in compounding under section 503A of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (the 503A Bulks List). Based on the results of FDA's…",
+   "c": "Regulation"
+  },
   {
    "t": "Compounding Quality Center of Excellence | Annual Conference",
    "l": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-annual-conference",
@@ -214,6 +221,14 @@ window.FEED={
    "c": "Regulation"
   },
   {
+   "t": "\"Clinically Proven\" and \"FDA-Registered\": Risky Wellness, Telehealth Marketing Draws FDA's Eye - Holland & Knight",
+   "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3JzeWpVRG40bHg3UGNGV2FOZFBZcU1kZzl0ZFZ3VDU2bDc5enZpcFR5RnowNEljTmx3R0JKR1kta2h1WWtncXQzZ1BPLUhfaVg3WmVuR0E2c0NCam0teGswQVAxaE9ubWU2N3IzUFg4RHVYUmhod0VjTmZfOC1NanU5RkdrS2RPZm1YVU12eXZYOURhM3hnd0hFeXI1T2I0Y1g0WVVjVmJZOXV6dWlqeEVlSjFLR0FmQXc?oc=5",
+   "d": "2026-12-14",
+   "s": "gnews-state",
+   "x": "\"Clinically Proven\" and \"FDA-Registered\": Risky Wellness, Telehealth Marketing Draws FDA's Eye Holland & Knight",
+   "c": "Regulation"
+  },
+  {
    "t": "Two arrested for illegal sale of steroids and anabolic tablets in Hyderabad - Telangana Today",
    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tdlJOOUtkMEhWVHM2TjZpc0luX2VlRkdtb3R0M0kxdm1LNlFZMXpNU3o4Slp4ZDgxeXNjeE1qZkVDbEpHcnczVHc2V1VubG9DMzNwNTdqMzV5TU1fc01JQkplREswYUE?oc=5",
    "d": "2026-12-13",
@@ -228,6 +243,22 @@ window.FEED={
    "s": "gnews-anab",
    "x": "Hyderabad police seize 259 bodybuilding injections, arrest two in Mangalhat Hyderabad Mail",
    "c": "Safety"
+  },
+  {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
+  },
+  {
+   "t": "Enhanced Group backs FDA committee vote on six key peptides - scanx.trade",
+   "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGRTTkpNR2FyaFctQ0NFZWlJZVZaTkFjSVItazI2aWVsbXBoQlR2eV9VLW5tYy1Na3VZZlpQODBOVVYtbWlPZm8zRGRKUWRwamEwWmVwUlBoS1ZEdzAtYXNKM3U4RGlvMklUSk9fOXVnRTktYkhVUzk3RHdfZU1DNHdkMEFTYVBpMzN3N2g2Nk1WZGg4Vl9jbkJGMjdtSmpQcE5NZE5VQ1p6OFBOMnBBWUlKUUpkX2s?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews",
+   "x": "Enhanced Group backs FDA committee vote on six key peptides scanx.trade",
+   "c": "Industry"
   },
   {
    "t": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know - Medical Economics",
@@ -260,14 +291,6 @@ window.FEED={
    "s": "fda-drugs",
    "x": "FDA Approves New Oral GLP-1 Treatment for Type 2 Diabetes Mellitus",
    "c": "Regulation"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
-   "c": "Industry"
   },
   {
    "t": "Isaac Corney, M.D.; Decision And Order",
@@ -670,14 +693,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "Enhanced Group backs FDA committee vote on six key peptides - scanx.trade",
-   "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGRTTkpNR2FyaFctQ0NFZWlJZVZaTkFjSVItazI2aWVsbXBoQlR2eV9VLW5tYy1Na3VZZlpQODBOVVYtbWlPZm8zRGRKUWRwamEwWmVwUlBoS1ZEdzAtYXNKM3U4RGlvMklUSk9fOXVnRTktYkhVUzk3RHdfZU1DNHdkMEFTYVBpMzN3N2g2Nk1WZGg4Vl9jbkJGMjdtSmpQcE5NZE5VQ1p6OFBOMnBBWUlKUUpkX2s?oc=5",
-   "d": "2026-12-02",
-   "s": "gnews",
-   "x": "Enhanced Group backs FDA committee vote on six key peptides scanx.trade",
-   "c": "Industry"
-  },
-  {
    "t": "Illuminate Labs, Inc. - 692688 - 03/18/0026",
    "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/illuminate-labs-inc-692688-03180026",
    "d": "2026-12-01",
@@ -865,7 +880,7 @@ window.FEED={
    "t": "Greenwich Rx Issues Voluntary Nationwide Recall of Compounded Sterile Products Due to Lack of Sterility Assurance",
    "l": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/greenwich-rx-issues-voluntary-nationwide-recall-compounded-sterile-products-due-lack-sterility",
    "d": "2026-11-20",
-   "s": "fda-recalls",
+   "s": "fda-medwatch",
    "x": "FOR IMMEDIATE RELEASE - Tomball, Texas – November 20, 2026 – Greenwich Rx, a 503A compounding pharmacy, is voluntarily recalling specific lots of compounded sterile products that remain within their beyond-use dates to the consumer level, including some products that were…",
    "c": "Safety"
   },
@@ -921,9 +936,9 @@ window.FEED={
    "t": "Peptide market poised to explode with new Hims and Noom launches - STAT",
    "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOG9MNnp0dzVHOGh6WFV1clhhaXlxTGpKZllpUTN4TUNma2duQTZMNVc4TWZKd2xGZkxfN0dQdHlQSEFicjFDTl9PV21VWXRPTm5RY1FmbEFXNmNTRXZXbFJGT1FsR3J4X2JpRUlHdFdVZVYwYkFGY1Q1UVM0WHJncWczSDNtcWhTeV9BMzI0RExTRUtFb2FVdmJSank0X2FnaGc?oc=5",
    "d": "2026-11-19",
-   "s": "gnews",
+   "s": "gnews-state",
    "x": "Peptide market poised to explode with new Hims and Noom launches STAT",
-   "c": "Industry"
+   "c": "Regulation"
   },
   {
    "t": "Two people from Metairie, others indicted in alleged steroid distribution conspiracy - WGNO",
@@ -1163,6 +1178,14 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means www.livingstonenterprise.net",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptide Therapy Is in the Spotlight. Here’s What the New HHS Policy Actually Means - Men's Fitness",
+   "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVHZZMGxvemhvaUs4XzB3UEZkR2dOOEM3N3BqVlJzSEFuR2gwSjB5ZV9peUF4QTZJVXJTR1BJdWlKSFp1OTNtWkpMR2s2d1puQjBDbko3akNxQmxTTEtVSG8tTmJTMWNqQ2h4Z1dGUEtKeU5VZzJPYnR6RXZoSWVTZzZyU0VyY2RXczBGOGN1OUpJTUI1MFBURmlPbHBIWUhPeEtWSTNjaGtvbXF3bnF3OWtWNWdBM013?oc=5",
+   "d": "2026-11-15",
+   "s": "gnews",
+   "x": "Peptide Therapy Is in the Spotlight. Here’s What the New HHS Policy Actually Means Men's Fitness",
    "c": "Industry"
   },
   {
@@ -1412,22 +1435,6 @@ window.FEED={
    "s": "usada",
    "x": "USADA announced today that a sole arbitrator from the Court of Arbitration for Sport (CAS) has overturned an independent arbitrator’s initial decision that para track and… The post Court of Arbitration for Sport Imposes Four-Year Sanction on Para Track and Field Athlete Shea…",
    "c": "Safety"
-  },
-  {
-   "t": "Coroner calls for review of unapproved peptides following Australian man’s death - New Zealand Doctor",
-   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVhUaU9QLThQWG1BVnQ3UWRBUWhBZmR1S1NRRlgxU3FWbEpSQ1VDdEpxNWMzaXlld09BcFAwRnJYNlotalpEa1QxbExFMm5TWW9NZ2lCYTlGcmxObEJvSVdVN2lPQW12X1BSalEtT3B4QVM1QVhzUTc2Q1FtaGJ3U0Y2dVZDV1pDY0prMWdobWNRZ0ZBdlY1X2x4ZnV0M3Y2TUlRR3NzOE13TWRveDM5ZW1R?oc=5",
-   "d": "2026-10-30",
-   "s": "gnews-state",
-   "x": "Coroner calls for review of unapproved peptides following Australian man’s death New Zealand Doctor",
-   "c": "Regulation"
-  },
-  {
-   "t": "‘Mad Max’ Actor Richard Norton Died After Unapproved Peptide Injection—He’d Been Taking Twice the Prescribed Dose - AOL.ca",
-   "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jMjFhM3ppNlpPZUEtVks0TkJDRTJkWlFZM3lvYWtBel9VN21fb0NtSF9DY2ZZWmdDb0JUbTlvcnFjdnB2dFRtamNxd3BPclM5cF8xeFZsRWxpN196VjdyOHFHbWFvcFdFUVp0OXVxNzFnSDMybEc5TThVWQ?oc=5",
-   "d": "2026-10-30",
-   "s": "gnews-state",
-   "x": "‘Mad Max’ Actor Richard Norton Died After Unapproved Peptide Injection—He’d Been Taking Twice the Prescribed Dose AOL.ca",
-   "c": "Regulation"
   },
   {
    "t": "Barry Backiewicz, D.D.S.; Decision and Order",
