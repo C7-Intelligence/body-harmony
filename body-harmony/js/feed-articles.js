@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-15T14:06Z",
+ "generated": "2026-12-16T08:41Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-15T14:06Z",
+   "checked": "2026-12-16T08:41Z",
    "ok": true,
-   "new": 104,
-   "seen": 141,
-   "lastOk": "2026-12-15T14:06Z"
+   "new": 106,
+   "seen": 137,
+   "lastOk": "2026-12-16T08:41Z"
   },
   {
    "id": "epmc",
@@ -19,7 +19,7 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-15T14:06Z",
+   "checked": "2026-12-16T08:41Z",
    "ok": false,
    "error": "The read operation timed out",
    "new": 0,
@@ -32,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-15T14:06Z",
+   "checked": "2026-12-16T08:41Z",
    "ok": true,
-   "new": 2,
-   "seen": 2,
-   "lastOk": "2026-12-15T14:06Z"
+   "new": 0,
+   "seen": 0,
+   "lastOk": "2026-12-16T08:41Z"
   },
   {
    "id": "bpd",
@@ -44,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-15T14:06Z",
+   "checked": "2026-12-16T08:41Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-15T14:06Z"
+   "lastOk": "2026-12-16T08:41Z"
   },
   {
    "id": "gnews-gh",
@@ -56,14 +56,38 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-15T14:06Z",
+   "checked": "2026-12-16T08:41Z",
    "ok": true,
    "new": 0,
-   "seen": 8,
-   "lastOk": "2026-12-15T14:06Z"
+   "seen": 6,
+   "lastOk": "2026-12-16T08:41Z"
   }
  ],
  "items": [
+  {
+   "t": "Savannah doctor weighs in on risks and benefits of peptide use - WTOC",
+   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanU4dF9xR3htc1prSUFXa2lNZmxSMDBPRnROemFTYnJmVjl1eHI1ZW0yS3dRUjIzWUw5enJmUDZfOUdDYTZXUUd5ZV9vcG9SWjVueHhFMFQtLVh5STZULUNNYmhIZkxtUVpqbmNsczFwN05hWUUwTmRkRzhGR090LTVjenFqdDJ5c0HSAZ4BQVVfeXFMTzF0bzZqeUMwLTA4cDN0d1pSMUFjdmR1d01hdS1qbVRmcHpEMk5lMzltNkdfTGwxT1VydmFma2VJbFBaY2otazBYWnhkMHZoVlFsMlloLVdXRHlSd3E5ZjlUWkxSbGc2Z3BYcGRtVWVLOHJWeVNMamk4UmJPNDJkUVk4enlwdUJ1VjBZWnpVMEI3NzFkVGUyVkdtWlMwcnc?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-a",
+   "x": "Savannah doctor weighs in on risks and benefits of peptide use WTOC",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
+   "d": "2026-12-15",
+   "s": "gnews-a",
+   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
+   "c": "Industry"
+  },
+  {
+   "t": "Clovis wellness business touts peptides rising safety concerns - ABC30 Fresno",
+   "l": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByWVhDdUVRMERpb2NyR1hZdTZQSlQ5aFQwRTRtcHY0d0w1LVVyRHU4UnRKUGJ3aEtPSjBSalZNX3lYd1kwdmprRFZWODNmUQ?oc=5",
+   "d": "2026-12-15",
+   "s": "gnews-a",
+   "x": "Clovis wellness business touts peptides rising safety concerns ABC30 Fresno",
+   "c": "Industry"
+  },
   {
    "t": "Could Dissolving Peptide Strips Be an Alternative to Needles? - Trend Hunter",
    "l": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPUUc1Y2xfal9SZ3BGT3c4Y0ZMVWJPVW82VXlyOEFEQmNDU3dsNlNTNXJnWmlOWG5WcUJqN3ZhcHUydXpLR2t5bFF6U2ppMjBwdnQ2SXBKLW00cjJBX19oY2pWYzZrQnRDdzRkLTlLdXB2a2VxUXI5bDNxWVVWQ0ZsbWpsNkxyVzItSTBsdUdtSUQ5c2g5OHVKeUY3NWljN1JnREtaYjhTSExKWmdlakRmRW1adFVJbC1wWUExSTdqQXlKTnBNOTZtNS1QM3hneVE0V0FfcmhNLXNUTWZRLVhrZUhheFRpZkdWTDJSRkplTGliWUVOcWdSZ0hZeG5TSFlZb05VdE5iZ29oV2JmVS1kbjcyMGdpZFg0enFVbzlCOERpOTBUZHlKODBGdGQ0Z2pfZTBTdktzbWI?oc=5",
@@ -121,6 +145,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "December 14, 2026: More than half of peptide vials fail basic testing in ABC investigation - Partnership for Safe Medicines",
+   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81LUQ0akVKRVBGSUVUbjFXaXlielNOTzEtU3pMdUtfdDA2eVkxOUZYX3g5cXZocDFRdFlTQmRYaDR2VTBLYTNiOTR1Wmd0QjJBbXctREhZSmpfcHpUQm1Pb0tPc0hRbjJtNktn?oc=5",
+   "d": "2026-12-14",
+   "s": "gnews-gh",
+   "x": "December 14, 2026: More than half of peptide vials fail basic testing in ABC investigation Partnership for Safe Medicines",
+   "c": "Industry"
+  },
+  {
    "t": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma",
    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkF4eFdqbHlkM1lpVWlpWjBvOVllLTktdFgtYTl6b3R2U0wtaUJLS05CY0wwZEVpMDgtTjM1NXg0SXAzUFFHS1lqaF9aV3ZJTm13?oc=5",
    "d": "2026-12-13",
@@ -150,6 +182,14 @@ window.FEED_ART={
    "d": "2026-12-13",
    "s": "gnews-a",
    "x": "Enhanced Group backs FDA committee vote on six key peptides scanx.trade",
+   "c": "Industry"
+  },
+  {
+   "t": "Eli Lilly's Retatrutide Shows 25.7% Weight Loss, Outperforms Zepbound in Phase 3 Head-to-Head Trial - Medical Dialogues",
+   "l": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNblNNN0ZmMnh5SUxkSmplYUYyRGQ2S0NoVnNrSUVIdDVOX2VFS29ycExsVVN6Q0ljbUNscVEtcjhVSFpCaHQyNTZTYnltcjUwWkZlc2dxdGVKWmNSSFdpUEtaVHBvVm94ODBxNDZxc1llZU5ScTBuajI1WW1HSUJ1NGNZczBIUzc0VVF2c3V3Z3RVTERnOTFsZGhReFBIeUxaMS1RVE5rZmtYQ1BCX2RRU2laeTZ2cmZrdTAzV1ctdU1Ublp6c2t0SmhaS040RTluWE52Q2dVVGk4ZXVrTUxybUFpbmJ6Z9IB6wFBVV95cUxOc0JsUE94Q3hKY3JlSWp3LXRJdnFkQXRUb3R2MVU4cmNDYldIOGhqUThYY20tMkZYNWVqaDJzU0s2bUxaU3NJVVVxNkd1YXFNdDNTdHRuNU1Nb2hJalpzcTRZbU5vX2txSlNkczJ3bGpXb05qSkJpc0hjWUlqTm1yQmlkTjlVYk1XbzNMc3pmb3BlYVlna0dZUWwzSUdvT3VjVDJ3RjRuS0x5ZEZ1ckxNRDVPWUljOHlfeS1RdXIwNGV6VXEzR0xmNjA2QXN5eU9wMEdndklnRkl4NzFZSzhIcVlsckdEU0N1MjA4?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews-a",
+   "x": "Eli Lilly's Retatrutide Shows 25.7% Weight Loss, Outperforms Zepbound in Phase 3 Head-to-Head Trial Medical Dialogues",
    "c": "Industry"
   },
   {
@@ -447,38 +487,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Diabetes Obes Metab · Polyzos SA, Kountouras J.",
    "c": "Research"
-  },
-  {
-   "t": "Action News investigation finds safety concerns with unapproved wellness peptides - ABC30 Fresno",
-   "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXdZZ1VhZVRJVmQwNUMwZzVra2FfT1N3d3dCc1V6d3VwY1d5aDh5LUJsNmhod2F4MEgyNjdzd1o3clkzQjNvVlFPTVVSQWdLWnJ0TXJhS1c3VVNHOGN5dXNLTXRkWE1Mc0hzZXRrNkY2S2EtS1gwZmcxVTJmUGxpNERqcGhfSDlmaUJZaU40bEVpWWQzRTlJN18yVGtPU29RZEZybVI5SXJDQWRJYUh3?oc=5",
-   "d": "2026-12-10",
-   "s": "gnews-a",
-   "x": "Action News investigation finds safety concerns with unapproved wellness peptides ABC30 Fresno",
-   "c": "Industry"
-  },
-  {
-   "t": "Injecting hope or harm? Investigation dives into largely unregulated gray market of peptides - 6abc Philadelphia",
-   "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QdDlHQ000S2pxMl91ajZCNXpSREl5NVVBSFFHUm9fSlNzRjdONDZsbXoyS3lCQWpJYkNkN2JvUmdYdmVSVERfS2Y5YXY?oc=5",
-   "d": "2026-12-10",
-   "s": "gnews-a",
-   "x": "Injecting hope or harm? Investigation dives into largely unregulated gray market of peptides 6abc Philadelphia",
-   "c": "Industry"
-  },
-  {
-   "t": "Wellness Peptides: Feds, pharma firms seek to crack down on unapproved injectables - NewsBreak: Local News & Alerts",
-   "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY1lLOTBYaUlRLTJzblVlZ1pwSmZWdllpYnlZU25qOGxiLWVQS1ZNczE4ajRsb0xOQVBvN0xuSl9ub3VWQ1ZOUVlUZy1td3ZfSXVYaGE5UmRjVDNidlJZRDN6V0VhRTZ1SnZKSHdfUkhTN0E1TzdpRlRiTDhmWVRXZnhPcWUzX09BRmZhZDVKQjh4X05WSk5mOHhGNUZaYVhOWXFsWm5HanNYaEw5ODhMYm92MnlNU0N4NnZSMlZBOVdQQzhuYVRZR3V5ZW1NZ0ZfZ1E?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "Wellness Peptides: Feds, pharma firms seek to crack down on unapproved injectables NewsBreak: Local News & Alerts",
-   "c": "Industry"
-  },
-  {
-   "t": "What Is Retatrutide? How It Compares to Other Weight-Loss Medications - University of Rochester",
-   "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNME9reEh6MjVtMTlvZ3FNbk1EZEpXNXJrUkdYYjhUSlhJTFRmX0E3cUUxMmtFSXczNVBoTnA4NTNzRUZld2l0akx1aTFMb19vaVlfTDNUcFVsLWRadWJBbTlkNWozWlloakozbEhSem5TajdrNVRXZHBTdWRSdE9sTVlxcVBFR0hDNHJR?oc=5",
-   "d": "2026-12-09",
-   "s": "gnews-a",
-   "x": "What Is Retatrutide? How It Compares to Other Weight-Loss Medications University of Rochester",
-   "c": "Industry"
   },
   {
    "t": "Signaling pathways and therapeutic advances in obesity and metabolic syndrome.",
@@ -1030,14 +1038,6 @@ window.FEED_ART={
    "d": "2026-11-18",
    "s": "gnews-gh",
    "x": "Hims & Hers Launches Peptides+, a New Clinically-Guided Specialty for Access to Personalized, Proactive Health HIMS investor relations",
-   "c": "Industry"
-  },
-  {
-   "t": "Wellness peptides explained: why the research gap makes them risky - WHOOP",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PTWVtZUtkbEV1RmR0aWtYamoxN1dtOFBZRmhzVURfTUZaTlhKaU9MRnp0TWtraUwyWWlkLVJiYVFXUzc3aUNSUkRfWjdpellxdkpQZE5zNGhqTVJ0QW9qZE1RTlhIT0lvdUItWnhkM1AzaE5oZ1dpeUdR?oc=5",
-   "d": "2026-11-18",
-   "s": "gnews-gh",
-   "x": "Wellness peptides explained: why the research gap makes them risky WHOOP",
    "c": "Industry"
   },
   {
