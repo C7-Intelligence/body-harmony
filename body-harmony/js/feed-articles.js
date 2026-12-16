@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-16T08:41Z",
+ "generated": "2026-12-16T21:12Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-16T08:41Z",
+   "checked": "2026-12-16T21:12Z",
    "ok": true,
-   "new": 106,
-   "seen": 137,
-   "lastOk": "2026-12-16T08:41Z"
+   "new": 105,
+   "seen": 140,
+   "lastOk": "2026-12-16T21:12Z"
   },
   {
    "id": "epmc",
@@ -19,9 +19,9 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-16T08:41Z",
+   "checked": "2026-12-16T21:12Z",
    "ok": false,
-   "error": "The read operation timed out",
+   "error": "HTTP Error 503: ",
    "new": 0,
    "seen": 0,
    "lastOk": "2026-12-13T21:53Z"
@@ -32,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-16T08:41Z",
+   "checked": "2026-12-16T21:12Z",
    "ok": true,
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-16T08:41Z"
+   "new": 1,
+   "seen": 1,
+   "lastOk": "2026-12-16T21:12Z"
   },
   {
    "id": "bpd",
@@ -44,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-16T08:41Z",
+   "checked": "2026-12-16T21:12Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-16T08:41Z"
+   "lastOk": "2026-12-16T21:12Z"
   },
   {
    "id": "gnews-gh",
@@ -56,11 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-16T08:41Z",
+   "checked": "2026-12-16T21:12Z",
    "ok": true,
-   "new": 0,
-   "seen": 6,
-   "lastOk": "2026-12-16T08:41Z"
+   "new": 1,
+   "seen": 7,
+   "lastOk": "2026-12-16T21:12Z"
   }
  ],
  "items": [
@@ -70,6 +70,54 @@ window.FEED_ART={
    "d": "2026-12-16",
    "s": "gnews-a",
    "x": "Savannah doctor weighs in on risks and benefits of peptide use WTOC",
+   "c": "Industry"
+  },
+  {
+   "t": "Kentucky Board of Pharmacy warns against unapproved peptides marketed for weight loss, anti-aging - LEX 18 News",
+   "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZjVGdGVFaTBVZVVFMHJlT3FRTi10RVJPTHZKNUUzYlBOVFFKZFpzWENXWG1fYjZVZTlHNC1ZWUJabnNOTDBZNWk0dVNoRzI2N2VacXc2ZEVqMElXNE5ZTFotb29XRjQ5VHNBcERwQzA0Mm9mVkZia0NXbnl3dC1GR0VPNjZvRDdNOG9zck5pNVBiY2M4eVhhQnk2REhpU3l1ek9vRE91RVA4QXZOWDBrQXZVTGp3RXZFdmYzcXBCTTBGUnFmc1ZNdTh4ZFh6c2h5YnE5UjhpNGk?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-a",
+   "x": "Kentucky Board of Pharmacy warns against unapproved peptides marketed for weight loss, anti-aging LEX 18 News",
+   "c": "Industry"
+  },
+  {
+   "t": "Clavicular’s peptide customers allegedly lose $380K in hack - Protos | Informed crypto news",
+   "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb1VHZDFrZ0stR3ZzWnVvVTVWVUNfWjFaeUM5b2JURm5Jdm5IVFhzRW5LbVZEdHdpVEZZdVhwNG1TTEZkS0RmeGMzdU05U2FHaEUydEVQcG5QQUlVTFlCcG5zRHJNNWVKejZDQmJOMWRCSVgycjROZGFDaFgwcUdOZU13Zw?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-a",
+   "x": "Clavicular’s peptide customers allegedly lose $380K in hack Protos | Informed crypto news",
+   "c": "Industry"
+  },
+  {
+   "t": "Gilberto Lopes: Retatrutide Products in South Florida Need Independent Verification - Oncodaily",
+   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44XzBadGJnb1RJRHBpMnprZzNtb2VkY3FzU3lwaHN3VG9xZXhFOUxOelFHTUFiam0zSTM5MWxOelNva1Y2Ti12S3ZVNWNlX2hjOWFWcC1Mc3ZBRGdiSDBlay1qbkpXZHhUZFpEUU1Ga0c?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-a",
+   "x": "Gilberto Lopes: Retatrutide Products in South Florida Need Independent Verification Oncodaily",
+   "c": "Industry"
+  },
+  {
+   "t": "Protocol MD Now Offers BPC-157, MOTS-c and Epitalon Through Licensed 503A Pharmacies - USA Today",
+   "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbkRuTXc5WS0xRERwZ1NJbGtjOHR5dHdKeXhieWdHeE5NZkJCN2hzWkV2ZTN0eWs3YWNublNaYzNMOHpYX3d6MnFvT2VmMzBRTXlVbUFuYUtIaC1aUFA0OUhPVmxtck9acjFCcXpNNE50MEdsbGd3S2tZMHRqN25raEpQeE5PY2hUUTF5YUJ4MjBoNnhrMlM5RTZsMXdKQ0Q0b2EyZHdMc0xSaklLOHBvVUZ0NHVrbURTWmFHNE02d0lSeWN4NERDekR3RGIzTlZi?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-a",
+   "x": "Protocol MD Now Offers BPC-157, MOTS-c and Epitalon Through Licensed 503A Pharmacies USA Today",
+   "c": "Industry"
+  },
+  {
+   "t": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
+   "l": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+   "d": "2026-12-16",
+   "s": "stat",
+   "x": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
+   "c": "Industry"
+  },
+  {
+   "t": "Geviti Launches Clinician-Guided Peptide Program in Response to Patient Demand - Business Wire",
+   "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXR6RFg1SFBiTGRxRkg1Y28zWXRBYlFVeEJOMHp3QjcwTHNWeTlqdk50MEx4OHVRVzhwVEcyMHp5UVFUOU5vVjZtc3NnamZvRkhQOVJfMHZiWWFRa0RqWG52bk9KOG9yU1NobE5kcVRtT3U4cnM3VWkyWnk0eHE1SEgyOEMzZmpZbWxwSnBpQjltdVJ6TnF2RTN0aUpxUkRXRW5XT1p2YzNkYk1xRTNWbXhqWGJQSHBGZk02eUhZbHBHdko1YS1hSU1nNUtGeHB0?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-gh",
+   "x": "Geviti Launches Clinician-Guided Peptide Program in Response to Patient Demand Business Wire",
    "c": "Industry"
   },
   {
@@ -190,6 +238,14 @@ window.FEED_ART={
    "d": "2026-12-13",
    "s": "gnews-a",
    "x": "Eli Lilly's Retatrutide Shows 25.7% Weight Loss, Outperforms Zepbound in Phase 3 Head-to-Head Trial Medical Dialogues",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide: When does weight loss become too much of a good thing? - India Today",
+   "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZk9ON2VTSkxMSHNGaXlHZGFMTHF1YXBYQjFhV3laczJ0SUd4QnhMdWQ5d19ObUtnUzZ3YS1NRGZXaXVuV1dDeWxGVFcwcC1RV0Rkcnl6cEdEeXU3bXpoQUxSNTkwZEoxMC1KT2lUYWxtTE5UMlZUaTA4ckpwQTVFTE42TE9rdklINlRoVGhkam5zcmtXcHdnQmYzZFlMSXlFbkZ6U1pXdFNnT3E2YWhPcUIzTktKMnN1ckNSeEVKdS1id9IBxwFBVV95cUxNdWUyZm1EUVJBd3JmMkZGVEUydWZaNTVwQURldnBMZFcwX3RiZ3RFWTdHNHZXaFNreko1aXFLU2YzSXhGYVNSZGdkMHRvNjhqbW1zbXYyWTZLa3dYY09oS1NwMDh5Qy1fMG5pVmpULUJWV2VRTm43RVZsTlNmOFVMb3NrdU13RmR5ZEhtVFFtN0dZZUJiUHozRHE1Y29vZkZMYnpXbTZoMlVlTnpYWUFCTmtXdm1IcGZoQzZpYjdGRWotLWhnSDZz?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews-a",
+   "x": "Retatrutide: When does weight loss become too much of a good thing? India Today",
    "c": "Industry"
   },
   {
@@ -430,46 +486,6 @@ window.FEED_ART={
    "d": "2026-12-10",
    "s": "gnews-a",
    "x": "Peptides: Injecting Hope or Harm? Pt. 1 Central Oregon Daily",
-   "c": "Industry"
-  },
-  {
-   "t": "Are Peptides Legal in the US? FDA Status, Research-Use-Only Labels and 2027 Regulatory Updates - Herb.co",
-   "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUVnRCR3JJMUxIUWNjOXFfVHpzZXRhUmhKQS1qcEswX3JwQURYaC1pbnotS1VLXzM3amtfbWIxQWR6dVdvZVZUSGxtcUhScm52TkE?oc=5",
-   "d": "2026-12-10",
-   "s": "gnews-a",
-   "x": "Are Peptides Legal in the US? FDA Status, Research-Use-Only Labels and 2027 Regulatory Updates Herb.co",
-   "c": "Industry"
-  },
-  {
-   "t": "Physician Views Preview: How will Lilly's retatrutide re-shape the US obesity market? - FirstWord Pharma",
-   "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10enlKS1Y2dnFvT0FGeFJNOXRid3hJY0lQNVA4ajBuWTBqYXROT0xScUNyUzZycGdJU2FFMGZfVTBkVHQ4WWVMODN4MC1kaXFuUXFZ?oc=5",
-   "d": "2026-12-10",
-   "s": "gnews-a",
-   "x": "Physician Views Preview: How will Lilly's retatrutide re-shape the US obesity market? FirstWord Pharma",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptide boom raises safety concerns as ABC News, ABC7 Chicago I-Team testing finds problems in many samples - ABC7 Chicago",
-   "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQUZHS0FmWkMwdURjY3FuT3B4V08yN2ROb0xoWTU4d2FkdVg2NHd3TFF6dE9QTE85MjVzSkVxYThlXzRISFBtei1nS19jSTBRSExGTmlfY3RuMmE0WFBlcWNaekUwQVc1WmdzTWtSNGkxNm0tMlRrVS1SSDdpdmloOUk3VDVwZVRHOVA0T1dRY3ZlUndlY0ZoZXFjdXZTOGVwcmlCcTlEbm04UmtScUdtRHh6elZvNE4wczNoQ1VmNUZUZW9KeXZUOWVpQ1NKMDJJVTg00gHYAUFVX3lxTFBhRy1LUUw3cXR6cTdzQU1aRVZhd3hXUHptbHd6T1d5dVFaZTE2MzVic3RhbTVqTnp0OTAteDJUSlVUeElPU3ZFWEl1NjBtcDI0Ulc3Y3l6UGxoSmdhd0RoQUZ0V25tR1phdlFNYjlQZmUwMzZnLTZ5eFVCVFU2WEdDbWNjWWZ6M3lfM0trRDN0LVkwUUNrUlo3ejlpQXEzcTFhZnVnQkpGQ1hDaWpSQWt5eU84TVplcVVqQ1ZSMTB4TFpwUmRyZzBOZFVvaGJUYlNSVzFYd2JMdQ?oc=5",
-   "d": "2026-12-10",
-   "s": "gnews-a",
-   "x": "Peptide boom raises safety concerns as ABC News, ABC7 Chicago I-Team testing finds problems in many samples ABC7 Chicago",
-   "c": "Industry"
-  },
-  {
-   "t": "Injecting hope or harm? Investigation dives into largely unregulated gray market of peptides - 6abc Philadelphia",
-   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHFpaGNkdWQ5VFhDUm5TS09JOWFfM0dQeGlnalhBM0JnTEM3RmRKeEVaTmF6LV9YMWNpQXYxMVR3YnJ1ZkF3Ri11clUtQ3NTcVdQR25pNS1tY0FBRUVjVzA1WWZYamVKQ2NzUW1adzJuTVdsUV9RUXk0XzE0OXRwZ05fV1BZSGZLbmV5WTVJekh4bFdkZEdvTGdrZ1FKemtkLXlTQW9QTW16TXhkRWpBSmRR0gG3AUFVX3lxTE1sR2RLd2VhRDFuMkpiWGY5blpXRW5pdDh2M1VKRGRMVmZaWkwyTWlGU0d3SVl3SE04dE94cEl4dTVtd0VsWDRvWTh1OWo3YmRNOWEzenkyci1OMnFRaVhrZU9DdDdZVW5VT0wwaHRiTzcza19TNVpUUEVDTzQ4N2x6RTlrdkJvaHBNV1VBdzF0Y2p5Y0JVc3NJbUd6TlR1T3Fubk4zYXloMEx3T1JyWUZ3dkdZVzI1OA?oc=5",
-   "d": "2026-12-10",
-   "s": "gnews-a",
-   "x": "Injecting hope or harm? Investigation dives into largely unregulated gray market of peptides 6abc Philadelphia",
-   "c": "Industry"
-  },
-  {
-   "t": "Consumer beware: Safety concerns regarding unapproved peptide products - Open Access Government",
-   "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGlfNkx4bG9CWlptY2YzOEZxRlpKeVhUR3BKN08xZjZBR21QZFlkMDlETTR6MWNxMnY1dDd3dEV3UkRuRGtLLXhMTlkxa01INkRGSnVpWUZwOE5QYjdCaFhkaWl1eHpTcmFMNnFoaS1lYWV1eUpVWjhtVEdLQ1VGTFN2ODNaRFNTRTdudlVfQ29GSGhCWGhTRVBSaVJEQktDUkIwSWJUMnd1YmFzM1FtSDRsSV8tbUVRb3BWbTBBSQ?oc=5",
-   "d": "2026-12-10",
-   "s": "gnews-a",
-   "x": "Consumer beware: Safety concerns regarding unapproved peptide products Open Access Government",
    "c": "Industry"
   },
   {
@@ -1030,14 +1046,6 @@ window.FEED_ART={
    "d": "2026-11-18",
    "s": "bpd",
    "x": "Proponents of compounding argue it increases access, lowers prices and helps patients who may need individualized versions of a drug. But there are serious concerns, experts said at the HLTH conference.",
-   "c": "Industry"
-  },
-  {
-   "t": "Hims & Hers Launches Peptides+, a New Clinically-Guided Specialty for Access to Personalized, Proactive Health - HIMS investor relations",
-   "l": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQ09hS0Nsei1OUk9hT0lzcUNOYkxaXzJWbi1lU2NpYVBxX0ZvdkU1V2Zld3EwYm9wcmFkU2t5RUxBQkl3X2lva2l3LUo2WGVUSUtOdVhsMVpCLTR6aW8yZGR1S2cxQ0M3NzM1STF5cTVfem1lT2ExSnZJMGJ2aVJqMUl4aDJrNVlTdFk0cGdkYWNvV2VySVIzamFjbkZhX2FXZXMzR3ptcmR0RkRtR1JfXzYtR0VaUmxKNFNQRVNsX3pjTUcyeFRnMmpkTFg0bWhyd3ZJcUM2S2E5UzNVa0Z3ZjFWMlVIU3Z3RFRQUk1Hd1p3ZTFsVlJXUWdlUy1adw?oc=5",
-   "d": "2026-11-18",
-   "s": "gnews-gh",
-   "x": "Hims & Hers Launches Peptides+, a New Clinically-Guided Specialty for Access to Personalized, Proactive Health HIMS investor relations",
    "c": "Industry"
   },
   {
