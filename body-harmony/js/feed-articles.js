@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-17T13:23Z",
+ "generated": "2026-12-17T22:13Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T13:23Z",
+   "checked": "2026-12-17T22:13Z",
    "ok": true,
-   "new": 104,
-   "seen": 137,
-   "lastOk": "2026-12-17T13:23Z"
+   "new": 106,
+   "seen": 139,
+   "lastOk": "2026-12-17T22:13Z"
   },
   {
    "id": "epmc",
@@ -19,12 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-17T13:23Z",
-   "ok": false,
-   "error": "HTTP Error 502: Bad Gateway",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-13T21:53Z"
+   "checked": "2026-12-17T22:13Z",
+   "ok": true,
+   "new": 22,
+   "seen": 45,
+   "lastOk": "2026-12-17T22:13Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T13:23Z",
+   "checked": "2026-12-17T22:13Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-17T13:23Z"
+   "lastOk": "2026-12-17T22:13Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T13:23Z",
+   "checked": "2026-12-17T22:13Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-17T13:23Z"
+   "lastOk": "2026-12-17T22:13Z"
   },
   {
    "id": "gnews-gh",
@@ -56,14 +55,46 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T13:23Z",
+   "checked": "2026-12-17T22:13Z",
    "ok": true,
-   "new": 0,
-   "seen": 7,
-   "lastOk": "2026-12-17T13:23Z"
+   "new": 1,
+   "seen": 9,
+   "lastOk": "2026-12-17T22:13Z"
   }
  ],
  "items": [
+  {
+   "t": "Justin Sylvester Reveals He’s Microdosing Retatrutide - NewBeauty",
+   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KeTFSNE5SYmFqZlJ0aGpmYXF6RDFnLUtDMzdVaE5RNVpZNUx1WVh6N0gxcWJFWGtTTi0wUF8yWjBjQWZBSlNzaEdOZ2VvUGNzMGFZcmRjNUZVcUR6U2tUbHZCcThMek9HYW1PdExyRzB1Zlk?oc=5",
+   "d": "2026-12-17",
+   "s": "gnews-a",
+   "x": "Justin Sylvester Reveals He’s Microdosing Retatrutide NewBeauty",
+   "c": "Industry"
+  },
+  {
+   "t": "USA Peptide Depot Expands Nationwide Access to Premium Research Peptides - Yahoo Finance",
+   "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdWNTQ2lPTUczQzhUYlhRV2hjQ1VxNlpVc2luSE9xcHdYbnpHWHViRFEzbGxEU0QwUk5VN3BJYXdKdGJuWF9fOEZYYlJ4dVFEM01keTdaVVBhSzk3aGZQVndyaXZQaEpUY2ppQ3RyN0NyMEJuM3ZJcU9WWlFVQ3BpdkpDcTlaR2pZRG1RY3R6OFVHWUs2V0c4a1ZJdFFOdw?oc=5",
+   "d": "2026-12-17",
+   "s": "gnews-a",
+   "x": "USA Peptide Depot Expands Nationwide Access to Premium Research Peptides Yahoo Finance",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides Costa Rica Brings Multiple Research Peptides Under One Price With Bundle & Save - Big News Network.com",
+   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObWFUWTFLbnVUbnhxSlMySWZwRUtwbWRNQ1A5THItU19DRHpQUmNIOVpTZFFNbGdqcTBXNW9mNVM5Z0p5QzQxMzZzV0JFR0M1N0NEWnlRSUJHSVN2dk5ablRXcHEzTXhNOUtBS05nOW0xWEZHYkR1d3ladWpWZ1ZWWnp5SnFsd1BWWmtoODlxenRSd24wT2hhTlpLWjkzREhDZm5XVEg0VUx1VS15c0hWeVlLbHdwUEN5dlBESXlMMUlvbGhkeENJYlJST18?oc=5",
+   "d": "2026-12-17",
+   "s": "gnews-a",
+   "x": "Peptides Costa Rica Brings Multiple Research Peptides Under One Price With Bundle & Save Big News Network.com",
+   "c": "Industry"
+  },
+  {
+   "t": "10 Cheapest Online Tirzepatide Providers Without Insurance (2027) - Forbes",
+   "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGh0ZTd4MzBoUkxuYnF6X2lkNFNaWTB1N3dxNFhBOG5jNEhCaU1zTHJlcWF5ZTZ6Y2lpY1dNT3hfYTJxekY3NDdLbFd0RmJOdHQza0VndkF0TVNEVVdXQjdaa21qeHg5bTltX0x5dnljaTRsZHBhdzd6UXhNLVZfeXR1SmN2c0U?oc=5",
+   "d": "2026-12-17",
+   "s": "gnews-gh",
+   "x": "10 Cheapest Online Tirzepatide Providers Without Insurance (2027) Forbes",
+   "c": "Industry"
+  },
   {
    "t": "Savannah doctor weighs in on risks and benefits of peptide use - WTOC",
    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanU4dF9xR3htc1prSUFXa2lNZmxSMDBPRnROemFTYnJmVjl1eHI1ZW0yS3dRUjIzWUw5enJmUDZfOUdDYTZXUUd5ZV9vcG9SWjVueHhFMFQtLVh5STZULUNNYmhIZkxtUVpqbmNsczFwN05hWUUwTmRkRzhGR090LTVjenFqdDJ5c0HSAZ4BQVVfeXFMTzF0bzZqeUMwLTA4cDN0d1pSMUFjdmR1d01hdS1qbVRmcHpEMk5lMzltNkdfTGwxT1VydmFma2VJbFBaY2otazBYWnhkMHZoVlFsMlloLVdXRHlSd3E5ZjlUWkxSbGc2Z3BYcGRtVWVLOHJWeVNMamk4UmJPNDJkUVk4enlwdUJ1VjBZWnpVMEI3NzFkVGUyVkdtWlMwcnc?oc=5",
@@ -129,6 +160,22 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "From Treating Illness to Tracking Health: How Clinic Living Plus Is Rethinking Healthcare - SugerMint",
+   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qY1ZIU1lQN3poSzctWVJoUnNndlE2aTdYVTkxYVB3SGpIX1U5Rlp3M0RIdDdtM1M5RUpEcXprTVZOSmZYTWxmb25XZzFtVmpXSC1MZ1FPaHI4MVg3ZnBSUXJQblQwVzVEQl9pS2ZXbjlRbllyWnJzNHN3?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-gh",
+   "x": "From Treating Illness to Tracking Health: How Clinic Living Plus Is Rethinking Healthcare SugerMint",
+   "c": "Industry"
+  },
+  {
+   "t": "Clavicular’s peptide customers allegedly lose $380K in hack - Cryptonews.net",
+   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SRVNjUC13YW1IRkZ2ajN4OWtSbnBfRG9tQ28xUTFuSldkVkpnbHhHbVc5dFJBcHVlVW9jNkZVbzJud1JqaTFwTVp2MUhPVnRtTElCQzdoS3lDZw?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-a",
+   "x": "Clavicular’s peptide customers allegedly lose $380K in hack Cryptonews.net",
+   "c": "Industry"
+  },
+  {
    "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
    "d": "2026-12-15",
@@ -143,6 +190,30 @@ window.FEED_ART={
    "s": "gnews-a",
    "x": "Clovis wellness business touts peptides rising safety concerns ABC30 Fresno",
    "c": "Industry"
+  },
+  {
+   "t": "Liver-alpha cell axis: role of hyperglucagonemia and glucagon resistance in MASLD, MASPD and diabetes.",
+   "l": "https://doi.org/10.1038/s44324-026-00143-z",
+   "d": "2026-12-15",
+   "s": "epmc",
+   "x": "NPJ Metab Health Dis · Vadukoot Lazar M, C S Menon A, Thomas J.",
+   "c": "Research"
+  },
+  {
+   "t": "Biologic or not? The retatrutide debate through a clinician's lens.",
+   "l": "https://doi.org/10.1080/14712598.2026.2780985",
+   "d": "2026-12-15",
+   "s": "epmc",
+   "x": "Expert Opin Biol Ther · Ferjan S, Janić M.",
+   "c": "Research"
+  },
+  {
+   "t": "Enhancing potential of novel magnesium-enriched carboxy methyl cellulose dressing in wound healing: laboratory and animal model investigations.",
+   "l": "https://doi.org/10.1186/s12903-026-10285-7",
+   "d": "2026-12-15",
+   "s": "epmc",
+   "x": "BMC Oral Health · Elkaramany SM, Aly HM, Younes SAES, Hamza SA, Tolba YM, El-Habashy SE.",
+   "c": "Research"
   },
   {
    "t": "Could Dissolving Peptide Strips Be an Alternative to Needles? - Trend Hunter",
@@ -207,6 +278,30 @@ window.FEED_ART={
    "s": "gnews-gh",
    "x": "December 14, 2026: More than half of peptide vials fail basic testing in ABC investigation Partnership for Safe Medicines",
    "c": "Industry"
+  },
+  {
+   "t": "A case series of drug-induced liver injury following recent use of grey-market peptides containing retatrutide in Victoria, Australia.",
+   "l": "https://doi.org/10.1016/j.jhep.2026.12.005",
+   "d": "2026-12-14",
+   "s": "epmc",
+   "x": "J Hepatol · Lucas S, Ling S, Valaydon Z, Victoria peptide analysis group, Sinclair M.",
+   "c": "Research"
+  },
+  {
+   "t": "Detection of Testosterone Esters in Urine Samples From Active Anabolic Androgenic Users.",
+   "l": "https://doi.org/10.1002/dta.70215",
+   "d": "2026-12-14",
+   "s": "epmc",
+   "x": "Drug Test Anal · Suominen T, von Walden J, Harju L, Johansson M, Pohanka A, Lehtihet M, Ekström L.",
+   "c": "Research"
+  },
+  {
+   "t": "Circulating miRNAs as Discriminatory Biomarkers of Anabolic Androgenic Steroid Use in Recreational Athletes.",
+   "l": "https://doi.org/10.1186/s40798-026-01179-7",
+   "d": "2026-12-14",
+   "s": "epmc",
+   "x": "Sports Med Open · Wölfel EM, Buhl LF, Christensen LL, Glintborg D, Andersen MS, Kistorp C, Hasific S, Harders S, Kassem M, Thevis M, Rasmussen JJ, Lindholt JS, Diederichsen A, Frystyk J, Hjortebjerg R.",
+   "c": "Research"
   },
   {
    "t": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma",
@@ -441,43 +536,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Clovis wellness business touts peptides as Action News investigation raises safety concerns - ABC30 Fresno",
-   "l": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95cl94c3JDMl9yLVZhMEJVWTZ0YnAtT1ExRjhmeE9DTnVyM1JHOFUxcGx5clhqSlRzUDJLcktrOUVpWmdPckxRaThqTmtFdw?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "Clovis wellness business touts peptides as Action News investigation raises safety concerns ABC30 Fresno",
-   "c": "Industry"
-  },
-  {
-   "t": "Op-Ed: Peptide Demand Skyrocketing. Is HHS Meeting the Moment? - The Center Square",
-   "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNWw0cmhfM2VMZTJvMHNmMWliTmwtQlhnYngtVm10c194VU1tZ0xfUGU3WVlqcklKS3EwS3JBaE5SNEFxdTJXU0Z1MnpuNkU1dmN1YnRjMnliUTM0WV81QnoyaHl0Z3JhS2h5V0dkUmdqdnRIbTdvWGhucExzc1ZhV3I4eHRtdUhmV1AwRVVEZVpuZVNLU2R4NQ?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "Op-Ed: Peptide Demand Skyrocketing. Is HHS Meeting the Moment? The Center Square",
-   "c": "Industry"
-  },
-  {
    "t": "Small Molecules, Big Buzz - Minnesota Monthly",
    "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Bd0dqVzROaHNVOFBwX2dGQ0FsbzZWcXU3Q0hnemlDV3g3dmlMZG9tbU5XUVdWdll4dHZIQkwwdEQtV1doOC0tSUxqVWVoa1l0NlhqSmlSVy1xS1BiZ3BxaWZaYWhvbjdmSHFaVjdGcFVtU0xQbDRR?oc=5",
    "d": "2026-12-11",
    "s": "gnews-gh",
    "x": "Small Molecules, Big Buzz Minnesota Monthly",
-   "c": "Industry"
-  },
-  {
-   "t": "A super popular peptide is made from human gastric juice — and was originally nicknamed ‘Substance God Help Me’ - New York Post",
-   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTY0OUdKNE05ZTlvVFV3QU1kcEJ5cjhVVU10aTgzNE1VVW9qQkUzTEdKOE9aemtnclJUOEZCZXc0UnVWRlcxbDdxeFJYcGRiSVhYQ1NiTkYzSVRvT2J4UW5jTDJPNzJ4M1ZXRmI4dDlOcU9nYXZMVGRCYzNWU0Y5OC1jdGhLNTBfcGk0ZTI5emFrc19R?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "A super popular peptide is made from human gastric juice — and was originally nicknamed ‘Substance God Help Me’ New York Post",
-   "c": "Industry"
-  },
-  {
-   "t": "The ‘Godzilla’ of GLP-1s hasn’t hit markets, but it beat Zepbound in a trial - Global News",
-   "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5VWFiVGNsY1NNS2llNjVFbXF5SlpmMlZmSUMtUGo5YS11eDktMDB5dlJMTzZXQlpUc1ZjaTF1Y2lrRXhYZ3lsdmRnM1VYMkNvTTRaRktYOHB6SVdWdnZtLVdDb1JJeUNGQlMxUUJUaE5pbzJfUmRXMVZHcmQ?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "The ‘Godzilla’ of GLP-1s hasn’t hit markets, but it beat Zepbound in a trial Global News",
    "c": "Industry"
   },
   {
@@ -549,7 +612,7 @@ window.FEED_ART={
    "l": "https://doi.org/10.1016/j.exer.2026.111360",
    "d": "2026-12-08",
    "s": "epmc",
-   "x": "Exp Eye Res · Lee H, Pal-Ghosh S, Majumdar HD, Hally J, Dimri S, Ghosh A, Stepp MA.",
+   "x": "Exp Eye Res · Lee H, Pal-Ghosh S, Datta Majumdar H, Hally J, Dimri S, Ghosh A, Stepp MA.",
    "c": "Research"
   },
   {
@@ -614,6 +677,14 @@ window.FEED_ART={
    "d": "2026-12-07",
    "s": "epmc",
    "x": "Arq Bras Cardiol · Simões MV, Moura LZ, Alves SMM, Mourilhe-Rocha R, Danzmann LC, Figueiredo Neto JA, Marcondes-Braga FG, Oliveira Junior MT, Albuquerque DC, Freitas AF, Ferraz AS, Sales ALF, Zimerman A, Barretto ACP, Lira CNL, Polanczyk CA, Montenegro CEL, Santos CCD, Valerio…",
+   "c": "Research"
+  },
+  {
+   "t": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial.",
+   "l": "https://doi.org/10.1038/s41591-026-04763-2",
+   "d": "2026-12-07",
+   "s": "epmc",
+   "x": "Nat Med · Chen Y, Cheng Z, Han K, Li Y, Chen J, Ma Y, Sun Y, Chen S, Liu G, Zhang Y, Liu J, Chu C, Lu Y, Xu S, Chai Y, Zhong G, Tao Y, Wu H.",
    "c": "Research"
   },
   {
@@ -809,14 +880,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "From Treating Illness to Tracking Health: How Clinic Living Plus Is Rethinking Healthcare - SugerMint",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qY1ZIU1lQN3poSzctWVJoUnNndlE2aTdYVTkxYVB3SGpIX1U5Rlp3M0RIdDdtM1M5RUpEcXprTVZOSmZYTWxmb25XZzFtVmpXSC1MZ1FPaHI4MVg3ZnBSUXJQblQwVzVEQl9pS2ZXbjlRbllyWnJzNHN3?oc=5",
-   "d": "2026-12-01",
-   "s": "gnews-gh",
-   "x": "From Treating Illness to Tracking Health: How Clinic Living Plus Is Rethinking Healthcare SugerMint",
-   "c": "Industry"
-  },
-  {
    "t": "miR-18b-5p Suppresses Neuroinflammation and Ferroptosis in Sepsis-Associated Encephalopathy (SAE) by Inhibiting MAPK14.",
    "l": "https://doi.org/10.1002/jbt.71164",
    "d": "2026-12-01",
@@ -937,14 +1000,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Nanomaterials for the treatment of aging-related diseases: applications, mechanisms and perspectives.",
-   "l": "https://doi.org/10.1186/s43556-026-00635-w",
-   "d": "2026-11-24",
-   "s": "epmc",
-   "x": "Mol Biomed · Wang C, Xing Y, Zhou X, Zhao F, Shao L.",
-   "c": "Research"
-  },
-  {
    "t": "Humanaut Health Plans Six Longevity Clinics in U.S., Mexico - L’Express Franchise",
    "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3lNRE9QVUpQVi0tZERnaHVrc3JuUFdsTmlZcUc2NWJ3SVoxLVdGVVktWlpYOHpKZWpqbWV2SGZoQ2Q0b3hxMm1WSC1tNGExTDczX1ZQcXJRUENKWjc2WFB6SnBHQTQ2RGI3dkNITDJQa0tqNmdIdXk1aloxWmgzdlhINklXcUdNenVCX0I2ZDNSbzlLUzR2VWs4UQ?oc=5",
    "d": "2026-11-23",
@@ -961,28 +1016,12 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Peptide-based strategies for osteoarticular disorders: Mechanisms, delivery systems, and translational perspectives.",
-   "l": "https://doi.org/10.1016/j.reth.2026.101187",
-   "d": "2026-11-23",
-   "s": "epmc",
-   "x": "Regen Ther · Ren K, Wang J, Guan S, Zhong J, Liu Q, Liu A.",
-   "c": "Research"
-  },
-  {
    "t": "Arkansas Health & Aesthetics Announces Three Clinics Under One Roof in Bentonville - EIN News",
    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWZNaUlXMHBjNmZzZHl0SENoc2hocloySnNob1ZPTzBsVzJDeFljbHA3aHhhTWJHQ3J3Wm8xVzhkNnkxNkZ5VzJqcVdQZnlwMjZydnA3VktUcmM3NWNhSURrcnA0b2xlSGhwRjNNN2pER1FNVmRRbllHcGtMXzBlS21DbzhGMzVKWEVMNmNEQ3hNb083Tjc5Wmx0N1YtNm9sWnctMUdidWRqTHpqSVBDUEExbVhNNzU1OWhvT0RtTQ?oc=5",
    "d": "2026-11-22",
    "s": "gnews-gh",
    "x": "Arkansas Health & Aesthetics Announces Three Clinics Under One Roof in Bentonville EIN News",
    "c": "Industry"
-  },
-  {
-   "t": "Testosterone therapy and anabolic steroid use: why cardiovascular risk discussions must separate the two.",
-   "l": "https://doi.org/10.1080/14796678.2026.2768151",
-   "d": "2026-11-22",
-   "s": "epmc",
-   "x": "Future Cardiol · Farzam K.",
-   "c": "Research"
   },
   {
    "t": "Rs 60,000 for an IV drip to stay young? Inside India’s longevity craze - The Indian Express",
@@ -1017,30 +1056,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Swimming training exercise and supraphysiological doses of nandrolone decanoate effects on adult Wistar rats spermatogenesis.",
-   "l": "https://doi.org/10.1016/j.morpho.2026.101248",
-   "d": "2026-11-19",
-   "s": "epmc",
-   "x": "Morphologie · Campos O, Dias FCR, Melo TNT, Valença MM, Melo EN.",
-   "c": "Research"
-  },
-  {
-   "t": "Tetrahedral DNA nanostructure-based delivery of GHK-Cu alleviates inflammation and promotes periodontal tissue repair.",
-   "l": "https://doi.org/10.1016/j.mtbio.2026.103858",
-   "d": "2026-11-19",
-   "s": "epmc",
-   "x": "Mater Today Bio · Sui X, Zhou M, Zhou Q, Li C, Xu H, Qi J, Wei X.",
-   "c": "Research"
-  },
-  {
-   "t": "Atlas-HRT.com Launches Online TRT and Men's Health Platform in Florida, as Men Over 40 Look for Clear Answers on Testosterone Therapy - FinancialContent",
-   "l": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOY0dJNFRCanBDM0czVkNtaUhqQ01jM0ExakY5aXRIM0N5YTVWR3dSUVNfVGFrWi1OLUpGX0V1NFhySk9iemJrOUZSZjBMTmVjbGVOUEQyTkdkRXZmSzNfZlBXT3Mtak1WQjE4RlhKWGhseVJ1SEtwcDNJOXZjNDQ3LXllTmJtcG9uZkk2UDdvVHktYTVUamNacEFWTW5IZjBPU29xYTFubUZVU0k1NG5hcUp0M3VyR2xqeG9STm1pbUlwd3piRmFBUENtM1pSVXpYejJGZUc4Uks3UGRUNWJjVW9Wa0NzSUFzZ1YzT0F5ME1EMFlGenREczRLOHNfN2ZMRkloRjU4LVRPaGN0SS1mNHBPWEFMV2lRdmwtZw?oc=5",
-   "d": "2026-11-18",
-   "s": "gnews-gh",
-   "x": "Atlas-HRT.com Launches Online TRT and Men's Health Platform in Florida, as Men Over 40 Look for Clear Answers on Testosterone Therapy FinancialContent",
-   "c": "Industry"
-  },
-  {
    "t": "‘Selling and marketing snake oil’: The debate over compounded GLP-1s",
    "l": "https://www.biopharmadive.com/news/compounded-glp-1s-telehealth-debate-snake-oil-fda/875065/",
    "d": "2026-11-18",
@@ -1063,22 +1078,6 @@ window.FEED_ART={
    "s": "stat",
    "x": "During July and August 2025, approximately 1 in 10 U.S. adults reported taking a GLP-1 medication during the previous year",
    "c": "Industry"
-  },
-  {
-   "t": "Analytical strategies for distinguishing endogenous and exogenous anabolic androgenic steroids in doping control.",
-   "l": "https://doi.org/10.1039/d6ay01634k",
-   "d": "2026-11-16",
-   "s": "epmc",
-   "x": "Anal Methods · Li J, Zheng Y, Luo L.",
-   "c": "Research"
-  },
-  {
-   "t": "Soft Movable Nanosystems for Synergistic Intervention of Hepatic Injury Induced by Severe Burns Plus Delayed Resuscitation.",
-   "l": "https://doi.org/10.1002/adhm.71936",
-   "d": "2026-11-15",
-   "s": "epmc",
-   "x": "Adv Healthc Mater · Wu Y, Guo J, Qi Q, Liang Z, Wang H, Tao J, Wang R, Wang L.",
-   "c": "Research"
   },
   {
    "t": "STAT+: Pharmalittle: We’re reading about Lilly conflict questions, a DEA OK for a narcolepsy pill, and more",
