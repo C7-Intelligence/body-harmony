@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-17T06:04Z",
+ "generated": "2026-12-17T13:23Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T06:04Z",
+   "checked": "2026-12-17T13:23Z",
    "ok": true,
    "new": 104,
    "seen": 137,
-   "lastOk": "2026-12-17T06:04Z"
+   "lastOk": "2026-12-17T13:23Z"
   },
   {
    "id": "epmc",
@@ -19,9 +19,9 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-17T06:04Z",
+   "checked": "2026-12-17T13:23Z",
    "ok": false,
-   "error": "HTTP Error 503: Service Temporarily Unavailable",
+   "error": "HTTP Error 502: Bad Gateway",
    "new": 0,
    "seen": 0,
    "lastOk": "2026-12-13T21:53Z"
@@ -32,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T06:04Z",
+   "checked": "2026-12-17T13:23Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-17T06:04Z"
+   "lastOk": "2026-12-17T13:23Z"
   },
   {
    "id": "bpd",
@@ -44,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T06:04Z",
+   "checked": "2026-12-17T13:23Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-17T06:04Z"
+   "lastOk": "2026-12-17T13:23Z"
   },
   {
    "id": "gnews-gh",
@@ -56,11 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T06:04Z",
+   "checked": "2026-12-17T13:23Z",
    "ok": true,
    "new": 0,
    "seen": 7,
-   "lastOk": "2026-12-17T06:04Z"
+   "lastOk": "2026-12-17T13:23Z"
   }
  ],
  "items": [
@@ -254,6 +254,14 @@ window.FEED_ART={
    "d": "2026-12-13",
    "s": "gnews-a",
    "x": "Retatrutide: When does weight loss become too much of a good thing? India Today",
+   "c": "Industry"
+  },
+  {
+   "t": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? - Ro",
+   "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZUW80WEF2MURYcWZnazdCakczd0d5X3pmZU1jVUdtdWx6dGFrV2RfSkZ6Y25LUTU3Y3VnajNpai1SeGJHN0J4WHpuQQ?oc=5",
+   "d": "2026-12-13",
+   "s": "gnews-a",
+   "x": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? Ro",
    "c": "Industry"
   },
   {
@@ -478,14 +486,6 @@ window.FEED_ART={
    "d": "2026-12-10",
    "s": "stat",
    "x": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing.",
-   "c": "Industry"
-  },
-  {
-   "t": "The Promise—and Potential Perils—of Peptides - Tufts Now",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BWGJVc2d4SERwOVpIMUJIa0pfMEdNc284c0V6bTNKUVIwMURDeEwwRThLei1CdzEzNVdNOEpIOVBZbVRnX0J0Y0ttR1loMXc0NHZLdHctVmZHaDRCcTJ2T01RckRibGxHRGgyUnp0Q2ZWVnFrbmhGOTB3?oc=5",
-   "d": "2026-12-10",
-   "s": "gnews-a",
-   "x": "The Promise—and Potential Perils—of Peptides Tufts Now",
    "c": "Industry"
   },
   {
