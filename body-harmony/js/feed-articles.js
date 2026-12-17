@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-16T21:12Z",
+ "generated": "2026-12-17T06:04Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-16T21:12Z",
+   "checked": "2026-12-17T06:04Z",
    "ok": true,
-   "new": 105,
-   "seen": 140,
-   "lastOk": "2026-12-16T21:12Z"
+   "new": 104,
+   "seen": 137,
+   "lastOk": "2026-12-17T06:04Z"
   },
   {
    "id": "epmc",
@@ -19,9 +19,9 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-16T21:12Z",
+   "checked": "2026-12-17T06:04Z",
    "ok": false,
-   "error": "HTTP Error 503: ",
+   "error": "HTTP Error 503: Service Temporarily Unavailable",
    "new": 0,
    "seen": 0,
    "lastOk": "2026-12-13T21:53Z"
@@ -32,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-16T21:12Z",
+   "checked": "2026-12-17T06:04Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-16T21:12Z"
+   "lastOk": "2026-12-17T06:04Z"
   },
   {
    "id": "bpd",
@@ -44,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-16T21:12Z",
+   "checked": "2026-12-17T06:04Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-16T21:12Z"
+   "lastOk": "2026-12-17T06:04Z"
   },
   {
    "id": "gnews-gh",
@@ -56,11 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-16T21:12Z",
+   "checked": "2026-12-17T06:04Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 7,
-   "lastOk": "2026-12-16T21:12Z"
+   "lastOk": "2026-12-17T06:04Z"
   }
  ],
  "items": [
@@ -118,6 +118,14 @@ window.FEED_ART={
    "d": "2026-12-16",
    "s": "gnews-gh",
    "x": "Geviti Launches Clinician-Guided Peptide Program in Response to Patient Demand Business Wire",
+   "c": "Industry"
+  },
+  {
+   "t": "Read News and Stories about Retatrutide - Oncodaily",
+   "l": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NVlVLLVJ6cEZCRW5pSk9IQmpBMmxuN2I5VU1JX2I0VFYtNXV1X2ZmSHhROGRYSTJjZ2hMY0E5TDRJbUlFajN6cHY3S01uUQ?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-a",
+   "x": "Read News and Stories about Retatrutide Oncodaily",
    "c": "Industry"
   },
   {
@@ -478,14 +486,6 @@ window.FEED_ART={
    "d": "2026-12-10",
    "s": "gnews-a",
    "x": "The Promise—and Potential Perils—of Peptides Tufts Now",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptides: Injecting Hope or Harm? Pt. 1 - Central Oregon Daily",
-   "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS3pPWDV0ZG1pYkgyWk5Vcmg0WjVNM1lXQ1hSb1JKUnRxaHhYNUFnZi1hZnU4VWhsNXJuNmFrWVlkWC0yc1VfS0s1Mm5qSko0all1MlJRTmR3Y0ljeHpwVnZBRlctaEVfY0hxSFdvdjlib3VyenlVTGRKV0lXc0o5NVRxZFhrcEpqbXRsUGx0MmM3QVk4RzdmRUhnczBaVUpoNjBNY2R6V0VvaDA0SVBNQl9qU2xRT2dubU1DQkJIekJ1cWZ1WjlyelUxTjhNSjNsYTZR?oc=5",
-   "d": "2026-12-10",
-   "s": "gnews-a",
-   "x": "Peptides: Injecting Hope or Harm? Pt. 1 Central Oregon Daily",
    "c": "Industry"
   },
   {
