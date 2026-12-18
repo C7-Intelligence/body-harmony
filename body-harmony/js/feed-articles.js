@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-17T22:13Z",
+ "generated": "2026-12-18T05:34Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 106,
-   "seen": 139,
-   "lastOk": "2026-12-17T22:13Z"
+   "seen": 140,
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "epmc",
@@ -19,10 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-17T22:13Z",
-   "ok": true,
-   "new": 22,
-   "seen": 45,
+   "checked": "2026-12-18T05:34Z",
+   "ok": false,
+   "error": "HTTP Error 503: ",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-17T22:13Z"
   },
   {
@@ -31,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 0,
-   "seen": 1,
-   "lastOk": "2026-12-17T22:13Z"
+   "seen": 0,
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "bpd",
@@ -43,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +56,30 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   }
  ],
  "items": [
+  {
+   "t": "Blue dye found in place of unapproved peptide in TGA testing - ABC News & Headlines – Australian Broadcasting Corporation",
+   "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTG5tUXdLM1VXTlJ1TWVmelo0Sm5LVWROLUhpTVVxYV9VdEdDQWdxcENxUFFtbVJzMjlnVHNub2d3RXBlY3dveDdxTGNRalYwUjFGa1Izc3RCQzZXbmROOUFEcUxmSk9ZZk5vWEhxVTJrMm5wMDRBMTNpUDJuRHZvSnducUFWYjRyc1pwQXV1M3Y?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-a",
+   "x": "Blue dye found in place of unapproved peptide in TGA testing ABC News & Headlines – Australian Broadcasting Corporation",
+   "c": "Industry"
+  },
+  {
+   "t": "‘Expect to be caught’: TGA gets tougher on peptides - Medical Republic",
+   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWGltcjBFWXRTeWttdTh6ZnVPMWplR0FRWVlOZDMwWmtRUEszU1dPZ0VNMlZjQlhKQjNoSFpyS3R4ZnlVUmpRMHppbHdTMklaWVVtVVU0Vkgzc21JajkycmM4NjNVWXp5cDNvUHJGcVhTZzI4U21fSjhMRUh1bTV0R0VYT0xhOU1NYW9FbFo4Skl2VFZq?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-a",
+   "x": "‘Expect to be caught’: TGA gets tougher on peptides Medical Republic",
+   "c": "Industry"
+  },
   {
    "t": "Justin Sylvester Reveals He’s Microdosing Retatrutide - NewBeauty",
    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KeTFSNE5SYmFqZlJ0aGpmYXF6RDFnLUtDMzdVaE5RNVpZNUx1WVh6N0gxcWJFWGtTTi0wUF8yWjBjQWZBSlNzaEdOZ2VvUGNzMGFZcmRjNUZVcUR6U2tUbHZCcThMek9HYW1PdExyRzB1Zlk?oc=5",
@@ -517,22 +534,6 @@ window.FEED_ART={
    "d": "2026-12-11",
    "s": "gnews-a",
    "x": "Ministry of Health warns against unlicensed peptide products sold online Times of Oman",
-   "c": "Industry"
-  },
-  {
-   "t": "New Clinical Trial Results Reveal How Much Stronger the Newest GLP-1 Is than the Others - Women's Health",
-   "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkJ6eE1OdjZyWk16bzRzbllPZmQwLTRVZjdWa2ctUHdoTFZScm8wVTl5SUhYeG9lTmZURTJFRVFpakFYWWxsVmNCU2JUemFJUk4xVlFKa2E2Tm9UVU9lRmZmcDVCc09RTERwSGhtd1M4dkF1b3VlTk1feGd0VTlVUGFhNnY?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "New Clinical Trial Results Reveal How Much Stronger the Newest GLP-1 Is than the Others Women's Health",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide Could Outperform Ozempic And Zepbound—What To Know About The Next Weight Loss Drug - Yahoo Health",
-   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmJ3aEUwSHJRbTFBaEtkTDRGRktpczNvUjFoaW12V0ZNbW5Nc1FYTEZ4OGYwWHZjczR1TFJ0cUd0SlYwb2hVT3BDeDY1VWxPajhmZmdISWgxRTU4bjdoVS01UEItazNZQUlFVHVLQXEzYmY2aW0tTnFGbnI3cEVIMlRlTVdOcnJlRU95OTA4ZFJWaTlwazJialFfbWlTMVlrUGhXeTJZREgxTzBoeWdCd0NPOGtJNTdyOENNbHBDbmg3amtyVTRsTHNVaHZobVE?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "Retatrutide Could Outperform Ozempic And Zepbound—What To Know About The Next Weight Loss Drug Yahoo Health",
    "c": "Industry"
   },
   {

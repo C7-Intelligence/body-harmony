@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-17T22:13Z",
+ "generated": "2026-12-18T05:34Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
-   "new": 0,
-   "seen": 1,
-   "lastOk": "2026-12-17T22:13Z"
+   "new": 1,
+   "seen": 3,
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,10 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-17T22:13Z",
-   "ok": true,
-   "new": 173,
-   "seen": 193,
+   "checked": "2026-12-18T05:34Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-17T22:13Z"
   },
   {
@@ -92,11 +93,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +105,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +117,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +129,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "doj",
@@ -140,11 +141,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "usada",
@@ -152,11 +153,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "mhra",
@@ -164,11 +165,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-17T22:13Z"
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +177,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
    "new": 2,
-   "seen": 22,
-   "lastOk": "2026-12-17T22:13Z"
+   "seen": 23,
+   "lastOk": "2026-12-18T05:34Z"
   },
   {
    "id": "gnews-anab",
@@ -188,14 +189,46 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-17T22:13Z",
+   "checked": "2026-12-18T05:34Z",
    "ok": true,
-   "new": 1,
-   "seen": 8,
-   "lastOk": "2026-12-17T22:13Z"
+   "new": 4,
+   "seen": 9,
+   "lastOk": "2026-12-18T05:34Z"
   }
  ],
  "items": [
+  {
+   "t": "Temporary Cover, Not Immunity In Enforcement Discretion, Experts Warn As Peptides Policy Looms - HBW Insight",
+   "l": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX0RKcVptZk1UOExOQXJ1SENuTnkyMVZ5bzB1WHdYN1NXenNyS3dsZ05SZ3JHeHhVQ1FpU0Y4RG5la0NYcG9RRDVsNXFvZUNIRFV4M3ViM19BR3pGcUotLW1WRGl6b3lpU2RKOUZTRFg5Z1pMVFh1N29ZWmg1bGNUUEtkaDVTdkc2aFFhQ3N0VlpyOHV0RmJfMGQxQnpGS19rbEI2QjhJZ1VtcHExZ0I5ZFBvVmFGT0ZxM2JTNmpFWDZPdmgyWFNoTENGVzRQNkZOdzNIdDFTNXUwbTZJRWNiVzJkNVppU0pUMkdLV3JBQ0JwSTJ6bWJ5STV3OE5mTEJncXA2UTJQWlM1YWdlSDhjZUVYX2lGOVRkTmV5UEo5MTdoRVNpYVRzU1VR?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-state",
+   "x": "Temporary Cover, Not Immunity In Enforcement Discretion, Experts Warn As Peptides Policy Looms HBW Insight",
+   "c": "Regulation"
+  },
+  {
+   "t": "Man charged in Taskforce Hawk investigation into construction site drug trade - Ticker News",
+   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnc3bldjYzU3Sk5mR2ZwYm1heGdNLVRpRG5tdVNydTNiMllILVBHa2RQaWdVS05wSUxFaDFORVlWeVg4VXNUeGQ1c0Q4OTgwNFhfanU3R1NpVDBpZzlwbFc0RkZNOXBUZzlUNThFSHd1bE5aMmdCQW1ia1hTZVJTOVBIZy0zay04SUF2TDVMcS14czB6bEtFNDh1elB0TTZNMXc?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-anab",
+   "x": "Man charged in Taskforce Hawk investigation into construction site drug trade Ticker News",
+   "c": "Safety"
+  },
+  {
+   "t": "CFMEU member charged with drug trafficking - The Australian",
+   "l": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPMFZuNkxURk5LZmoxUEZialRpdGNSS0t0b21kVmtNUzBaYjNaU3ZNcEo3MVVleTd1MF9LZDRUaGRkYnZfTmR5cU51SWpuaVAzeGRmR1NWQmhYbUhrNVp2VDR2YVY5dE9ZdktYWGxCVlVXWnhTV2ZmeW1QVXB6Mi1uT1NaOFZXZ1pJcVRVS0F5T1FpVmdJMmduelpkOUt4b2daZzVVSV9qeU9CTDg0UjNia3hmYlNYMEJnZ0V5X0liUGR2ZGd4ZzJiNHFpdF9XMkZPWnhxUjNGUVhHdjNmUDlfR2JaN0dOSkVKVFZzaV9FVWVVa2gtZEd0X1lqR3BDS1pCLXduTmxaNEV0RmZSUFVQRlc2QQ?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-anab",
+   "x": "CFMEU member charged with drug trafficking The Australian",
+   "c": "Safety"
+  },
+  {
+   "t": "Local man has been charged with drug trafficking at construction sites - Cranbourne Star News",
+   "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM0Rsdzl5bTZXdkdUVF9ZN204M0dQVVJ6bERoNlZIMEtkX2x2VWxzcVRLbmFoZm1MRW9obGNXdXk1M0t4NzFsY3pOcG9MSXl0MlFsSmc5b1ZpUHpHY2xOR1d1UVlYOEI5eENPcjlCTnJlVUxUUGl2NU82eS1zWF9VLUFHNTJZQ2xzYndqcy1WMXR4aGIyeGM5NWh2eDFoVVdMUUlOOUtiZmQ1RWM3MHZ4SlJ1azVFTXBvMjkyeEtneUY1QjJMLVhYc3k5Yw?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-anab",
+   "x": "Local man has been charged with drug trafficking at construction sites Cranbourne Star News",
+   "c": "Safety"
+  },
   {
    "t": "Margaret L. Palmer, D.D.S.; Decision and Order",
    "l": "https://www.federalregister.gov/documents/2026/12/17/2026-25686/margaret-l-palmer-dds-decision-and-order",
@@ -235,6 +268,22 @@ window.FEED={
    "s": "usada",
    "x": "USADA announced today that an independent arbitrator has rendered a decision in the case of track and field athlete Seth Clevenger of Haddonfield, New Jersey. After… The post In Unprecedented Decision, Independent Arbitrator Imposes Four-Year Sanction on NCAA Track and Field…",
    "c": "Safety"
+  },
+  {
+   "t": "What's New Related to Drugs",
+   "l": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+   "d": "2026-12-17",
+   "s": "fda-drugs",
+   "x": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
+   "c": "Regulation"
+  },
+  {
+   "t": "FDA Approves New Fixed-Dose Combination Therapy for Weight Reduction and Long-Term Maintenance",
+   "l": "http://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
+   "d": "2026-12-17",
+   "s": "fda-drugs",
+   "x": "The FDA has approved Glemway (semaglutide and cagrilintide) subcutaneous injection for weight reduction and long-term maintenance in adults with obesity or adults with overweight with at least one weight-related comorbid condition.",
+   "c": "Regulation"
   },
   {
    "t": "6 GLP-1 safety actions the FDA took in 2026 - Becker's Hospital Review",
@@ -285,6 +334,14 @@ window.FEED={
    "c": "Regulation"
   },
   {
+   "t": "Kentucky Board of Pharmacy warns against unapproved peptides marketed for weight loss, anti-aging - NewsBreak: Local News & Alerts",
+   "l": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZUJGVktuWjhpdEhKM09HTnRxWmZabVZPRFFQSzNSTHNXamVnV2lmdUpJbXF3aWY5d0dFWEc5RTNjSGtuaC1GSU54MTlXWm1ZaGZnUE9pN0FNRmZyX3J6eXpHY3dQU0lwNXltUWNVMDhIekhURzhCU2hKblhkakczWXhTWnZhU0NmLWE2ZVpXRlFKbW9Xa2oyLWxnWEJJNl80QTVqaUcyY19qcUtnbnh3VDlHbUxxV3ZkeHlwZ0laX3ZSb2VLamc4cFItdWY1aDJ4T2FaLWZyZjk1dTVzSHlSX29LLVRFUm9rbVE?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-state",
+   "x": "Kentucky Board of Pharmacy warns against unapproved peptides marketed for weight loss, anti-aging NewsBreak: Local News & Alerts",
+   "c": "Regulation"
+  },
+  {
    "t": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
    "l": "https://www.federalregister.gov/documents/2026/12/15/2026-25439/amendments-to-the-final-rule-regarding-the-list-of-bulk-drug-substances-that-can-be-used-to-compound",
    "d": "2026-12-15",
@@ -315,14 +372,6 @@ window.FEED={
    "s": "usada",
    "x": "USADA announced today that Gregory Quarles, of Ellerslie, Ga., an athlete in the sport of para cycling, has accepted a two-year sanction for an anti-doping rule… The post Para Cycling Athlete Gregory Quarles Accepts Sanction for Anti-Doping Rule Violation appeared first on U.S.…",
    "c": "Safety"
-  },
-  {
-   "t": "What's New Related to Drugs",
-   "l": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-   "d": "2026-12-15",
-   "s": "fda-drugs",
-   "x": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
-   "c": "Regulation"
   },
   {
    "t": "Westwood Laboratories, LLC - 732544 - 12/03/2026",
@@ -869,14 +918,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "Counterfeit Versions of Eye Drops Found in Several States",
-   "l": "http://www.fda.gov/drugs/counterfeit-medicine/counterfeit-versions-eye-drops-found-several-states",
-   "d": "2026-11-30",
-   "s": "fda-drugs",
-   "x": "Counterfeit versions of over-the-counter eye drops have been found in Florida and Georgia in stores serving primarily Spanish-speaking customers. These products also may be in Louisiana, Mississippi, North Carolina and potentially other states.",
-   "c": "Regulation"
-  },
-  {
    "t": "November 30, 2026: Guilty plea for selling “research use only” weight loss drugs as medicines - Partnership for Safe Medicines",
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzX0JUNEJTLWNoTmhELTdESDgwMmtBd3h0bVpSbUFMTVdGcWd0WnA1bWV2TjgwdlNvSXdkaVlRZUpXQ1ZzVnlndy14bG1SVkw5SEZfU0dvbzhJbG4tNmE3b2J5MTFMcUlhSS0w?oc=5",
    "d": "2026-11-30",
@@ -1109,14 +1150,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "Peptide market poised to explode with new Hims and Noom launches - STAT",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOG9MNnp0dzVHOGh6WFV1clhhaXlxTGpKZllpUTN4TUNma2duQTZMNVc4TWZKd2xGZkxfN0dQdHlQSEFicjFDTl9PV21VWXRPTm5RY1FmbEFXNmNTRXZXbFJGT1FsR3J4X2JpRUlHdFdVZVYwYkFGY1Q1UVM0WHJncWczSDNtcWhTeV9BMzI0RExTRUtFb2FVdmJSank0X2FnaGc?oc=5",
-   "d": "2026-11-19",
-   "s": "gnews-state",
-   "x": "Peptide market poised to explode with new Hims and Noom launches STAT",
-   "c": "Regulation"
-  },
-  {
    "t": "Two people from Metairie, others indicted in alleged steroid distribution conspiracy - WGNO",
    "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUFTNmZqZ1MyVVhPY3d4Y2JJaXRZNEs3OWx0cWdDbkgwWVkwUzRDc0h2elNTRGJRdExNcmM0bTVwRHF5QXZxTTdNdnJLeUYwcGFzTjdMMFZCbjZPZTAwM3Q1bHU0WHNSZkp0azJUXzZuSDlkZVJta25FdnM5OFdTV0Vtdm9aRl9tY2J4X2lvNEMtRU02UEFtdE9PSGxnV19GVzZXZEtKMTBPeG5QVkxyc1hn0gG3AUFVX3lxTE5TZ2hhVDhUVl9HSVVJYXBhLTNJalFMOENMdWNPa2d1STJMd0F0WFR4TXlBc051SF9WYVFsdkNOQ0hpR2t1clM4ZWNaNFdlWTI1RUZ4R3lVTjc2NVFGbzlnY2hpOS1zREZzOVRhZjZVZC1vUFNZWlhXVUNVSG0xMFJ4c2FGVUh2V1FiZU52bHQzZGM4V0g0dF8yQ3pjSXlTWWpVUjlSYmlQXzBDRmV5V1ZiSXRuRENiVQ?oc=5",
    "d": "2026-11-19",
@@ -1149,14 +1182,6 @@ window.FEED={
    "c": "Industry"
   },
   {
-   "t": "FTC Warning Letters And Final Transparency In Coverage Rules Mark Latest Steps In Trump Administration’s Healthcare Price Transparency Push - Legal 500",
-   "l": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPaWFKS2hoUEpEcmZORGZyVC1TMVNTNzlmMHV1WHhPTHA1UjRjLXc0Skd3V0lGbDNmTnZwZGtqRGlTUkxKWjV2Q3ZRVnRFVUxpbnY4aHo2WU53dHp3TWtKcnNCLVZYSGlVUGl3UnpCd1g4cms3X01VU2VvR3VnMDhHQlp1NlVRMHVITUVJTld5cTBsaUVJRWNtYjlIZUdxY25QLUhpOEtzLW9tR0Qwb0ZKUTFiVFRoSHFjX3A5d0VObmdkM0oxdkhWOFlJc0UzeTAtaHRQbWx5MjhsUzRTOVYwV1RJUFRRdndqdWczNk5FVS1xampvaDBvanVkN09kTGx5cDBQdDRuYlJLaXMzenNMczlqbVBpUHAwVkw0VThWYjBoN2NJc29RV19IYjNVcTFnUHE4d2Rnemktb1pRSlNxYkt0NWdtVFRWQ0E?oc=5",
-   "d": "2026-11-18",
-   "s": "gnews-state",
-   "x": "FTC Warning Letters And Final Transparency In Coverage Rules Mark Latest Steps In Trump Administration’s Healthcare Price Transparency Push Legal 500",
-   "c": "Regulation"
-  },
-  {
    "t": "AMA opposes HHS proposal to expand access to unapproved peptides - American Medical Association | AMA",
    "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHJCb05ab2JQVk91R1pWWWVTeFNSVnRua3JHalJJTXZqbkx6ZFpwQTVHRmtxd2I5TC15M3B5SzJyUm15b0U2RGhrcjl2OUxlV2tvaXU3ekhJOGtqRDFVODZ0eE1Bckd2QzZHUjJkdi1mblJDQjhvSmFLVUY4MndTZHZuTFo0R2NHTGxYNlJmWkJqUTd4UE00Wnlzc3owQWJ0bHB2Z3J6UTlsZVlKSnk5dFdvMnJ6QQ?oc=5",
    "d": "2026-11-18",
@@ -1171,6 +1196,14 @@ window.FEED={
    "s": "gnews",
    "x": "Hims & Hers is launching five compounded peptide treatments not approved by the FDA Quartz",
    "c": "Industry"
+  },
+  {
+   "t": "Rural Sask. Leaders in Saskatoon for SARM convention - CTV News",
+   "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQW8wamg1emM0X3c5NkM4VWlwUzBaUEVpSVk2T0Y5NUdxdUJ6SGNsTzhRMWlocnNiZmpmR05UU3AwellkaGgxZElDLUd5M0ZCYVF6Vk5nLTNIaEFHWHhhT0FBN2ozWV9yVWhQdDNEX2Nnd2pUSkxxamV4cnR5Z2FoYnpGUk9sckoxNElLeHNsemh2SllUSGN3RC11R3hHZ01RQzJTRw?oc=5",
+   "d": "2026-11-18",
+   "s": "gnews-anab",
+   "x": "Rural Sask. Leaders in Saskatoon for SARM convention CTV News",
+   "c": "Safety"
   },
   {
    "t": "Gold, silver, cash and drugs seized in police sting - Yahoo News Australia",
@@ -1357,14 +1390,6 @@ window.FEED={
    "c": "Industry"
   },
   {
-   "t": "Theft drives up costs across pharmaceutical supply chain - Valor International",
-   "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMk5UVENua2NacmxFWW11OGs1OWpwckt4aW40REhEUFIwOENzV0s0SjNsblBQRzc4MENoLVhSTE04TjZ0aEg0cno3S3ZJaFRZT0VCQmN4cmhDaHVhd3RBeGFlc3dkRkpoYkpfVnUwV2pBei1HRER1Um5aeDlpSWJGeEFSQnRpdnYzelVoRlh0ZjdkZE9HS1BuUV9YQ0UtZTdKb29fdzdLanNhaGNrS01DUkhLRXpjY0hseW4zZkRpVHJmaE5za0kzZXZrYnppTnBa0gHQAUFVX3lxTE8yTlRUQ25rY1pybEVZbXU4azU5anByS3hpbjRESERQUjA4Q3NXSzRKM2xuUFBHNzgwQ2gtWFJMTThONnRoSDRyejdLdkloVFlPRUJCY3hyaENodWF3dEF4YWVzd2RGSmhiSl9WdTBXakF6LUdERHVSblp4OWlJYkZ4QVJCdGl2djN6VWhGWHRmN2RkT0dLUG5RX1hDRS1lN0pvb193N0tqc2FoY2tLTUNSSEtFemNjSGx5bjNmRGlUcmZoTnNrSTNldmtiemlOcFo?oc=5",
-   "d": "2026-11-13",
-   "s": "gnews-anab",
-   "x": "Theft drives up costs across pharmaceutical supply chain Valor International",
-   "c": "Safety"
-  },
-  {
    "t": "Schedules of Controlled Substances: Placement of Oveporexton in Schedule IV",
    "l": "https://www.federalregister.gov/documents/2026/11/12/2026-23075/schedules-of-controlled-substances-placement-of-oveporexton-in-schedule-iv",
    "d": "2026-11-12",
@@ -1379,30 +1404,6 @@ window.FEED={
    "s": "fr-dea",
    "x": "Notice · Justice Department, Drug Enforcement Administration",
    "c": "Regulation"
-  },
-  {
-   "t": "Basildon: Man charged after £67,500 cocaine recovered during warrant - Essex Police",
-   "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQlc0S3QwRVMyY1pmQ19hUnB6RjIyNlp3aWx2bERzbEdwa2pwcjdEYUItRnYycXdBU2tOUWNZWTZDWGZMZjJrTVV4ZkpvaDkxWWRHMXR2ODFkMzJ3aTB4a19ES01CVUFGR3ZaZFd3RUQ2UUlENFpwb3ptemU2TkFNaDZRcW5tTzBzTGNUdklEVEZlQ1hOMk0tbVlxNA?oc=5",
-   "d": "2026-11-11",
-   "s": "gnews-anab",
-   "x": "Basildon: Man charged after £67,500 cocaine recovered during warrant Essex Police",
-   "c": "Safety"
-  },
-  {
-   "t": "Man charged after £67.5k worth of cocaine found at Basildon home - Southend Echo",
-   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNblpiZENJUWowaEJFZW9GcmRrTzlNaDJ3Sjc1dHpJOEZwVjh5ZVRSWG82b2dsdG9aUG1ORWl5SWtBakdvRHgwYlBPc09wMFJfMFcxWF9teDl3VUJwcmo3MXdmRmtPZE1EQUY5UWMwSWlTVDNhdEZ5VnBLN2tsNEx5b3B2OThXRXhDeEd2d0l6R3k4eElR?oc=5",
-   "d": "2026-11-11",
-   "s": "gnews-anab",
-   "x": "Man charged after £67.5k worth of cocaine found at Basildon home Southend Echo",
-   "c": "Safety"
-  },
-  {
-   "t": "Man charged after £67.5k worth of cocaine found at Basildon home - Yahoo News UK",
-   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXVnhCSGNnTGVudXB1MmJWYkt6dldyZEYxY2ZYZjduVkNBT3dRUWdMWmJkQURocGUxZk0zZXMyazNaRy1lcW9mYnk0M1A3S3I5RTNrTng2Ym85UnpBSWFZRmtCeHVianZHUlRfUnZfV3FYdw?oc=5",
-   "d": "2026-11-11",
-   "s": "gnews-anab",
-   "x": "Man charged after £67.5k worth of cocaine found at Basildon home Yahoo News UK",
-   "c": "Safety"
   },
   {
    "t": "Proposed Aggregate Production Quotas for Schedule I and II Controlled Substances and Assessment of Annual Needs for the List I Chemicals Ephedrine, Pseudoephedrine, and Phenylpropanolamine for 2027",
