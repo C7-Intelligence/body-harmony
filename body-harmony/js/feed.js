@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-18T05:34Z",
+ "generated": "2026-12-18T12:57Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 3,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,12 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-18T05:34Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-17T22:13Z"
+   "checked": "2026-12-18T12:57Z",
+   "ok": true,
+   "new": 169,
+   "seen": 191,
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "fda-recalls",
@@ -93,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "fda-consumer",
@@ -105,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -117,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "fr-hhs",
@@ -129,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "doj",
@@ -141,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "usada",
@@ -153,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "mhra",
@@ -165,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "gnews-state",
@@ -177,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "seen": 23,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "gnews-anab",
@@ -189,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
-   "new": 4,
+   "new": 1,
    "seen": 9,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   }
  ],
  "items": [
@@ -227,6 +226,22 @@ window.FEED={
    "d": "2026-12-18",
    "s": "gnews-anab",
    "x": "Local man has been charged with drug trafficking at construction sites Cranbourne Star News",
+   "c": "Safety"
+  },
+  {
+   "t": "What's New Related to Drugs",
+   "l": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+   "d": "2026-12-18",
+   "s": "fda-drugs",
+   "x": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
+   "c": "Regulation"
+  },
+  {
+   "t": "CFMEU member charged with drug trafficking - The Weekly Times",
+   "l": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMHlrdGJBQl9vYi12SkxvTWtvSFdPamQxbnBLSk1wZERtaUFtWkNXS19TcFpfNTJGMm5TZlJwNHFudTJBNmI1bDlwdmRndE9MUGRfRWJaQUhLZlhwWXNFOHpzSDlhMWw0dV9seUY0LTAxMDdaRVFfY1RWbGtWaDczbTBHWk11YUVSc0lOMHE0OXZ6U05Yc0Jlc2R4VEZhT1ZnUlZmaXdCUXZUdFcwbVYzeW1IWGdsQXZETnMxcVoyblRwdUxJWmVLQ2hSTUxoSFFiQTc2aHhGaXlZc1F1VV83V0xCMTlWWUhjcy12RmJsZTVoTnBLdFZYSDcycjRnZkFmUTVrdnNKRFg?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-anab",
+   "x": "CFMEU member charged with drug trafficking The Weekly Times",
    "c": "Safety"
   },
   {
@@ -270,19 +285,19 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "What's New Related to Drugs",
-   "l": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-   "d": "2026-12-17",
-   "s": "fda-drugs",
-   "x": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
-   "c": "Regulation"
-  },
-  {
    "t": "FDA Approves New Fixed-Dose Combination Therapy for Weight Reduction and Long-Term Maintenance",
    "l": "http://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
    "d": "2026-12-17",
    "s": "fda-drugs",
    "x": "The FDA has approved Glemway (semaglutide and cagrilintide) subcutaneous injection for weight reduction and long-term maintenance in adults with obesity or adults with overweight with at least one weight-related comorbid condition.",
+   "c": "Regulation"
+  },
+  {
+   "t": "16 Hospitalized in Australia After Taking Unapproved Retatrutide Products, Report Says - SSBCrack",
+   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2djUUUzY3g5QmgxdDhiTVZlaHBUTTFXTWlDS2tXdjYyTUVPOUVxRjhIOXF1U1lGOEJVT2xMNmFnQVBWRHB2THB0QlZuTTRIbGYyY1Y5Q2loSVFzQ21jOFAwb0Jmd0M1QWVJZVZLbXVqeWQ2MFplUkpyQlhhMVJwSUx0YU83X0tUMUM4bXExMHFoa0VwMUcxMkRSNlROT0lQcUp4Z2p2VGlWdUp3bUdJU0h3?oc=5",
+   "d": "2026-12-17",
+   "s": "gnews-state",
+   "x": "16 Hospitalized in Australia After Taking Unapproved Retatrutide Products, Report Says SSBCrack",
    "c": "Regulation"
   },
   {
@@ -1118,14 +1133,6 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "BofA cuts Hims and Hers stock price target on Kentucky peptide ban - Investing.com",
-   "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLUVZdElCUGhQdThwbzQtbnpFYmd5NGoxck10aHNQX0R2X2JoTnNFZi02bkMtNjRzM2FRQjhEdlZTV0Nrc3ZWRGZTYUdyazgteklTR3lRUkVWeUs2YkR5X1hTUU5WZE9KcjduSWo0VkJDQUFqTFM0NnA1cmktZU5KeWJKaHNaTTdDS19yQ2NaREgxT0o3bGlWTzNfZkpwSjdlelUtZVVEb1hxbE9EcWhtNURCRzYyUW9DREQ1OGFHRmRZV3Rj?oc=5",
-   "d": "2026-11-20",
-   "s": "gnews-state",
-   "x": "BofA cuts Hims and Hers stock price target on Kentucky peptide ban Investing.com",
-   "c": "Regulation"
-  },
-  {
    "t": "peptide compounding may curb gray market but broaden demand - Nutrition Insight",
    "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEw3MUxickJoSlNpYWJjcTdvRVo5U2NOUFpCNkZYVHZuRFdSdG0tNnBYLUdUcTlSOTZidG5JbTFBRzVQTUk5ZUN1d2diVVVTWHNMNHlKUnpvUVRTVmFicHlpeGdzODViVlQwM01pUmUtTTY2eEtvaTR0bjE2QTkxT0h3RUpXUnZvUEVNN2RkRQ?oc=5",
    "d": "2026-11-19",
@@ -1235,14 +1242,6 @@ window.FEED={
    "d": "2026-11-17",
    "s": "gnews-anab",
    "x": "Hundreds of parcels containing suspected illegal peptides seized at border RNZ",
-   "c": "Safety"
-  },
-  {
-   "t": "Pyrros Dimas’ Brother Odysseas Faces Magistrate Over 871 Seized Preparations - Greek City Times",
-   "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUzI2TnJGbEdzUWRNMThFSENlRkhIa25lYnlYWEhlVEpzVlJJQnozWGZ3T09EbTV3TVZDQUNEUlAzV01lY21haDNxTXRNYno4cHVwa1FtWmpTVE1neTJKSkw1R3JPd1h0LWFLTGVQQzBJM21jYmVNZENLSTUwc0J3VTJ6UWtvT2F2Sjl2VHF2R1FVUQ?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews-anab",
-   "x": "Pyrros Dimas’ Brother Odysseas Faces Magistrate Over 871 Seized Preparations Greek City Times",
    "c": "Safety"
   },
   {

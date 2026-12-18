@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-18T05:34Z",
+ "generated": "2026-12-18T12:57Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
-   "new": 106,
-   "seen": 140,
-   "lastOk": "2026-12-18T05:34Z"
+   "new": 110,
+   "seen": 141,
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "epmc",
@@ -19,12 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-18T05:34Z",
-   "ok": false,
-   "error": "HTTP Error 503: ",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-17T22:13Z"
+   "checked": "2026-12-18T12:57Z",
+   "ok": true,
+   "new": 19,
+   "seen": 45,
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-18T05:34Z"
+   "new": 1,
+   "seen": 1,
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   },
   {
    "id": "gnews-gh",
@@ -56,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-18T05:34Z",
+   "checked": "2026-12-18T12:57Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-18T05:34Z"
+   "lastOk": "2026-12-18T12:57Z"
   }
  ],
  "items": [
@@ -78,6 +77,30 @@ window.FEED_ART={
    "d": "2026-12-18",
    "s": "gnews-a",
    "x": "‘Expect to be caught’: TGA gets tougher on peptides Medical Republic",
+   "c": "Industry"
+  },
+  {
+   "t": "Many injectable peptides aren't approved or backed by science. But men and boys are flocking to them - CBC",
+   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrdDBZemJtUGFHdHRtUzFjN1VVOHVYN1pnSVp0Wm9iS2o5Z1N0Rk03RXdsVHlwVHU1SjB2b3BtSENHNzJtSTRRZm9mNC1hQ1hZYkZxSXpTeWxDSUpRRlZpRW1ibVk0SlZ3Z2stMnc3Sks1UQ?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-a",
+   "x": "Many injectable peptides aren't approved or backed by science. But men and boys are flocking to them CBC",
+   "c": "Industry"
+  },
+  {
+   "t": "Lilly’s retatrutide produced greater weight loss than tirzepatide in topline phase 3 TRIUMPH-5 results - 2 Minute Medicine",
+   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbW91YmlxYUR3TkFscHRmU21wbnF1RlhIdklSZzN0SjJRWXlQWEI1aWJFNGRfQXF2QWNlTHc3YXQxVXV4NmdPc1h0c0c3dmJmMmVRV0M4ZTdyZjNsRkdrQnJ2YnZIN000NjRKSGJkV0lhZk1SNS1JX3I4bV9pa1k4TWtTblFIeE1vUy1KQUlJd1NJZjAwcGR5N0tUa0J2WGZ6UmtKOGduZVhMa1JEejFqbXlneDB2amhxZjQ3bWNMY1owZFVLSGJCRms3UmV2aEU?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-a",
+   "x": "Lilly’s retatrutide produced greater weight loss than tirzepatide in topline phase 3 TRIUMPH-5 results 2 Minute Medicine",
+   "c": "Industry"
+  },
+  {
+   "t": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+   "l": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+   "d": "2026-12-18",
+   "s": "stat",
+   "x": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
    "c": "Industry"
   },
   {
@@ -111,6 +134,22 @@ window.FEED_ART={
    "s": "gnews-gh",
    "x": "10 Cheapest Online Tirzepatide Providers Without Insurance (2027) Forbes",
    "c": "Industry"
+  },
+  {
+   "t": "USA Peptide Depot Expands Nationwide Access to Premium Research Peptides - Greater Milwaukee Today",
+   "l": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdFAyRFhsc0Q5c1NzeGxfbTk5QUxaVE1wbGxkY1JfdVAta1pjblNERFZlN0NjSnF2dFpHQUJoUVJUTXY4WmFpaDVIRUtYb3k3VFpPOExTc2Ywb2pSM1JubWloQk80X3pGRE4zb19IT0V4WlR5N1BibjRtNGlza3ZEVnJpdGVVbG1zdnFIQ2ZiLUJMN1EtSmhJenMwY2pydkhOLWJzMXY4LWRuR0QzcG5kNGdJWHdCdllrOTc2TUdpcW95U2JWc0ZYanR0S1lGNmFlQWh1Sm4wNWJ4cG42Q0oyRGtUQ09FeW9NMHdMMElkS2dXU0s1cURicTlwY0lsUE9DbXcxTm13S2w?oc=5",
+   "d": "2026-12-17",
+   "s": "gnews-a",
+   "x": "USA Peptide Depot Expands Nationwide Access to Premium Research Peptides Greater Milwaukee Today",
+   "c": "Industry"
+  },
+  {
+   "t": "Chronic Pain: The Rising Obesity-related Comorbidity.",
+   "l": "https://doi.org/10.1007/s13679-026-00782-9",
+   "d": "2026-12-17",
+   "s": "epmc",
+   "x": "Curr Obes Rep · Bezerra A, Mohamed KE, Rombach J, Bay-Jensen AC, Karsdal MA, Henriksen K.",
+   "c": "Research"
   },
   {
    "t": "Savannah doctor weighs in on risks and benefits of peptide use - WTOC",
@@ -193,6 +232,22 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Biologic or not? The retatrutide debate through a clinician's lens.",
+   "l": "https://doi.org/10.1080/14712598.2026.2780985",
+   "d": "2026-12-16",
+   "s": "epmc",
+   "x": "Expert Opin Biol Ther · Ferjan S, Janić M.",
+   "c": "Research"
+  },
+  {
+   "t": "Obesity: Epidemiology, Risk Factors, Molecular Pathogenesis, Therapeutic Interventions, and Future Perspectives",
+   "l": "https://europepmc.org/article/PMC/PMC13877732",
+   "d": "2026-12-16",
+   "s": "epmc",
+   "x": "MedComm (2020) · Zhang X, Zhan H, Shu L, Yang B, Zhang W, Zhou X, Li Z, Feng J, Zhang Z.",
+   "c": "Research"
+  },
+  {
    "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
    "d": "2026-12-15",
@@ -214,14 +269,6 @@ window.FEED_ART={
    "d": "2026-12-15",
    "s": "epmc",
    "x": "NPJ Metab Health Dis · Vadukoot Lazar M, C S Menon A, Thomas J.",
-   "c": "Research"
-  },
-  {
-   "t": "Biologic or not? The retatrutide debate through a clinician's lens.",
-   "l": "https://doi.org/10.1080/14712598.2026.2780985",
-   "d": "2026-12-15",
-   "s": "epmc",
-   "x": "Expert Opin Biol Ther · Ferjan S, Janić M.",
    "c": "Research"
   },
   {
@@ -409,12 +456,20 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Biased Agonism and Receptor Trafficking in Incretin-Based Therapeutics: From Molecular Mechanisms to Clinical Translation.",
+   "t": "Biased agonism and receptor trafficking in incretin-based therapeutics: From molecular mechanisms to clinical translation.",
    "l": "https://doi.org/10.1016/j.diabet.2026.101817",
    "d": "2026-12-12",
    "s": "epmc",
    "x": "Diabetes Metab · Wen S, Xu Z, Dong M, Chen L, Xu C, Yuan Y, Li Y, Ren Y, Zhou L, Li J.",
    "c": "Research"
+  },
+  {
+   "t": "Could Dissolving Peptide Strips Become an Alternative to Needles and Vials? What the Science Says So Far - Trend Hunter",
+   "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHk3eTFodzFGN0tjdlk4V2JyTm40YUZxSXUxMmt1bzhhUU9UQUNFYVZEaEh6U1FNQnVBVkxyZmNkT3IzZzVWM1c2LVZpRkJZakZ3OVhwN2dLMVZQQ3M5X2ZIUms2WWJodDdtc0psTkZ5cHFhZnlsenVjYjRnYlYtS1ZwUll4UV9xLVREQ2liQjlZM2UwRXFhQ0E0LTdCZVlVVXQ4Ykg2SjYtX0E?oc=5",
+   "d": "2026-12-12",
+   "s": "gnews-a",
+   "x": "Could Dissolving Peptide Strips Become an Alternative to Needles and Vials? What the Science Says So Far Trend Hunter",
+   "c": "Industry"
   },
   {
    "t": "PROJECT: BLACK MARKET GLP-1 MEDICATIONS - SUSPECT ARRESTED - Mike Bolhuis Specialised Security Services",
@@ -446,14 +501,6 @@ window.FEED_ART={
    "d": "2026-12-11",
    "s": "gnews-a",
    "x": "Aussie mums accused of giving teens black-market peptides for sport Daily Mail",
-   "c": "Industry"
-  },
-  {
-   "t": "Does Retatrutide Make You Tired? Yes, It’s a Possible Effect - GoodRx",
-   "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcG5WX0VxaEloUTNJa2VpbGZqZWhuQXVhRl9HX3dQQlRxNTZ5RUVNVlNxNnlUWFdweHpBRmp4M09leVJ5Qk0zVktLTXdoOU9TNFNKaWhmbkNOVnVKQkxMY05mSmhTMlFRb1VTUlNNQkhHUjg5UVlvUVhJNld2Ty1kZkNJTQ?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "Does Retatrutide Make You Tired? Yes, It’s a Possible Effect GoodRx",
    "c": "Industry"
   },
   {
@@ -510,30 +557,6 @@ window.FEED_ART={
    "d": "2026-12-11",
    "s": "gnews-a",
    "x": "The promise—and potential perils—of peptides EurekAlert!",
-   "c": "Industry"
-  },
-  {
-   "t": "All aboard the peptide train - Healthcare Brew",
-   "l": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GdWR5VWx3QUFRRWNGUXllUVBiaWhJRDBpWk5YNVFRa0dGaVpEOFY0RUdFb084MTJVS3hzVm9pU1VFV3Q4V0JqYUw2RlNSbnB1eGNNMVRQRHlNS3JybFNiUTBrMk5hSTNtbktNd0Q0NndTbFVad2c?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "All aboard the peptide train Healthcare Brew",
-   "c": "Industry"
-  },
-  {
-   "t": "Data Augmentation Helps Prosit Predict Unseen Peptide Modifications - Bioengineer.org",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUo4Vll3MjRPNjB0M2IxWGRCUktHdDdVRGsyNHZZNWVxT3BHNVZPcmllX3BmNVFabHNac3laRVdWaU4xb2hQZklQRWl4d0dBWkJZcWx6VmR0bWJ0QTlscmRtSEFJcGpCbm5ZU1ktdkFXSmJFSm9BdkxIM2hOSngxS0lVbmRKMEU3bkdicTJNbE5QNjNqVVBZ?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "Data Augmentation Helps Prosit Predict Unseen Peptide Modifications Bioengineer.org",
-   "c": "Industry"
-  },
-  {
-   "t": "Ministry of Health warns against unlicensed peptide products sold online - Times of Oman",
-   "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFNmMzItSFNXQ3VxWEo4NzVSSkN2cW81XzlKeHZYME1ubFlPb3NlUE5tWWttaTY1V2xsRzM2ZXA4YndhTmxBUDdMd0w5SUNHQWhKMG9Sa3R0MVJDN2RacFRlRzZjN2FGaEVwSFZyZkRYSWNseVhzM0dkeVpDcW1KQXQ2WUdCZC1aRnhXZVJXYmpPR3FKeEZtdjBqdUV3WG1iMlViVDctOXF4a25WZzdodA?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "Ministry of Health warns against unlicensed peptide products sold online Times of Oman",
    "c": "Industry"
   },
   {
@@ -937,6 +960,14 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "Diabetic Panvascular Disease: Pathological Mechanisms, Guideline-Directed Pharmacotherapy, and Emerging Drug Targets.",
+   "l": "https://doi.org/10.1111/1753-0407.70313",
+   "d": "2026-12-01",
+   "s": "epmc",
+   "x": "J Diabetes · Zhu P, Sun J, Ben M, Chen Y, Yu J, Hu Y, Zhou X.",
+   "c": "Research"
+  },
+  {
    "t": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and…",
    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEN2X1RNbzI1RE10QzVhb1VUaU80VUlDdFhvZjFWOXpqeW1GVVcxb05HdUtiM2ZIaVZDNGZJTDBBR2c2UUFTNS1pLUN2cWNLcl9BaGNXQ05CcUtPYTNrV0dOdE9mc2dZLW1wV05UNVQ5TUN1dklQTGNITHFqZEp3Zkl4OU5tdld2ak1lRUlIaVJOQ3RSUldCOW5SZVl1d0NHcnltNkwtY1loLWhMVFJ3?oc=5",
    "d": "2026-11-30",
@@ -953,36 +984,12 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Pectoralis major tendon repair demonstrates good clinical outcomes and satisfaction, though lingering strength deficits at 12 months post-surgery: A case series.",
-   "l": "https://doi.org/10.1016/j.jisako.2026.101257",
-   "d": "2026-11-26",
-   "s": "epmc",
-   "x": "J ISAKOS · Ebert JR, Edwards PK, Malik SS, D'Alessandro PA.",
-   "c": "Research"
-  },
-  {
    "t": "Living Better, Longer - City Lifestyle",
    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VQ0VJaDdWLWV1eE5MQUZIX0VrTDIzNF9MY1VfaDZyQjRpQjZLYWhvY1lHWEN6U0Rnei0ta3pWRUhHckphaDYwSnFzVlBaRUVNc0R4d3lpRUJaM09takpzdFc1YURhUQ?oc=5",
    "d": "2026-11-25",
    "s": "gnews-gh",
    "x": "Living Better, Longer City Lifestyle",
    "c": "Industry"
-  },
-  {
-   "t": "Sexual Health and Intentions to Use Anabolic-Androgenic Steroids Among Boys and Men.",
-   "l": "https://doi.org/10.1007/s10508-026-03568-1",
-   "d": "2026-11-25",
-   "s": "epmc",
-   "x": "Arch Sex Behav · Ganson KT, Testa A, Piatkowski T, Nagata JM.",
-   "c": "Research"
-  },
-  {
-   "t": "Prevalence and Correlates of Appearance- and Performance-Enhancing Drugs and Substances Use among a Population-Based Sample of Canadians: A Cross-Sectional Survey, 2026.",
-   "l": "https://doi.org/10.1016/j.annepidem.2026.110323",
-   "d": "2026-11-25",
-   "s": "epmc",
-   "x": "Ann Epidemiol · Ganson KT, Canada MHR, Obied N, Piatkowski T, Testa A, Nagata JM.",
-   "c": "Research"
   },
   {
    "t": "STAT+: Alaskan hospitals use AI to improve stroke care, peptides go mainstream, and RSNA 2026",
