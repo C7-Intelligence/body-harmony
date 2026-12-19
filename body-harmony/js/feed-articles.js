@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-19T05:25Z",
+ "generated": "2026-12-19T12:27Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T05:25Z",
+   "checked": "2026-12-19T12:27Z",
    "ok": true,
-   "new": 112,
+   "new": 110,
    "seen": 145,
-   "lastOk": "2026-12-19T05:25Z"
+   "lastOk": "2026-12-19T12:27Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-19T05:25Z",
+   "checked": "2026-12-19T12:27Z",
    "ok": true,
    "new": 17,
    "seen": 45,
-   "lastOk": "2026-12-19T05:25Z"
+   "lastOk": "2026-12-19T12:27Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T05:25Z",
+   "checked": "2026-12-19T12:27Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-19T05:25Z"
+   "lastOk": "2026-12-19T12:27Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T05:25Z",
+   "checked": "2026-12-19T12:27Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-19T05:25Z"
+   "lastOk": "2026-12-19T12:27Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +55,22 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T05:25Z",
+   "checked": "2026-12-19T12:27Z",
    "ok": true,
-   "new": 1,
-   "seen": 10,
-   "lastOk": "2026-12-19T05:25Z"
+   "new": 0,
+   "seen": 8,
+   "lastOk": "2026-12-19T12:27Z"
   }
  ],
  "items": [
+  {
+   "t": "Eli Lilly’s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial - 2 Minute Medicine",
+   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnh3WmZhaHVLUnFZSHBnTHRURGhRUU5XUUVHejFkM1pIbjNmM2V6MFJVVjBYZ0NWb2dqYmpzYmhuaHA1S3RqYzBuWlZYLWNHZXdBOE45NWhRYm9pWm9KeHItOTRNUS1KXzBKUG1na2E2b3RyVmRESVN1R0RhbllyREU3ZEppR0dSREVLTmNob29kTkIycC1HLW5BVV9WZ1NBcHpVclo0SjhYQVZmMzVGTl81ZDRSTXJ4UU1iMlRCMnZfMlE5YmxjUnBRTm0?oc=5",
+   "d": "2026-12-19",
+   "s": "gnews-a",
+   "x": "Eli Lilly’s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial 2 Minute Medicine",
+   "c": "Industry"
+  },
   {
    "t": "Blue dye found in place of unapproved peptide in TGA testing - ABC News & Headlines – Australian Broadcasting Corporation",
    "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTG5tUXdLM1VXTlJ1TWVmelo0Sm5LVWROLUhpTVVxYV9VdEdDQWdxcENxUFFtbVJzMjlnVHNub2d3RXBlY3dveDdxTGNRalYwUjFGa1Izc3RCQzZXbmROOUFEcUxmSk9ZZk5vWEhxVTJrMm5wMDRBMTNpUDJuRHZvSnducUFWYjRyc1pwQXV1M3Y?oc=5",
@@ -221,6 +229,14 @@ window.FEED_ART={
    "d": "2026-12-17",
    "s": "epmc",
    "x": "Diabetes Obes Metab · Clark CJ, Barton MS, Reynolds AP, Bower GW, Fletcher RG, Roeth E, Heggie JR, Johnston MM, Reynolds PR, Bikman BT.",
+   "c": "Research"
+  },
+  {
+   "t": "Comparing 3D HepaRG Spheroids and Liver S9 Fractions for Predicting Human Metabolism of Approved DPP-4 Inhibitors and MK-0626 in Preventive Anti-Doping Research.",
+   "l": "https://doi.org/10.1002/ansa.70122",
+   "d": "2026-12-17",
+   "s": "epmc",
+   "x": "Anal Sci Adv · Alhalabi H, Peters I, Naumann N, Thomas A, Thevis M.",
    "c": "Research"
   },
   {
@@ -565,14 +581,6 @@ window.FEED_ART={
    "d": "2026-12-11",
    "s": "gnews-a",
    "x": "Ministry of Health warns against unlicensed peptide injections sold online Times of Oman",
-   "c": "Industry"
-  },
-  {
-   "t": "Aussie mums accused of giving teens black-market peptides for sport - Daily Mail",
-   "l": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOU1pCMGFTbDZaWEJseHVLcGtUdlNPRmlheUZucVgycjMwQlVibkxlVGp2NUc0QUtQeGxJTzUyVmQ0WDdLcU5sXzBxSEwtYjlJblJramlaeGpaZjdwUGtGM0dWalk3Q2FzRFVQVjdJdkRLUE5aeTNWRlhObzFVbE1KekppY1d5S1R2ZE11cml2cDZSOVlJQkpTenBsUUVJd0E2Ykhkc1FwdmhBRE9XQkl3Zm05dTFKbThCUXNCRmhiYmppR2xzVndhQ0c2UkJsRE5wbGRBd3hlekFTeWpxTGFpcFVMMmNpQ2dhazZiS1N6TldjTFcxM3FFZkJJSk5mRFdwNmlVVmM0Yzhkd2Fici1uUTQwUTRpQjFwYXEzdWxQX3YxTVU0QXA1aWdrUQ?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "Aussie mums accused of giving teens black-market peptides for sport Daily Mail",
    "c": "Industry"
   },
   {
@@ -973,14 +981,6 @@ window.FEED_ART={
    "d": "2026-12-01",
    "s": "epmc",
    "x": "Biology (Basel) · Zhang Q, Yang M, Shen K, Lu X, Chen F, Wang M.",
-   "c": "Research"
-  },
-  {
-   "t": "Computational Prediction of a Putative UL144–MOTS-c Interface: A Comparative Structural Modeling Study with Human TNFRSF14",
-   "l": "https://europepmc.org/article/PMC/PMC13860973",
-   "d": "2026-12-01",
-   "s": "epmc",
-   "x": "Molecules · Büttiker P, Boukherissa A, Stefano G, Anders M, Raboch J, Weissenberger S.",
    "c": "Research"
   },
   {
