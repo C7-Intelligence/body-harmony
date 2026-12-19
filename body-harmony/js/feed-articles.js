@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-19T12:27Z",
+ "generated": "2026-12-19T21:27Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
-   "new": 110,
-   "seen": 145,
-   "lastOk": "2026-12-19T12:27Z"
+   "new": 111,
+   "seen": 143,
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
-   "new": 17,
+   "new": 16,
    "seen": 45,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
-   "seen": 8,
-   "lastOk": "2026-12-19T12:27Z"
+   "seen": 7,
+   "lastOk": "2026-12-19T21:27Z"
   }
  ],
  "items": [
@@ -149,6 +149,14 @@ window.FEED_ART={
    "d": "2026-12-18",
    "s": "gnews-a",
    "x": "Peptides and Compounding Pharmacies: 2026 Review/2027 Outlook PharmTech.com",
+   "c": "Industry"
+  },
+  {
+   "t": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides - The Guardian",
+   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFZGb29YbXV4bnplS2k0THJYWEw5TG80cmtSYlIyRi1QQkVNaU1rZkkxNnlWR1JNcXZKQlBLOG85MGZuSzd6Y29vWHJvM2VsZlBEUXVyVk9qdGlZbVVXVWNYN0JFTFBqRGgtM0ZvZVZ6NWRrRkJBNXAwMmVCczZOc1JxMVNpZ05BaTczamRiVlhhWUpYMDI2RmNmRHVjRUF4cFE?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-a",
+   "x": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides The Guardian",
    "c": "Industry"
   },
   {
@@ -573,14 +581,6 @@ window.FEED_ART={
    "d": "2026-12-11",
    "s": "gnews-a",
    "x": "Vesalius begins US manufacturing of peptide APIs at Celularity facility Manufacturing Chemist",
-   "c": "Industry"
-  },
-  {
-   "t": "Ministry of Health warns against unlicensed peptide injections sold online - Times of Oman",
-   "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGtqWTloaVNZNl9SQUpVMllfamJUWlVlVFJ4bGNEOXVHSkFNOFRJbXgtTUlteW9qcjlvaDVCS3pkOExPUmZoT3ZMUGNQb0NUcVZHcmN5ZTVSU3dhbUZxWWppaTlrcG91RWFZZEdwaEExQjBRaVd6UEgxdkRVbWdfeGhlbE1qQXJMLW4zWlYxVWFPamNRQUVxNmZCM0hOY3hiUnlKd2JaTW95M1pIakJSVUJuMA?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "Ministry of Health warns against unlicensed peptide injections sold online Times of Oman",
    "c": "Industry"
   },
   {

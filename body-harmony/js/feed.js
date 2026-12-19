@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-19T12:27Z",
+ "generated": "2026-12-19T21:27Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 5,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
-   "new": 15,
+   "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 170,
-   "seen": 191,
-   "lastOk": "2026-12-19T12:27Z"
+   "seen": 192,
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-19T12:27Z"
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
-   "new": 2,
-   "seen": 26,
-   "lastOk": "2026-12-19T12:27Z"
+   "new": 3,
+   "seen": 27,
+   "lastOk": "2026-12-19T21:27Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-19T12:27Z",
+   "checked": "2026-12-19T21:27Z",
    "ok": true,
    "new": 0,
-   "seen": 11,
-   "lastOk": "2026-12-19T12:27Z"
+   "seen": 10,
+   "lastOk": "2026-12-19T21:27Z"
   }
  ],
  "items": [
@@ -901,6 +901,14 @@ window.FEED={
    "c": "Safety"
   },
   {
+   "t": "HHS says certain peptides can be compounded . . . for now; Kentucky says not so fast - BioXconomy",
+   "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3dKR0t2N1c0ZkJPQkdBcGl3NncwcnoyRkt3T0xMWVN0VkZxV2RhYlpmaF9FU2RydU5KclBVTU45dEcyb3lXbjZBVDlFRFhWT2hyS0cxMkxPWnRYRERwWmZ1Q3BZQWZjV1FYU2xiTER1QVRqWHdiYVNWQUxsLXR4S3E4X2U4VDRXM0lPYjFIc2lpcFQxV2VOZUpZOTF2bWxoNzl4QVJXSUNjZjNGTnBn?oc=5",
+   "d": "2026-12-04",
+   "s": "gnews-state",
+   "x": "HHS says certain peptides can be compounded . . . for now; Kentucky says not so fast BioXconomy",
+   "c": "Regulation"
+  },
+  {
    "t": "Outin Futures Corp - 684688 - 11/18/2026",
    "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-11182026",
    "d": "2026-12-03",
@@ -1131,14 +1139,6 @@ window.FEED={
    "s": "gnews-anab",
    "x": "Waikato cocaine kingpin's UK accomplice forfeits $108,000 after international drug bust Waikato Times",
    "c": "Safety"
-  },
-  {
-   "t": "Peptides: HHS Announces Limited Enforcement Discretion For Compounding Of Six Peptides - Legal 500",
-   "l": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNa0pQY3cyRS1wTEFxbFBIMjJkeklmNHZTLXdiMTd0NURYNVRQdkN5SVBfbmFPLVU3WmxNcGwtSkRvazc3RzFJWXN2T1EtbF80enluTVN5bUJLVWdJcjhfYm9FWXBzaEZoX2N6Nmhpcks5MEtINGtlekhVN05nTUg1bzlKNUV5QUgwaGV5aDA2OUJDT2pCZjRYb2s2bkZTaTlsSXZfZjJteE5QS1ItckJXS3MyOXlUdlFyZUQxb1pDMnVuLW5KdWdBVE9zandpZ0ZzR0RENndkMnktclNuai1NUGNvLXhfakhZZ3NkbEVRV1hSdE15N0RZYVp0NXkxZWl1VHU0?oc=5",
-   "d": "2026-11-22",
-   "s": "gnews-state",
-   "x": "Peptides: HHS Announces Limited Enforcement Discretion For Compounding Of Six Peptides Legal 500",
-   "c": "Regulation"
   },
   {
    "t": "Greenwich Rx Issues Voluntary Nationwide Recall of Compounded Sterile Products Due to Lack of Sterility Assurance",
