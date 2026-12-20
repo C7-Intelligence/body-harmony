@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-20T12:33Z",
+ "generated": "2026-12-20T21:44Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 5,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
-   "new": 170,
+   "new": 169,
    "seen": 192,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
-   "seen": 25,
-   "lastOk": "2026-12-20T12:33Z"
+   "seen": 26,
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
-   "new": 0,
-   "seen": 9,
-   "lastOk": "2026-12-20T12:33Z"
+   "new": 1,
+   "seen": 10,
+   "lastOk": "2026-12-20T21:44Z"
   }
  ],
  "items": [
@@ -211,14 +211,6 @@ window.FEED={
    "s": "gnews-anab",
    "x": "Local man has been charged with drug trafficking at construction sites Berwick Star News",
    "c": "Safety"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-19",
-   "s": "gnews",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
-   "c": "Industry"
   },
   {
    "t": "Temporary Cover, Not Immunity In Enforcement Discretion, Experts Warn As Peptides Policy Looms - HBW Insight",
@@ -306,6 +298,14 @@ window.FEED={
    "d": "2026-12-18",
    "s": "gnews-anab",
    "x": "Over 1,200 used syringes, large cache of steroids seized from Kozhikode gym trainer’s rented house The South First",
+   "c": "Safety"
+  },
+  {
+   "t": "CFMEU member charged with drug trafficking - Yahoo News Australia",
+   "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNF8ySFJPWFRPS0xyMHVOLUJwUWhRc2tJQkZSYnVQN2lxQ2F4SXhFWmNaWVRwdkh1MmpyWUtTTXBKSHFqLXZVNWc4Y085b0YzWk1JVnk5TjRyNkdlLVJpMFVXSncySnVoYjZuMTVsMGdjcHQ5VEJwME9EUzMtTU1YMkwtc1c?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-anab",
+   "x": "CFMEU member charged with drug trafficking Yahoo News Australia",
    "c": "Safety"
   },
   {
@@ -1261,14 +1261,6 @@ window.FEED={
    "c": "Safety"
   },
   {
-   "t": "Gold, silver, cash and drugs seized in police sting - Yahoo News Australia",
-   "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45dmU2OWF2VDhnX25IVFNjYUpoLXBfaDZQbVNRb1ZtMzRpSmN0MU5XWm9fczByMW9iRkU4eExmZDRKSnludVEyS0lTNHFWWFNkM3Q5V1kwd19HS1lHYzZsaktwWU9YZnB3T2lPeFFwQ2FSVXpNWDBNcG1R?oc=5",
-   "d": "2026-11-17",
-   "s": "gnews-anab",
-   "x": "Gold, silver, cash and drugs seized in police sting Yahoo News Australia",
-   "c": "Safety"
-  },
-  {
    "t": "Rulemaking To Provide That N-acetyl-L-cysteine Is Not Excluded From the Dietary Supplement Definition",
    "l": "https://www.federalregister.gov/documents/2026/11/17/2026-23351/rulemaking-to-provide-that-n-acetyl-l-cysteine-is-not-excluded-from-the-dietary-supplement",
    "d": "2026-11-17",
@@ -1394,6 +1386,14 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means Cottage Grove Journal",
+   "c": "Industry"
+  },
+  {
+   "t": "Are peptides legal now? What the new HHS policy really means - Stacker",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODRtVDNrX1l3R3lhN3FPM0FmcGRtQWRycy1XUWlzRFNDZGhIcHQyZXlsVGp3S21FdEpyMnZiTUtleGtYWm1EaGloUzlTR0FJeVVqamdtVl9XYnZvUXpHZGZBcmo1MFhKU2JTRy1adXVKOHdidUhRVEdKWEtZNXJxVWx6NzZJVWthckVJa0oySFUzSFFOc040?oc=5",
+   "d": "2026-11-16",
+   "s": "gnews",
+   "x": "Are peptides legal now? What the new HHS policy really means Stacker",
    "c": "Industry"
   },
   {

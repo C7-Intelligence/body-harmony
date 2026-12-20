@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-20T12:33Z",
+ "generated": "2026-12-20T21:44Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
-   "new": 109,
-   "seen": 143,
-   "lastOk": "2026-12-20T12:33Z"
+   "new": 107,
+   "seen": 142,
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 16,
    "seen": 45,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +55,22 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T12:33Z",
+   "checked": "2026-12-20T21:44Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-20T12:33Z"
+   "lastOk": "2026-12-20T21:44Z"
   }
  ],
  "items": [
+  {
+   "t": "Video: Ali Krzyszton claims school kids are now using peptides - Daily Mail",
+   "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDZzelQ3VDctd2piSU9IbFhva0pQQWt4RDY1Rm5NS01aY1V6VU10VFF2RFl2bmRBZzNfc3QyRlRZOExfbEVrV1FwZG1TR3JoV1VxZGJiSmpzNWJPWEJtYXlMZXlMcGxwOHA4OG5GaTdfNWNnWXdOd29UeXB6V1A4MF8wR3ZQZEJpdkV2M1ctV0VJbVkySE5mOHB3aEJFN2RpUHo4a0VhZjB0TzhvQmFmTjFVdlZ0Zw?oc=5",
+   "d": "2026-12-20",
+   "s": "gnews-a",
+   "x": "Video: Ali Krzyszton claims school kids are now using peptides Daily Mail",
+   "c": "Industry"
+  },
   {
    "t": "Eli Lilly’s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial - 2 Minute Medicine",
    "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnh3WmZhaHVLUnFZSHBnTHRURGhRUU5XUUVHejFkM1pIbjNmM2V6MFJVVjBYZ0NWb2dqYmpzYmhuaHA1S3RqYzBuWlZYLWNHZXdBOE45NWhRYm9pWm9KeHItOTRNUS1KXzBKUG1na2E2b3RyVmRESVN1R0RhbllyREU3ZEppR0dSREVLTmNob29kTkIycC1HLW5BVV9WZ1NBcHpVclo0SjhYQVZmMzVGTl81ZDRSTXJ4UU1iMlRCMnZfMlE5YmxjUnBRTm0?oc=5",
@@ -573,14 +581,6 @@ window.FEED_ART={
    "d": "2026-12-11",
    "s": "gnews-a",
    "x": "PROJECT: BLACK MARKET GLP-1 MEDICATIONS - SUSPECT ARRESTED Mike Bolhuis Specialised Security Services",
-   "c": "Industry"
-  },
-  {
-   "t": "Vesalius begins US manufacturing of peptide APIs at Celularity facility - Manufacturing Chemist",
-   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTVEdGNjYVJiZERVZ2l1NHpyVklxdGhhcHNTNVFhc3Y3NHJBOENGTHN0bW5hQ0U4Sk1ZWHQ3b2pvX0gxRTIyY1VDYkFoTVFBYkxwY1o4M3N2dlMxT1dSaUZ5Z2draWlqUHpRWnBpRTBhbkR4ZGdTS0VqaF8zRnZiS1puanVuZU5FaWhjRERjS3JKeXJW?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "Vesalius begins US manufacturing of peptide APIs at Celularity facility Manufacturing Chemist",
    "c": "Industry"
   },
   {
