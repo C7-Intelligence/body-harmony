@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-20T05:15Z",
+ "generated": "2026-12-20T12:33Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T05:15Z",
+   "checked": "2026-12-20T12:33Z",
    "ok": true,
-   "new": 111,
+   "new": 109,
    "seen": 143,
-   "lastOk": "2026-12-20T05:15Z"
+   "lastOk": "2026-12-20T12:33Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-20T05:15Z",
+   "checked": "2026-12-20T12:33Z",
    "ok": true,
    "new": 16,
    "seen": 45,
-   "lastOk": "2026-12-20T05:15Z"
+   "lastOk": "2026-12-20T12:33Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T05:15Z",
+   "checked": "2026-12-20T12:33Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-20T05:15Z"
+   "lastOk": "2026-12-20T12:33Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T05:15Z",
+   "checked": "2026-12-20T12:33Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T05:15Z"
+   "lastOk": "2026-12-20T12:33Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T05:15Z",
+   "checked": "2026-12-20T12:33Z",
    "ok": true,
    "new": 0,
-   "seen": 7,
-   "lastOk": "2026-12-20T05:15Z"
+   "seen": 8,
+   "lastOk": "2026-12-20T12:33Z"
   }
  ],
  "items": [
@@ -69,6 +69,14 @@ window.FEED_ART={
    "d": "2026-12-19",
    "s": "gnews-a",
    "x": "Eli Lilly’s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial 2 Minute Medicine",
+   "c": "Industry"
+  },
+  {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-19",
+   "s": "gnews-gh",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
    "c": "Industry"
   },
   {
@@ -464,27 +472,19 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "Eli Lilly Reports Retatrutide Shows Higher Weight-Loss Efficacy Than Zepbound in Clinical Trials - GeneOnline",
+   "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVNiV21JcW5iQjA0SkI4N3BqZDFPaHh2bGJwRldGOVBJMG9xZUcxb09iUG5vNko3b2o3bWp0X0Y1Sk9hdXFEUGpSZEUwSk9Oc3Z0NlpIUk95WF83VGxLbjl5NmtXallENTNObmJyV3M5Z2xNMC03RUpVVzQzbnZzZmxMeFllMnkxNXRzT2tsS1lxa1dmWFJRNFZzcFV3NmdwTW01ckk4RWNtYWhsRGpnaWxrbmZPVTUxZWRCcmk3QXRqQQ?oc=5",
+   "d": "2026-12-14",
+   "s": "gnews-a",
+   "x": "Eli Lilly Reports Retatrutide Shows Higher Weight-Loss Efficacy Than Zepbound in Clinical Trials GeneOnline",
+   "c": "Industry"
+  },
+  {
    "t": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma",
    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkF4eFdqbHlkM1lpVWlpWjBvOVllLTktdFgtYTl6b3R2U0wtaUJLS05CY0wwZEVpMDgtTjM1NXg0SXAzUFFHS1lqaF9aV3ZJTm13?oc=5",
    "d": "2026-12-13",
    "s": "gnews-a",
    "x": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians FirstWord Pharma",
-   "c": "Industry"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-13",
-   "s": "gnews-gh",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
-   "c": "Industry"
-  },
-  {
-   "t": "Eli Lilly Reports Retatrutide Shows Higher Weight-Loss Efficacy Than Zepbound in Clinical Trials - GeneOnline",
-   "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVNiV21JcW5iQjA0SkI4N3BqZDFPaHh2bGJwRldGOVBJMG9xZUcxb09iUG5vNko3b2o3bWp0X0Y1Sk9hdXFEUGpSZEUwSk9Oc3Z0NlpIUk95WF83VGxLbjl5NmtXallENTNObmJyV3M5Z2xNMC03RUpVVzQzbnZzZmxMeFllMnkxNXRzT2tsS1lxa1dmWFJRNFZzcFV3NmdwTW01ckk4RWNtYWhsRGpnaWxrbmZPVTUxZWRCcmk3QXRqQQ?oc=5",
-   "d": "2026-12-13",
-   "s": "gnews-a",
-   "x": "Eli Lilly Reports Retatrutide Shows Higher Weight-Loss Efficacy Than Zepbound in Clinical Trials GeneOnline",
    "c": "Industry"
   },
   {
