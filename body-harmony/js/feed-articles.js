@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-19T21:27Z",
+ "generated": "2026-12-20T05:15Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T21:27Z",
+   "checked": "2026-12-20T05:15Z",
    "ok": true,
    "new": 111,
    "seen": 143,
-   "lastOk": "2026-12-19T21:27Z"
+   "lastOk": "2026-12-20T05:15Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-19T21:27Z",
+   "checked": "2026-12-20T05:15Z",
    "ok": true,
    "new": 16,
    "seen": 45,
-   "lastOk": "2026-12-19T21:27Z"
+   "lastOk": "2026-12-20T05:15Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T21:27Z",
+   "checked": "2026-12-20T05:15Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-19T21:27Z"
+   "lastOk": "2026-12-20T05:15Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T21:27Z",
+   "checked": "2026-12-20T05:15Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-19T21:27Z"
+   "lastOk": "2026-12-20T05:15Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-19T21:27Z",
+   "checked": "2026-12-20T05:15Z",
    "ok": true,
    "new": 0,
    "seen": 7,
-   "lastOk": "2026-12-19T21:27Z"
+   "lastOk": "2026-12-20T05:15Z"
   }
  ],
  "items": [
@@ -528,14 +528,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Increased appetite was the most common symptom reported by Reddit users taking gray-market retatrutide—but researchers warn the drug and symptoms could not be verified - Medical Daily",
-   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVltLW1pSXdpRDNJZ213a3V3RUpnYlM0WW5sVEI1aXl2d1labk05NHZ2QjZqM2Y2N1ktRVFzMVVHMUVOYndSVXN6U1dHakZmaTRfcHB3cGNaSlJ5WHcxdVhiQ1FnRzRUOENEcDFJUFN6d2praGdJM3dPd1YxZklSZXhfUjIzQXRwemFVVV9B?oc=5",
-   "d": "2026-12-12",
-   "s": "gnews-a",
-   "x": "Increased appetite was the most common symptom reported by Reddit users taking gray-market retatrutide—but researchers warn the drug and symptoms could not be verified Medical Daily",
-   "c": "Industry"
-  },
-  {
    "t": "Rooted Stem Longevity Clinic’s approach to optimal health focuses on personalized, comprehensive care - San Diego Union-Tribune",
    "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ3dLWEQxbmtoT05zVVdTX3pWajdVVmxlX203NWNCZ1hDZDZsbkZrXzhUSi1EOVFXUF9DOXBPbTItdzJ1eGd2TFpNWXdldkhyYVlhRF9fUmQ4VVV4MGtVOUFSZlplSU5fQndQS0RMbjVnSUJZNGhteFVmeGM5ZXFyLVVycVcydzZEVW5NNUhQcDBhRHRvd3VTeHpnQy1SanhIbWNoY1hDUW4xODBKQ1V0UjRwSXEtYW16cFFVV0gtSFFYS28zU3I5U1IwZDd3dDFmM3FaMkpDVExfOHFqUEN5Vndn?oc=5",
    "d": "2026-12-12",
@@ -565,6 +557,14 @@ window.FEED_ART={
    "d": "2026-12-12",
    "s": "gnews-gh",
    "x": "Could Dissolving Peptide Strips Become an Alternative to Needles and Vials? What the Science Says So Far Trend Hunter",
+   "c": "Industry"
+  },
+  {
+   "t": "Increased appetite was the most common symptom reported by Reddit users taking gray-market retatrutide—but researchers warn the drug and symptoms could not be verified - Medical Daily",
+   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVltLW1pSXdpRDNJZ213a3V3RUpnYlM0WW5sVEI1aXl2d1labk05NHZ2QjZqM2Y2N1ktRVFzMVVHMUVOYndSVXN6U1dHakZmaTRfcHB3cGNaSlJ5WHcxdVhiQ1FnRzRUOENEcDFJUFN6d2praGdJM3dPd1YxZklSZXhfUjIzQXRwemFVVV9B?oc=5",
+   "d": "2026-12-11",
+   "s": "gnews-a",
+   "x": "Increased appetite was the most common symptom reported by Reddit users taking gray-market retatrutide—but researchers warn the drug and symptoms could not be verified Medical Daily",
    "c": "Industry"
   },
   {
