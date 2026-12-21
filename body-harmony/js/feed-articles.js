@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-20T21:44Z",
+ "generated": "2026-12-21T05:51Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T21:44Z",
+   "checked": "2026-12-21T05:51Z",
    "ok": true,
-   "new": 107,
-   "seen": 142,
-   "lastOk": "2026-12-20T21:44Z"
+   "new": 108,
+   "seen": 143,
+   "lastOk": "2026-12-21T05:51Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-20T21:44Z",
+   "checked": "2026-12-21T05:51Z",
    "ok": true,
    "new": 16,
    "seen": 45,
-   "lastOk": "2026-12-20T21:44Z"
+   "lastOk": "2026-12-21T05:51Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T21:44Z",
+   "checked": "2026-12-21T05:51Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-20T21:44Z"
+   "lastOk": "2026-12-21T05:51Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T21:44Z",
+   "checked": "2026-12-21T05:51Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T21:44Z"
+   "lastOk": "2026-12-21T05:51Z"
   },
   {
    "id": "gnews-gh",
@@ -55,20 +55,52 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-20T21:44Z",
+   "checked": "2026-12-21T05:51Z",
    "ok": true,
-   "new": 0,
-   "seen": 8,
-   "lastOk": "2026-12-20T21:44Z"
+   "new": 1,
+   "seen": 9,
+   "lastOk": "2026-12-21T05:51Z"
   }
  ],
  "items": [
+  {
+   "t": "Millions of dollars' worth of unapproved peptides stopped at the border - RNZ",
+   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXFaTElPUklXalVTaFFjWnhJanQtOFF0Um81RDZtV0pSUkg3UG40aUc0dWtyeDAwRHo2bUYzU1dEQmszZ0ZNWWhOWUJ1b1hsVHktb19odWZtUTRsMVROSmNEcURnNFRNNWVVQlJjYlp1OG1BbXRBVHY4Rnp0bF8tY0ZYVERfSzVISmNiR2VmaEFjWDRUYXZlcmJCZWpyTmNOZjF1YzJxc3I1alBNb0FVUmNn?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "Millions of dollars' worth of unapproved peptides stopped at the border RNZ",
+   "c": "Industry"
+  },
+  {
+   "t": "Around $6m of unapproved peptides seized at border in three months - 1News",
+   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJJMXFvbG8xTjB2aXVGSkV3eGN2T3A5RFhDQUw0Yml5eXZGR2F3VUh0UW1hTGpGZnF6YURnNTJMTEZOcVBBUkdZaFRvc3RkUy0xVTBFTm5vRkQzbExxbm8wU2thUktCczhraC0ySUJYeWMwVWdaYWIyaDFueXVHWmRVSWxOQ3pJZHFLRXBkckhuVzhUYjhVeGtvUnM3RlEtSEhV?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "Around $6m of unapproved peptides seized at border in three months 1News",
+   "c": "Industry"
+  },
+  {
+   "t": "Vitamin Drip: The science behind IV nutrient therapy - American Council on Science and Health",
+   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWVpQMFFycnYtbmdVREdobWJDYzJ1WFZMVTUxdGNaSzU4cEVwaENUbDMtNFZnamRKbEZkb2VaekIyYVFtbGg4ME5NRTZ5YThfOVpvY2oxdGxxY05UMlhOR3ItaUpXZVFjWkxIOGxSWVdQekRCTGdHVVppTlcwVlNjSTI0VEowZ01Obmd6c2Y4RXVoak9T?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-gh",
+   "x": "Vitamin Drip: The science behind IV nutrient therapy American Council on Science and Health",
+   "c": "Industry"
+  },
   {
    "t": "Video: Ali Krzyszton claims school kids are now using peptides - Daily Mail",
    "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDZzelQ3VDctd2piSU9IbFhva0pQQWt4RDY1Rm5NS01aY1V6VU10VFF2RFl2bmRBZzNfc3QyRlRZOExfbEVrV1FwZG1TR3JoV1VxZGJiSmpzNWJPWEJtYXlMZXlMcGxwOHA4OG5GaTdfNWNnWXdOd29UeXB6V1A4MF8wR3ZQZEJpdkV2M1ctV0VJbVkySE5mOHB3aEJFN2RpUHo4a0VhZjB0TzhvQmFmTjFVdlZ0Zw?oc=5",
    "d": "2026-12-20",
    "s": "gnews-a",
    "x": "Video: Ali Krzyszton claims school kids are now using peptides Daily Mail",
+   "c": "Industry"
+  },
+  {
+   "t": "The Retatrutide Report - AOL.com",
+   "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80TXRPaE4tQmkxU3BGV0VGQWo1bURyS1JiWEpzdkp6NVpWTnVSVzcwMkZUUU8tcUtia0U1OWxSUFVIQTAya3lXYkF2U3ZJZmF3UmpwdkRhLXR5elE3WXE0U0gtZG9haVJJVzJaU3JCMA?oc=5",
+   "d": "2026-12-20",
+   "s": "gnews-a",
+   "x": "The Retatrutide Report AOL.com",
    "c": "Industry"
   },
   {
@@ -544,14 +576,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "The promise—and potential perils—of peptides - Medical Xpress",
-   "l": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YTjBpYkxFc3lvOUFkeGtfcVhwemNRTXh5X0xhZ2xTbW1ZdHo0Q1FaaUhkdm81bU5LaGZndjRJenJJLWFvWVZCWjRHQklVRjlqaWZRT3hJUEM4Y05qdFRTQzlNY2tkNGdFVGdFbDNUODFaaFhsVVNyUw?oc=5",
-   "d": "2026-12-12",
-   "s": "gnews-a",
-   "x": "The promise—and potential perils—of peptides Medical Xpress",
-   "c": "Industry"
-  },
-  {
    "t": "Biased agonism and receptor trafficking in incretin-based therapeutics: From molecular mechanisms to clinical translation.",
    "l": "https://doi.org/10.1016/j.diabet.2026.101817",
    "d": "2026-12-12",
@@ -565,22 +589,6 @@ window.FEED_ART={
    "d": "2026-12-12",
    "s": "gnews-gh",
    "x": "Could Dissolving Peptide Strips Become an Alternative to Needles and Vials? What the Science Says So Far Trend Hunter",
-   "c": "Industry"
-  },
-  {
-   "t": "Increased appetite was the most common symptom reported by Reddit users taking gray-market retatrutide—but researchers warn the drug and symptoms could not be verified - Medical Daily",
-   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVltLW1pSXdpRDNJZ213a3V3RUpnYlM0WW5sVEI1aXl2d1labk05NHZ2QjZqM2Y2N1ktRVFzMVVHMUVOYndSVXN6U1dHakZmaTRfcHB3cGNaSlJ5WHcxdVhiQ1FnRzRUOENEcDFJUFN6d2praGdJM3dPd1YxZklSZXhfUjIzQXRwemFVVV9B?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "Increased appetite was the most common symptom reported by Reddit users taking gray-market retatrutide—but researchers warn the drug and symptoms could not be verified Medical Daily",
-   "c": "Industry"
-  },
-  {
-   "t": "PROJECT: BLACK MARKET GLP-1 MEDICATIONS - SUSPECT ARRESTED - Mike Bolhuis Specialised Security Services",
-   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzlxU2NQQlFyUWdtOHo4YVd4SFF0Zk4zM3p5VVdLRjRqU0FfY3ZRLWJoU0lSbjRvdGFpMUFzS2UwR2tBaV9aQTBPR3RmXzNITXBZM2k2LUtXS1BZRktRZWxMYXJYc2VjZ2VfR2pCLV9RVHg1cDBDa2lPcDRFYzRtSWJPbVZLMjFTb2thdG9zX0ZjS0tL?oc=5",
-   "d": "2026-12-11",
-   "s": "gnews-a",
-   "x": "PROJECT: BLACK MARKET GLP-1 MEDICATIONS - SUSPECT ARRESTED Mike Bolhuis Specialised Security Services",
    "c": "Industry"
   },
   {
@@ -1045,14 +1053,6 @@ window.FEED_ART={
    "d": "2026-11-22",
    "s": "gnews-gh",
    "x": "Arkansas Health & Aesthetics Announces Three Clinics Under One Roof in Bentonville EIN News",
-   "c": "Industry"
-  },
-  {
-   "t": "Rs 60,000 for an IV drip to stay young? Inside India’s longevity craze - The Indian Express",
-   "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0pvNmk4aFJZb203TkxMY21NcHUtUDc3ZFlrNjQxZy01MmVSckk4T0xoVHZsdTh3UlR6Tlc3VV96bVNkRFBOdFlJR1FrQThMTGRZNGdnTnJnWWRwNDZoVUZOWk5uTFYtUERmNE5PaWRCVVRtanlDVm90MDVBbHNwQ05DZWJMM3VYcUtpQlZwbG5GSmE1aTF6UExGa2ktQjdGRkxCWXFEdmJEb1k5UUFROTZXZEZFa25WWm9ZZdIBwwFBVV95cUxOOTdyUVB3emdlX1EzVUZxSTBQTXVWd09jajhzX2ZLZEdmdWZSR2FxaGYtb0FIQUR4cy1kaU41c3ZSWHExazlMd01tRU92N0FWSHVSMVN5NFpSRG5FTUhKVDdEak51OVMtOV9lZjV2dmxQcFhDcEdITF9BZHUtV01fenFWZ1drNE5zRlRnUUdyTXpGZV9JTUg5RzNGOGlST0NDelFhQnBOeTBleTJ4T2stWDZSV1AyZHJyZkhaMUdxNWprOEk?oc=5",
-   "d": "2026-11-22",
-   "s": "gnews-gh",
-   "x": "Rs 60,000 for an IV drip to stay young? Inside India’s longevity craze The Indian Express",
    "c": "Industry"
   },
   {
