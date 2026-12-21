@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-21T05:51Z",
+ "generated": "2026-12-21T15:42Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,12 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-21T05:51Z",
-   "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "checked": "2026-12-21T15:42Z",
+   "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T21:44Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "fda-drugs",
@@ -20,12 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-21T05:51Z",
-   "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "checked": "2026-12-21T15:42Z",
+   "ok": true,
    "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-20T21:44Z"
+   "seen": 5,
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "fda-medwatch",
@@ -33,12 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T05:51Z",
-   "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "checked": "2026-12-21T15:42Z",
+   "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T21:44Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "fr-fda",
@@ -46,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "fr-cbp",
@@ -58,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "fierce",
@@ -70,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -83,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
-   "new": 170,
+   "new": 169,
    "seen": 193,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "fda-recalls",
@@ -95,12 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T05:51Z",
-   "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "checked": "2026-12-21T15:42Z",
+   "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-20T21:44Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "fda-consumer",
@@ -108,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -120,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "fr-hhs",
@@ -132,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "doj",
@@ -144,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "usada",
@@ -156,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "mhra",
@@ -168,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "gnews-state",
@@ -180,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
-   "new": 2,
-   "seen": 30,
-   "lastOk": "2026-12-21T05:51Z"
+   "new": 3,
+   "seen": 28,
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "gnews-anab",
@@ -192,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 0,
    "seen": 10,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   }
  ],
  "items": [
@@ -215,6 +211,22 @@ window.FEED={
    "s": "gnews-anab",
    "x": "CFMEU member charged with drug trafficking Yahoo News Australia",
    "c": "Safety"
+  },
+  {
+   "t": "What's New Related to Drugs",
+   "l": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+   "d": "2026-12-21",
+   "s": "fda-drugs",
+   "x": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
+   "c": "Regulation"
+  },
+  {
+   "t": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition - Legal 500",
+   "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRXJoSDM3dkFKR3JubXI1Z0d3bFk4eDZKWXRWUzhKZVBuTzFPekpPMjVpUGI4MVJtM0lNZUNsSGJBaFJDUjZzLVBPWUQ2YzhPdVRXQUt5eEt1Wl9DN1NIQkx5RG5oakQzYmpTVVlGTTBLbWFZYTVjUUwtbzRjZnpad0xRMkd1LWc2Q0Y5eHY2ZWNLaVk5Qy1PRlg0MzJta3ZNa0UzZG9yZjd1S3F1RW1ockZGYnZLQmZuTEpxdGVMZHduRWliNnZVWlhJODdQZ2hhTFpwLUpQcEZ6eVhndzROSXc2X3BTSEJY?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-state",
+   "x": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition Legal 500",
+   "c": "Regulation"
   },
   {
    "t": "Local man has been charged with drug trafficking at construction sites - Berwick Star News",
@@ -263,14 +275,6 @@ window.FEED={
    "s": "gnews-anab",
    "x": "Local man has been charged with drug trafficking at construction sites Cranbourne Star News",
    "c": "Safety"
-  },
-  {
-   "t": "What's New Related to Drugs",
-   "l": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-   "d": "2026-12-18",
-   "s": "fda-drugs",
-   "x": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
-   "c": "Regulation"
   },
   {
    "t": "CFMEU member charged with drug trafficking - The Weekly Times",
@@ -572,9 +576,9 @@ window.FEED={
    "t": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know - Medical Economics",
    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXVMS3RCUUhJZmNkODJvTEtWV05GTlVyX2lYeGRZcTYzQ1g3OTFHcXhOYUh2UHUtSzV4LXJZWDg3cFRkQkdOcURTTFRGNlJXWFZsZzlFWjZsSzdFTG9HaVRaUGo1Q2JwS1NzLW5BTE9kMVFtWEZPd0xUaFlMOFprZGhmdjNsWmJpM3c?oc=5",
    "d": "2026-12-11",
-   "s": "gnews-state",
+   "s": "gnews",
    "x": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know Medical Economics",
-   "c": "Regulation"
+   "c": "Industry"
   },
   {
    "t": "FDA Approves New Oral GLP-1 Treatment for Type 2 Diabetes Mellitus",
@@ -1390,14 +1394,6 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means Cottage Grove Journal",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Stacker",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODRtVDNrX1l3R3lhN3FPM0FmcGRtQWRycy1XUWlzRFNDZGhIcHQyZXlsVGp3S21FdEpyMnZiTUtleGtYWm1EaGloUzlTR0FJeVVqamdtVl9XYnZvUXpHZGZBcmo1MFhKU2JTRy1adXVKOHdidUhRVEdKWEtZNXJxVWx6NzZJVWthckVJa0oySFUzSFFOc040?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means Stacker",
    "c": "Industry"
   },
   {

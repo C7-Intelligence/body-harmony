@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-21T05:51Z",
+ "generated": "2026-12-21T15:42Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
-   "new": 108,
-   "seen": 143,
-   "lastOk": "2026-12-21T05:51Z"
+   "new": 107,
+   "seen": 142,
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
-   "new": 16,
+   "new": 17,
    "seen": 45,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 0,
-   "seen": 1,
-   "lastOk": "2026-12-21T05:51Z"
+   "seen": 0,
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-21T05:51Z"
+   "lastOk": "2026-12-21T15:42Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T05:51Z",
+   "checked": "2026-12-21T15:42Z",
    "ok": true,
    "new": 1,
-   "seen": 9,
-   "lastOk": "2026-12-21T05:51Z"
+   "seen": 10,
+   "lastOk": "2026-12-21T15:42Z"
   }
  ],
  "items": [
@@ -88,6 +88,22 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "AI Model Better Recovers Recorded Anticancer Peptide Tissue Targets - Bioengineer.org",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHpPMkRLSUVVZjIxSG1SN244dk4temhrRkhhdUZ1Z0hRYTR3VndHZDVOWHg4TnBleGJMQU5qQng4NTFiNHRvWVFlN3ptNVVwdjVmamlNQkFCUWE1X2VNSTNpYzEwYzVDS1dJczk1emIwajVuUTNyTDJ3dzBvMDZvd014aUJ1TDNsZTNCS2ItSk1BYmJDdmFR?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "AI Model Better Recovers Recorded Anticancer Peptide Tissue Targets Bioengineer.org",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide May Be the Next Big Player in the Treatment of Steatotic Liver Disease - Verywell Health",
+   "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00UjZyNVRyMjhXUVloVFJuS3hEMXRBZmNsVDV2VmVDRjlIUEFrdlE3WkpMS1hpaVpvRUlpVFJacDlTbldXdEt1WFBlWVhuRDhvbUFyeEo1T0VkTWpNUXEyczBZSWV0WGhuQ2ZMWWRTSVNXTkFUQ0pkZ0UtOVU?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "Retatrutide May Be the Next Big Player in the Treatment of Steatotic Liver Disease Verywell Health",
+   "c": "Industry"
+  },
+  {
    "t": "Video: Ali Krzyszton claims school kids are now using peptides - Daily Mail",
    "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDZzelQ3VDctd2piSU9IbFhva0pQQWt4RDY1Rm5NS01aY1V6VU10VFF2RFl2bmRBZzNfc3QyRlRZOExfbEVrV1FwZG1TR3JoV1VxZGJiSmpzNWJPWEJtYXlMZXlMcGxwOHA4OG5GaTdfNWNnWXdOd29UeXB6V1A4MF8wR3ZQZEJpdkV2M1ctV0VJbVkySE5mOHB3aEJFN2RpUHo4a0VhZjB0TzhvQmFmTjFVdlZ0Zw?oc=5",
    "d": "2026-12-20",
@@ -101,6 +117,14 @@ window.FEED_ART={
    "d": "2026-12-20",
    "s": "gnews-a",
    "x": "The Retatrutide Report AOL.com",
+   "c": "Industry"
+  },
+  {
+   "t": "The Retatrutide Report - Yahoo Health",
+   "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOV9HbWZjWXRjU3FJLUJIRUh6Qm9oc3FqZnpkUXFIQzN5S3FDaE5vME1iTXZ1NWZtZnEtVF9XWC1VVFpuUmE0RHVNeWtuZ05PSFF5Z2VzdmQ0QTltbmczZzhHZU0td1ZkdWx0Zy0wTnNMXzM5X215U0xmR0JYcUluZ3Z0RmFmSTBhLVNhcHVXWU5GTHJsUzV2OWlkTWRNX0x6Q3cyVDEtT3BTbjQ?oc=5",
+   "d": "2026-12-20",
+   "s": "gnews-a",
+   "x": "The Retatrutide Report Yahoo Health",
    "c": "Industry"
   },
   {
@@ -205,6 +229,30 @@ window.FEED_ART={
    "d": "2026-12-18",
    "s": "gnews-a",
    "x": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides The Guardian",
+   "c": "Industry"
+  },
+  {
+   "t": "Mitochondrial dysfunction in human diseases: from mechanisms to therapies.",
+   "l": "https://doi.org/10.1186/s43556-026-00686-z",
+   "d": "2026-12-18",
+   "s": "epmc",
+   "x": "Mol Biomed · Zhu J, Liu M, Hua X, Zhong T, Hu X, Zhang W, Zhang C, Dai X.",
+   "c": "Research"
+  },
+  {
+   "t": "Development and implementation of a state-by-state policy advocacy campaign to protect minors from harmful over-the-counter diet pills and muscle-building supplements: a practice report.",
+   "l": "https://doi.org/10.1186/s40337-026-01861-x",
+   "d": "2026-12-18",
+   "s": "epmc",
+   "x": "J Eat Disord · Austin SB, Tschampl CA, Tabata-Kelly M, Torrent L, Vitagliano JA, Snyder MR.",
+   "c": "Research"
+  },
+  {
+   "t": "HIMS - Hims & Hers Health, Inc. | News - OTC Markets",
+   "l": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQnhUejZ0akVocXhvX1V4cHZobVdmVVc5ZGprWDhLTEt5OXFod2lqQWlSRTdZSkQ3cU9LYkZ3RmkxQUpCc0piTTVwSlVpOE9yeGxFWUJoY2UwRkh4RV9BcHZEem5KT1ZIanpTUGk2eGxMcW1yM0Z2eU9jaU90dW52dUQ1WnE4elNyR0hkRHp6UWhTQ1RwZVFub0RBTkpDbmkxV252aWdBTWVTZ0h4OXplajZ0alFSZ3VhMEVfSFVfeWdadTBfSDkxcDdkS3ctd3F4cm5XMjJaMkNYZ0htUmxjdnZndE5QMWNPZExYendadWg0VUxC?oc=5",
+   "d": "2026-12-18",
+   "s": "gnews-gh",
+   "x": "HIMS - Hims & Hers Health, Inc. | News OTC Markets",
    "c": "Industry"
   },
   {
@@ -541,30 +589,6 @@ window.FEED_ART={
    "d": "2026-12-13",
    "s": "gnews-a",
    "x": "Eli Lilly's Retatrutide Shows 25.7% Weight Loss, Outperforms Zepbound in Phase 3 Head-to-Head Trial Medical Dialogues",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide: When does weight loss become too much of a good thing? - India Today",
-   "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZk9ON2VTSkxMSHNGaXlHZGFMTHF1YXBYQjFhV3laczJ0SUd4QnhMdWQ5d19ObUtnUzZ3YS1NRGZXaXVuV1dDeWxGVFcwcC1RV0Rkcnl6cEdEeXU3bXpoQUxSNTkwZEoxMC1KT2lUYWxtTE5UMlZUaTA4ckpwQTVFTE42TE9rdklINlRoVGhkam5zcmtXcHdnQmYzZFlMSXlFbkZ6U1pXdFNnT3E2YWhPcUIzTktKMnN1ckNSeEVKdS1id9IBxwFBVV95cUxNdWUyZm1EUVJBd3JmMkZGVEUydWZaNTVwQURldnBMZFcwX3RiZ3RFWTdHNHZXaFNreko1aXFLU2YzSXhGYVNSZGdkMHRvNjhqbW1zbXYyWTZLa3dYY09oS1NwMDh5Qy1fMG5pVmpULUJWV2VRTm43RVZsTlNmOFVMb3NrdU13RmR5ZEhtVFFtN0dZZUJiUHozRHE1Y29vZkZMYnpXbTZoMlVlTnpYWUFCTmtXdm1IcGZoQzZpYjdGRWotLWhnSDZz?oc=5",
-   "d": "2026-12-13",
-   "s": "gnews-a",
-   "x": "Retatrutide: When does weight loss become too much of a good thing? India Today",
-   "c": "Industry"
-  },
-  {
-   "t": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? - Ro",
-   "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZUW80WEF2MURYcWZnazdCakczd0d5X3pmZU1jVUdtdWx6dGFrV2RfSkZ6Y25LUTU3Y3VnajNpai1SeGJHN0J4WHpuQQ?oc=5",
-   "d": "2026-12-13",
-   "s": "gnews-a",
-   "x": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? Ro",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptides: Injecting Hope or Harm? - Central Oregon Daily",
-   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWEY5d3FPY2R6VWUyRjYwbm1EZGRLUjcyTzhpUWtrNlV4a2dVMDlsZUVnWEZhOE5tR1RMQ0pTaVdpeXN1NE9TV2UwN0VsTDlZM3BlaUdPWnJPa3BoWHBxV3R1NGs5cEE3YUlaUUY4U3V1N2NLZ25TMTRFQXV6aTZuVnZKWWQ4cEZKMlpCNzI4aWpRSFZoY2xFOGlNSXJHUDB4NVBDN1BTOGJaemFTZUlGVmFJVHFHMXI4eFVRZEtOdENBVEx0SXJGVm1wSFk?oc=5",
-   "d": "2026-12-12",
-   "s": "gnews-a",
-   "x": "Peptides: Injecting Hope or Harm? Central Oregon Daily",
    "c": "Industry"
   },
   {
@@ -976,22 +1000,6 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "Research Progress on Targeted Drug Delivery Systems for Myocardial Infarction: From Nanocarrier Design to Challenges in Clinical Translation Challenges.",
-   "l": "https://doi.org/10.1002/cbf.70354",
-   "d": "2026-12-01",
-   "s": "epmc",
-   "x": "Cell Biochem Funct · Ni Y, Luo Q.",
-   "c": "Research"
-  },
-  {
-   "t": "Advances in Key Mechanisms and Targeted Therapies for Metabolic Dysfunction-Associated Steatotic Liver Disease",
-   "l": "https://europepmc.org/article/PMC/PMC13858286",
-   "d": "2026-12-01",
-   "s": "epmc",
-   "x": "Biology (Basel) · Zhang Q, Yang M, Shen K, Lu X, Chen F, Wang M.",
-   "c": "Research"
-  },
-  {
    "t": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and…",
    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEN2X1RNbzI1RE10QzVhb1VUaU80VUlDdFhvZjFWOXpqeW1GVVcxb05HdUtiM2ZIaVZDNGZJTDBBR2c2UUFTNS1pLUN2cWNLcl9BaGNXQ05CcUtPYTNrV0dOdE9mc2dZLW1wV05UNVQ5TUN1dklQTGNITHFqZEp3Zkl4OU5tdld2ak1lRUlIaVJOQ3RSUldCOW5SZVl1d0NHcnltNkwtY1loLWhMVFJ3?oc=5",
    "d": "2026-11-30",
@@ -1045,14 +1053,6 @@ window.FEED_ART={
    "d": "2026-11-23",
    "s": "gnews-gh",
    "x": "Ozari Health Launches Prescription Peptides Online: BPC-157 GlobeNewswire",
-   "c": "Industry"
-  },
-  {
-   "t": "Arkansas Health & Aesthetics Announces Three Clinics Under One Roof in Bentonville - EIN News",
-   "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWZNaUlXMHBjNmZzZHl0SENoc2hocloySnNob1ZPTzBsVzJDeFljbHA3aHhhTWJHQ3J3Wm8xVzhkNnkxNkZ5VzJqcVdQZnlwMjZydnA3VktUcmM3NWNhSURrcnA0b2xlSGhwRjNNN2pER1FNVmRRbllHcGtMXzBlS21DbzhGMzVKWEVMNmNEQ3hNb083Tjc5Wmx0N1YtNm9sWnctMUdidWRqTHpqSVBDUEExbVhNNzU1OWhvT0RtTQ?oc=5",
-   "d": "2026-11-22",
-   "s": "gnews-gh",
-   "x": "Arkansas Health & Aesthetics Announces Three Clinics Under One Roof in Bentonville EIN News",
    "c": "Industry"
   },
   {
