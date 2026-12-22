@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-21T15:42Z",
+ "generated": "2026-12-22T00:46Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
-   "new": 0,
-   "seen": 5,
-   "lastOk": "2026-12-21T15:42Z"
+   "new": 1,
+   "seen": 4,
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
-   "new": 169,
-   "seen": 193,
-   "lastOk": "2026-12-21T15:42Z"
+   "new": 168,
+   "seen": 192,
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 3,
    "seen": 28,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
-   "new": 0,
-   "seen": 10,
-   "lastOk": "2026-12-21T15:42Z"
+   "new": 3,
+   "seen": 12,
+   "lastOk": "2026-12-22T00:46Z"
   }
  ],
  "items": [
@@ -227,6 +227,46 @@ window.FEED={
    "s": "gnews-state",
    "x": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition Legal 500",
    "c": "Regulation"
+  },
+  {
+   "t": "Compounding Quality Center of Excellence | Instructor-Led Trainings",
+   "l": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-instructor-led-trainings",
+   "d": "2026-12-21",
+   "s": "fda-drugs",
+   "x": "The Compounding Quality Center of Excellence’s free in-person training programs target outsourcing facility staff and offer continuing education credits. The training will open for state regulators and pharmacy compounders if space is available.",
+   "c": "Regulation"
+  },
+  {
+   "t": "Registered Outsourcing Facilities",
+   "l": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
+   "d": "2026-12-21",
+   "s": "fda-drugs",
+   "x": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified…",
+   "c": "Regulation"
+  },
+  {
+   "t": "Pharmacy Compounding Advisory Committee Roster",
+   "l": "http://www.fda.gov/advisory-committees/pharmacy-compounding-advisory-committee/pharmacy-compounding-advisory-committee-roster",
+   "d": "2026-12-21",
+   "s": "fda-drugs",
+   "x": "This page contains the PCAC roster, which lists the current members and the current number of vacancies for the committee.",
+   "c": "Regulation"
+  },
+  {
+   "t": "Ostarine MK-2866 Reviews: Detailed Research on Legal SARM Alternatives, CrazyBulk OSTA 2866, Ingredients, and Regulatory Status - USA Today",
+   "l": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQREZVaFhVY1hkWVFDTjEtMHUzOEI5eXlybFBZZVVMTnp6YkU4NzNIUUNhUW5RTjV1NE0ySlBVVm9GWUN3bFRaS3BsSV81dkpVTnUtb19yUE1iVjk0SmpKdVNVRmVEVHFqZkJBMG5BdXg4N0h6R053Yzc2ZHQwVjktY01NQXZDRkFLS1N0R2JIcjRYZkg1NWpQX3RIQ1RBVWtkVmQ0UmpsYlJnd0s3WEZFdWZCbkNNSmVXYUk2eTdiMG4xSkZJclliLWlRWjVzVnZwN2dUTHU2aDQ3aUhBa2RnSGlfdVF0NmsyWG1yX2pOcGRnYXZaTl9DZzIxelg3Nms?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-anab",
+   "x": "Ostarine MK-2866 Reviews: Detailed Research on Legal SARM Alternatives, CrazyBulk OSTA 2866, Ingredients, and Regulatory Status USA Today",
+   "c": "Safety"
+  },
+  {
+   "t": "Taskforce Hawk Raids Seaford, Langwarrin and Cranbourne Amid CFMEU Investigations - STPL News",
+   "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUnFjektiZUpwUHFSUmJ0cDJjY0c1ekN2Mm10Ymg0RUdqemNwZS01YmpNTjQwSy1CTS1sWFBCTHBrQUpQOEV3eG9QcnQwcG9uREdrVmVHVG5yYWNVMXk2Z21tN1FobE9DTmJ1QWhMQmtUSHpNcmtqRjRyc1YtTjZjQTJjTUV6SHJDVHpMckYwaw?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-anab",
+   "x": "Taskforce Hawk Raids Seaford, Langwarrin and Cranbourne Amid CFMEU Investigations STPL News",
+   "c": "Safety"
   },
   {
    "t": "Local man has been charged with drug trafficking at construction sites - Berwick Star News",
@@ -293,14 +333,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "Compounding Quality Center of Excellence | Instructor-Led Trainings",
-   "l": "http://www.fda.gov/drugs/compounding-quality-center-excellence/compounding-quality-center-excellence-instructor-led-trainings",
-   "d": "2026-12-18",
-   "s": "fda-drugs",
-   "x": "The Compounding Quality Center of Excellence’s free in-person training programs target outsourcing facility staff and offer continuing education credits. The training will open for state regulators and pharmacy compounders if space is available.",
-   "c": "Regulation"
-  },
-  {
    "t": "FDA targets compounded GLP-1 marketing amid leadership transition - McDermott Will & Schulte",
    "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3p6YmFoZGt6NDBUSnpnUGh0WjZlV1FERUhvU1dVWW5PUmNoQ3BXZTE2RVBwb2VVV0RaREZlS2diU2s2UFlVdnd3NXR6WTNadWdwSzFRMm9uSF85T2lGc1d3bF9nSnNhQ0hJOXhmcEs5YnN4SGVJVUt2V3FnRHQwVUlOdkxiU3NiTDNoLWl3V28zT3FiaWVKTzF4eUtockVCRzZGYU5INA?oc=5",
    "d": "2026-12-18",
@@ -338,14 +370,6 @@ window.FEED={
    "d": "2026-12-17",
    "s": "fr-dea",
    "x": "Notice · Justice Department, Drug Enforcement Administration",
-   "c": "Regulation"
-  },
-  {
-   "t": "Registered Outsourcing Facilities",
-   "l": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-   "d": "2026-12-17",
-   "s": "fda-drugs",
-   "x": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified…",
    "c": "Regulation"
   },
   {
@@ -499,6 +523,14 @@ window.FEED={
    "s": "gnews-state",
    "x": "Photos ‘Speak For Themselves’: US FDA Warning Letters Show Insanitary Facility Conditions Pink Sheet",
    "c": "Regulation"
+  },
+  {
+   "t": "2 men face trafficking charges after Collier County investigation into drug sales to teens - Gulf Coast News and Weather",
+   "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWjFqaXVrd05pTFZFVFF6Y25mT2llZjVVV2tLeC1yYWtfUFREU0JEaExrN1EyTWFDRk9iWGYtb3V6TzA2OUFnMGNkaHB3ZjY0MlQ3c2tMbXBpUHp4UktQbE4xQll1V2pBUUNXNG5yXzd4VldoNExmcjZnRjRWYkpLeEFsVUhJREk1ZEVnd2hzQzZGTFpzd1lGNUpB?oc=5",
+   "d": "2026-12-15",
+   "s": "gnews-anab",
+   "x": "2 men face trafficking charges after Collier County investigation into drug sales to teens Gulf Coast News and Weather",
+   "c": "Safety"
   },
   {
    "t": "Compounding Quality Center of Excellence | Annual Conference",
@@ -965,14 +997,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "Outin Futures Corp. - 684688 - 09/25/2024",
-   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-09252024",
-   "d": "2026-12-03",
-   "s": "fda-drugs",
-   "x": "CGMP/Finished Pharmaceuticals/Adulterated/Misbranded",
-   "c": "Regulation"
-  },
-  {
    "t": "Fitness influencer accused of helping flood Melbourne gyms with drugs - Daily Mail",
    "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTERScUlwemlmTjRqaVFHTHU2NFJEeDQzTUR0RFRLNEdPcWpKZzl4NUpHcWdxYzlEdE5PdzZybDJTNzE2TUNmTUxHRUxfMmVDeXFUSzg5R3RBNkZrY0ZSbkUyYktpazdlam5NU1ZZZHZFcVQ1SkZnZzQxRjZiN3RxLXZ5U09nZFdCcTRpREVVc3dRdTI5Mzk2bWk3N0FHa3RrWHlnU3c4bnZHdVcxQTRPQnUxOGMzMGJZSTVaem90SlNzSldaOGc?oc=5",
    "d": "2026-12-03",
@@ -1205,14 +1229,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "Two people from Metairie, others indicted in alleged steroid distribution conspiracy - WGNO",
-   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUFTNmZqZ1MyVVhPY3d4Y2JJaXRZNEs3OWx0cWdDbkgwWVkwUzRDc0h2elNTRGJRdExNcmM0bTVwRHF5QXZxTTdNdnJLeUYwcGFzTjdMMFZCbjZPZTAwM3Q1bHU0WHNSZkp0azJUXzZuSDlkZVJta25FdnM5OFdTV0Vtdm9aRl9tY2J4X2lvNEMtRU02UEFtdE9PSGxnV19GVzZXZEtKMTBPeG5QVkxyc1hn0gG3AUFVX3lxTE5TZ2hhVDhUVl9HSVVJYXBhLTNJalFMOENMdWNPa2d1STJMd0F0WFR4TXlBc051SF9WYVFsdkNOQ0hpR2t1clM4ZWNaNFdlWTI1RUZ4R3lVTjc2NVFGbzlnY2hpOS1zREZzOVRhZjZVZC1vUFNZWlhXVUNVSG0xMFJ4c2FGVUh2V1FiZU52bHQzZGM4V0g0dF8yQ3pjSXlTWWpVUjlSYmlQXzBDRmV5V1ZiSXRuRENiVQ?oc=5",
-   "d": "2026-11-19",
-   "s": "gnews-anab",
-   "x": "Two people from Metairie, others indicted in alleged steroid distribution conspiracy WGNO",
-   "c": "Safety"
-  },
-  {
    "t": "Peptide market poised to explode with new Hims and Noom launches - STAT",
    "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOG9MNnp0dzVHOGh6WFV1clhhaXlxTGpKZllpUTN4TUNma2duQTZMNVc4TWZKd2xGZkxfN0dQdHlQSEFicjFDTl9PV21VWXRPTm5RY1FmbEFXNmNTRXZXbFJGT1FsR3J4X2JpRUlHdFdVZVYwYkFGY1Q1UVM0WHJncWczSDNtcWhTeV9BMzI0RExTRUtFb2FVdmJSank0X2FnaGc?oc=5",
    "d": "2026-11-19",
@@ -1227,14 +1243,6 @@ window.FEED={
    "s": "gnews",
    "x": "FDA warning letters target telehealth sellers claiming compounded GLP-1 drugs are the same as Wegovy and Zepbound Medical Daily",
    "c": "Industry"
-  },
-  {
-   "t": "Gold, silver, cash and drugs seized in police sting - inkl",
-   "l": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQXJHWE0xOHZ6RWUzcFJXQ3I2WEZGYUhMYTdIam51LUNtZFJuODN1RUE3YzY3MUNhTnpyc0ZUSjhBYVR3aDVvbDMzVmdUUUNfMmZucVJOeGtoSFVqcnYzT1ItV2lzcUhNVElYbFBqekUwdjFIenZSRzM4blE2c09qZA?oc=5",
-   "d": "2026-11-18",
-   "s": "gnews-anab",
-   "x": "Gold, silver, cash and drugs seized in police sting inkl",
-   "c": "Safety"
   },
   {
    "t": "Hims & Hers starts selling five compounded peptide and longevity treatments the FDA has not approved - MLQ.ai",
@@ -1259,14 +1267,6 @@ window.FEED={
    "s": "gnews",
    "x": "Hims & Hers is launching five compounded peptide treatments not approved by the FDA Quartz",
    "c": "Industry"
-  },
-  {
-   "t": "Rural Sask. Leaders in Saskatoon for SARM convention - CTV News",
-   "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQW8wamg1emM0X3c5NkM4VWlwUzBaUEVpSVk2T0Y5NUdxdUJ6SGNsTzhRMWlocnNiZmpmR05UU3AwellkaGgxZElDLUd5M0ZCYVF6Vk5nLTNIaEFHWHhhT0FBN2ozWV9yVWhQdDNEX2Nnd2pUSkxxamV4cnR5Z2FoYnpGUk9sckoxNElLeHNsemh2SllUSGN3RC11R3hHZ01RQzJTRw?oc=5",
-   "d": "2026-11-18",
-   "s": "gnews-anab",
-   "x": "Rural Sask. Leaders in Saskatoon for SARM convention CTV News",
-   "c": "Safety"
   },
   {
    "t": "Rulemaking To Provide That N-acetyl-L-cysteine Is Not Excluded From the Dietary Supplement Definition",

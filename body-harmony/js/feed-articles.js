@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-21T15:42Z",
+ "generated": "2026-12-22T00:46Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
-   "new": 107,
-   "seen": 142,
-   "lastOk": "2026-12-21T15:42Z"
+   "new": 106,
+   "seen": 144,
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
-   "new": 17,
+   "new": 16,
    "seen": 45,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-21T15:42Z",
+   "checked": "2026-12-22T00:46Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 10,
-   "lastOk": "2026-12-21T15:42Z"
+   "lastOk": "2026-12-22T00:46Z"
   }
  ],
  "items": [
@@ -101,6 +101,22 @@ window.FEED_ART={
    "d": "2026-12-21",
    "s": "gnews-a",
    "x": "Retatrutide May Be the Next Big Player in the Treatment of Steatotic Liver Disease Verywell Health",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
+   "c": "Industry"
+  },
+  {
+   "t": "Labor mulls regulated marketplace for peptides - Capital Brief",
+   "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZDAwa1k2d0o2QTVqLTVHUVJaSGdsY0dybnQ0UUJjemxGUzR6MXpwT09FbWozSjUwNWNUcm9uT1dDbGw1ZTN6c2w1MEJzdUkySlo4a1FNUl9PX3B5bUhDTUR2MzJDQTVDajgwazBpWVZRRWRkRXhCQlhIODJQeUhkbnFqalpDMWZHSlpUYkNOUlp4ejRyN29lMmFPWlUzWmxRSXo4UDhtbjR3MkpFdjl2YUxTRm9oN3RMZnZYZVZn?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "Labor mulls regulated marketplace for peptides Capital Brief",
    "c": "Industry"
   },
   {
@@ -181,14 +197,6 @@ window.FEED_ART={
    "d": "2026-12-18",
    "s": "stat",
    "x": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
-   "d": "2026-12-18",
-   "s": "gnews-a",
-   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
    "c": "Industry"
   },
   {
@@ -488,11 +496,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Diabetes Dialogue: Oral GLP-1 Approvals, Retatrutide Data, and NAION Risk - HCPLive",
+   "t": "Diabetes Dialogue: Oral GLP-1 Approvals, Retatrutide Data, and NAION Risk - HCP Live",
    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHVxM2NNZEVYNWlnSk0xT3hrTlBHMERSa2UwUHI1RFh4dkpFRW5fSENTVEJYM0FFc3lOX3REeU5ZOVJPRmI3aFVkZGtsckRMUnpQV3VOS3NjT3dTY1RmVFRCNFE3a1Z5VjVnSzBteDJiN1BrX2VBNVZHZHhINV9pZ2FjdWRHajV4UEpRUlVzOHJodlNTWHJTb0J4OXJob29Q?oc=5",
    "d": "2026-12-14",
    "s": "gnews-a",
-   "x": "Diabetes Dialogue: Oral GLP-1 Approvals, Retatrutide Data, and NAION Risk HCPLive",
+   "x": "Diabetes Dialogue: Oral GLP-1 Approvals, Retatrutide Data, and NAION Risk HCP Live",
    "c": "Industry"
   },
   {
@@ -568,27 +576,19 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? - Ro",
+   "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZUW80WEF2MURYcWZnazdCakczd0d5X3pmZU1jVUdtdWx6dGFrV2RfSkZ6Y25LUTU3Y3VnajNpai1SeGJHN0J4WHpuQQ?oc=5",
+   "d": "2026-12-14",
+   "s": "gnews-a",
+   "x": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? Ro",
+   "c": "Industry"
+  },
+  {
    "t": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma",
    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkF4eFdqbHlkM1lpVWlpWjBvOVllLTktdFgtYTl6b3R2U0wtaUJLS05CY0wwZEVpMDgtTjM1NXg0SXAzUFFHS1lqaF9aV3ZJTm13?oc=5",
    "d": "2026-12-13",
    "s": "gnews-a",
    "x": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians FirstWord Pharma",
-   "c": "Industry"
-  },
-  {
-   "t": "Enhanced Group backs FDA committee vote on six key peptides - scanx.trade",
-   "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGRTTkpNR2FyaFctQ0NFZWlJZVZaTkFjSVItazI2aWVsbXBoQlR2eV9VLW5tYy1Na3VZZlpQODBOVVYtbWlPZm8zRGRKUWRwamEwWmVwUlBoS1ZEdzAtYXNKM3U4RGlvMklUSk9fOXVnRTktYkhVUzk3RHdfZU1DNHdkMEFTYVBpMzN3N2g2Nk1WZGg4Vl9jbkJGMjdtSmpQcE5NZE5VQ1p6OFBOMnBBWUlKUUpkX2s?oc=5",
-   "d": "2026-12-13",
-   "s": "gnews-a",
-   "x": "Enhanced Group backs FDA committee vote on six key peptides scanx.trade",
-   "c": "Industry"
-  },
-  {
-   "t": "Eli Lilly's Retatrutide Shows 25.7% Weight Loss, Outperforms Zepbound in Phase 3 Head-to-Head Trial - Medical Dialogues",
-   "l": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNblNNN0ZmMnh5SUxkSmplYUYyRGQ2S0NoVnNrSUVIdDVOX2VFS29ycExsVVN6Q0ljbUNscVEtcjhVSFpCaHQyNTZTYnltcjUwWkZlc2dxdGVKWmNSSFdpUEtaVHBvVm94ODBxNDZxc1llZU5ScTBuajI1WW1HSUJ1NGNZczBIUzc0VVF2c3V3Z3RVTERnOTFsZGhReFBIeUxaMS1RVE5rZmtYQ1BCX2RRU2laeTZ2cmZrdTAzV1ctdU1Ublp6c2t0SmhaS040RTluWE52Q2dVVGk4ZXVrTUxybUFpbmJ6Z9IB6wFBVV95cUxOc0JsUE94Q3hKY3JlSWp3LXRJdnFkQXRUb3R2MVU4cmNDYldIOGhqUThYY20tMkZYNWVqaDJzU0s2bUxaU3NJVVVxNkd1YXFNdDNTdHRuNU1Nb2hJalpzcTRZbU5vX2txSlNkczJ3bGpXb05qSkJpc0hjWUlqTm1yQmlkTjlVYk1XbzNMc3pmb3BlYVlna0dZUWwzSUdvT3VjVDJ3RjRuS0x5ZEZ1ckxNRDVPWUljOHlfeS1RdXIwNGV6VXEzR0xmNjA2QXN5eU9wMEdndklnRkl4NzFZSzhIcVlsckdEU0N1MjA4?oc=5",
-   "d": "2026-12-13",
-   "s": "gnews-a",
-   "x": "Eli Lilly's Retatrutide Shows 25.7% Weight Loss, Outperforms Zepbound in Phase 3 Head-to-Head Trial Medical Dialogues",
    "c": "Industry"
   },
   {
