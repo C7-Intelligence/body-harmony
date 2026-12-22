@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-22T00:46Z",
+ "generated": "2026-12-22T14:17Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 4,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
-   "new": 14,
+   "new": 15,
    "seen": 48,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,10 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T00:46Z",
-   "ok": true,
-   "new": 168,
-   "seen": 192,
+   "checked": "2026-12-22T14:17Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-22T00:46Z"
   },
   {
@@ -92,11 +93,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +105,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +117,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +129,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "doj",
@@ -140,11 +141,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "usada",
@@ -152,11 +153,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "mhra",
@@ -164,11 +165,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +177,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
-   "new": 3,
-   "seen": 28,
-   "lastOk": "2026-12-22T00:46Z"
+   "new": 2,
+   "seen": 25,
+   "lastOk": "2026-12-22T14:17Z"
   },
   {
    "id": "gnews-anab",
@@ -188,14 +189,22 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:17Z",
    "ok": true,
-   "new": 3,
+   "new": 1,
    "seen": 12,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:17Z"
   }
  ],
  "items": [
+  {
+   "t": "Revocation of Food Standards for Milk and Cream, Cheeses and Related Cheese Products, and Frozen Desserts",
+   "l": "https://www.federalregister.gov/documents/2026/12/22/2026-26055/revocation-of-food-standards-for-milk-and-cream-cheeses-and-related-cheese-products-and-frozen",
+   "d": "2026-12-22",
+   "s": "fr-fda",
+   "x": "The Food and Drug Administration (FDA or we) is revoking 12 standards for dairy products. FDA is taking this action because we have determined that these standards are no longer necessary to promote honesty and fair dealing in the interest of consumers. This action will remove…",
+   "c": "Regulation"
+  },
   {
    "t": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food,…",
    "l": "https://www.federalregister.gov/documents/2026/12/21/2026-25929/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
@@ -266,6 +275,14 @@ window.FEED={
    "d": "2026-12-21",
    "s": "gnews-anab",
    "x": "Taskforce Hawk Raids Seaford, Langwarrin and Cranbourne Amid CFMEU Investigations STPL News",
+   "c": "Safety"
+  },
+  {
+   "t": "Millions of dollars' worth of unapproved peptides stopped at the border - RNZ",
+   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXFaTElPUklXalVTaFFjWnhJanQtOFF0Um81RDZtV0pSUkg3UG40aUc0dWtyeDAwRHo2bUYzU1dEQmszZ0ZNWWhOWUJ1b1hsVHktb19odWZtUTRsMVROSmNEcURnNFRNNWVVQlJjYlp1OG1BbXRBVHY4Rnp0bF8tY0ZYVERfSzVISmNiR2VmaEFjWDRUYXZlcmJCZWpyTmNOZjF1YzJxc3I1alBNb0FVUmNn?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-anab",
+   "x": "Millions of dollars' worth of unapproved peptides stopped at the border RNZ",
    "c": "Safety"
   },
   {
@@ -1194,14 +1211,6 @@ window.FEED={
    "d": "2026-11-20",
    "s": "fda-medwatch",
    "x": "FOR IMMEDIATE RELEASE - Tomball, Texas – November 20, 2026 – Greenwich Rx, a 503A compounding pharmacy, is voluntarily recalling specific lots of compounded sterile products that remain within their beyond-use dates to the consumer level, including some products that were…",
-   "c": "Safety"
-  },
-  {
-   "t": "Black-market peptide use in New Zealand, by the numbers - The Spinoff",
-   "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQVE1ZHZqOUtKaURQejU4ZzIwdGplZzk1Z01STmVoVkVSaUxja2JhMXJiZzVHWGluOVZxSE1wOFJKc2hQLU01QXhSaVcteFhRZGRVUVdIT1VsRUhRZDZHSHVNNkUzaXJHZEl3SWx2djQ5NFBCUGV0eC1iV0tSd1BZb2JLZG5CTDNfNGRucTN2X3U0bmhfUWxlNTUyYmpZYWM?oc=5",
-   "d": "2026-11-20",
-   "s": "gnews-anab",
-   "x": "Black-market peptide use in New Zealand, by the numbers The Spinoff",
    "c": "Safety"
   },
   {

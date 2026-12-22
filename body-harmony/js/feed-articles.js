@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-22T00:46Z",
+ "generated": "2026-12-22T14:18Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:18Z",
    "ok": true,
-   "new": 106,
-   "seen": 144,
-   "lastOk": "2026-12-22T00:46Z"
+   "new": 104,
+   "seen": 145,
+   "lastOk": "2026-12-22T14:18Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:18Z",
    "ok": true,
    "new": 16,
    "seen": 45,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:18Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:18Z",
    "ok": true,
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-22T00:46Z"
+   "new": 1,
+   "seen": 1,
+   "lastOk": "2026-12-22T14:18Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:18Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:18Z"
   },
   {
    "id": "gnews-gh",
@@ -55,28 +55,36 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T00:46Z",
+   "checked": "2026-12-22T14:18Z",
    "ok": true,
    "new": 0,
    "seen": 10,
-   "lastOk": "2026-12-22T00:46Z"
+   "lastOk": "2026-12-22T14:18Z"
   }
  ],
  "items": [
+  {
+   "t": "Certified Compounds Launches New Research Peptides Website: - GlobeNewswire",
+   "l": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWEZMZ2l4NjU4Njd0eTByX1lLemV2eUZMUVhVVFNhRWszQVhDdXMtRVpyQ1FXa3VCR1N5ZXFoQWNyY2xLSHMtaHFYZU85SHZISWVLcTVwX28wTVBIalRuTUlXUHlsYXF4MmRvdVJ1RGFSakQ0MXVEYnY3TTllUkUwcWdmQmVvT2tRbEFPWmE5czVNeS1VeE9RbmlJSEpieW5FVjlIU1NYZ09PMWltb1I3dmVhOFU3ZWVzVUgzc0FWVnlUV3d3OWM5Z0hUQkFNLVh4SVEyN2g2RjJsOElOTkg3YUZoWlZDSWJwWDM5Vlloa01wemUyU2t6Tkt5WTNFY2c4YzFXbGF6UWVRSkJoM1lGcUNqQQ?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-a",
+   "x": "Certified Compounds Launches New Research Peptides Website: GlobeNewswire",
+   "c": "Industry"
+  },
+  {
+   "t": "The new drug talk parents — and physicians — are having with teens",
+   "l": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+   "d": "2026-12-22",
+   "s": "stat",
+   "x": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers.",
+   "c": "Industry"
+  },
   {
    "t": "Millions of dollars' worth of unapproved peptides stopped at the border - RNZ",
    "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXFaTElPUklXalVTaFFjWnhJanQtOFF0Um81RDZtV0pSUkg3UG40aUc0dWtyeDAwRHo2bUYzU1dEQmszZ0ZNWWhOWUJ1b1hsVHktb19odWZtUTRsMVROSmNEcURnNFRNNWVVQlJjYlp1OG1BbXRBVHY4Rnp0bF8tY0ZYVERfSzVISmNiR2VmaEFjWDRUYXZlcmJCZWpyTmNOZjF1YzJxc3I1alBNb0FVUmNn?oc=5",
    "d": "2026-12-21",
    "s": "gnews-a",
    "x": "Millions of dollars' worth of unapproved peptides stopped at the border RNZ",
-   "c": "Industry"
-  },
-  {
-   "t": "Around $6m of unapproved peptides seized at border in three months - 1News",
-   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJJMXFvbG8xTjB2aXVGSkV3eGN2T3A5RFhDQUw0Yml5eXZGR2F3VUh0UW1hTGpGZnF6YURnNTJMTEZOcVBBUkdZaFRvc3RkUy0xVTBFTm5vRkQzbExxbm8wU2thUktCczhraC0ySUJYeWMwVWdaYWIyaDFueXVHWmRVSWxOQ3pJZHFLRXBkckhuVzhUYjhVeGtvUnM3RlEtSEhV?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "Around $6m of unapproved peptides seized at border in three months 1News",
    "c": "Industry"
   },
   {
@@ -117,6 +125,22 @@ window.FEED_ART={
    "d": "2026-12-21",
    "s": "gnews-a",
    "x": "Labor mulls regulated marketplace for peptides Capital Brief",
+   "c": "Industry"
+  },
+  {
+   "t": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition - Legal 500",
+   "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRXJoSDM3dkFKR3JubXI1Z0d3bFk4eDZKWXRWUzhKZVBuTzFPekpPMjVpUGI4MVJtM0lNZUNsSGJBaFJDUjZzLVBPWUQ2YzhPdVRXQUt5eEt1Wl9DN1NIQkx5RG5oakQzYmpTVVlGTTBLbWFZYTVjUUwtbzRjZnpad0xRMkd1LWc2Q0Y5eHY2ZWNLaVk5Qy1PRlg0MzJta3ZNa0UzZG9yZjd1S3F1RW1ockZGYnZLQmZuTEpxdGVMZHduRWliNnZVWlhJODdQZ2hhTFpwLUpQcEZ6eVhndzROSXc2X3BTSEJY?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition Legal 500",
+   "c": "Industry"
+  },
+  {
+   "t": "Around $6m of unapproved peptides seized at border in three months - 1News",
+   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJJMXFvbG8xTjB2aXVGSkV3eGN2T3A5RFhDQUw0Yml5eXZGR2F3VUh0UW1hTGpGZnF6YURnNTJMTEZOcVBBUkdZaFRvc3RkUy0xVTBFTm5vRkQzbExxbm8wU2thUktCczhraC0ySUJYeWMwVWdaYWIyaDFueXVHWmRVSWxOQ3pJZHFLRXBkckhuVzhUYjhVeGtvUnM3RlEtSEhV?oc=5",
+   "d": "2026-12-20",
+   "s": "gnews-a",
+   "x": "Around $6m of unapproved peptides seized at border in three months 1News",
    "c": "Industry"
   },
   {
@@ -208,11 +232,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Retatrutide Tops Tirzepatide for Weight Loss in TRIUMPH-5 - HCPLive",
+   "t": "Retatrutide Tops Tirzepatide for Weight Loss in TRIUMPH-5 - HCP Live",
    "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWHh6RmZmTXVCcEhsSWJRT3N6Umlka1lWdm5VclZzNDRyT0h3MjVuams3c19iTFJHN2M4UjNWWTJWTVlETjFoeUJiSE5TY3B6TXNLTGF4WVpCMFA1b1lhdXpTY1V0RFBXOVQ2MWFkc2lpejBUUzNJT3Y3b005ZTRrc3FvLWc0QkNsTS1MUjZiZw?oc=5",
    "d": "2026-12-18",
    "s": "gnews-a",
-   "x": "Retatrutide Tops Tirzepatide for Weight Loss in TRIUMPH-5 HCPLive",
+   "x": "Retatrutide Tops Tirzepatide for Weight Loss in TRIUMPH-5 HCP Live",
    "c": "Industry"
   },
   {
@@ -573,22 +597,6 @@ window.FEED_ART={
    "d": "2026-12-14",
    "s": "gnews-a",
    "x": "Eli Lilly Reports Retatrutide Shows Higher Weight-Loss Efficacy Than Zepbound in Clinical Trials GeneOnline",
-   "c": "Industry"
-  },
-  {
-   "t": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? - Ro",
-   "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZUW80WEF2MURYcWZnazdCakczd0d5X3pmZU1jVUdtdWx6dGFrV2RfSkZ6Y25LUTU3Y3VnajNpai1SeGJHN0J4WHpuQQ?oc=5",
-   "d": "2026-12-14",
-   "s": "gnews-a",
-   "x": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? Ro",
-   "c": "Industry"
-  },
-  {
-   "t": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians - FirstWord Pharma",
-   "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkF4eFdqbHlkM1lpVWlpWjBvOVllLTktdFgtYTl6b3R2U0wtaUJLS05CY0wwZEVpMDgtTjM1NXg0SXAzUFFHS1lqaF9aV3ZJTm13?oc=5",
-   "d": "2026-12-13",
-   "s": "gnews-a",
-   "x": "Physician Views Results: Lilly's retatrutide is another breakthrough in obesity, but may demand some selective use, say clinicians FirstWord Pharma",
    "c": "Industry"
   },
   {
