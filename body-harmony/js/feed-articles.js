@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-22T14:18Z",
+ "generated": "2026-12-22T23:15Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,10 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T14:18Z",
-   "ok": true,
-   "new": 104,
-   "seen": 145,
+   "checked": "2026-12-22T23:15Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-22T14:18Z"
   },
   {
@@ -19,11 +20,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-22T14:18Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
-   "new": 16,
+   "new": 18,
    "seen": 45,
-   "lastOk": "2026-12-22T14:18Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "stat",
@@ -31,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T14:18Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 1,
-   "seen": 1,
-   "lastOk": "2026-12-22T14:18Z"
+   "seen": 2,
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "bpd",
@@ -43,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T14:18Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T14:18Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T14:18Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 0,
-   "seen": 10,
-   "lastOk": "2026-12-22T14:18Z"
+   "seen": 9,
+   "lastOk": "2026-12-22T23:15Z"
   }
  ],
  "items": [
@@ -77,6 +78,14 @@ window.FEED_ART={
    "d": "2026-12-22",
    "s": "stat",
    "x": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers.",
+   "c": "Industry"
+  },
+  {
+   "t": "STAT+: AbbVie licenses obesity drug from Chinese company",
+   "l": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+   "d": "2026-12-22",
+   "s": "stat",
+   "x": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
    "c": "Industry"
   },
   {
@@ -136,6 +145,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Metabolic dysfunction-associated steatotic liver disease: epidemiology, risk factors, pathophysiology, clinical features, diagnosis and management.",
+   "l": "https://doi.org/10.1038/s41392-026-03130-4",
+   "d": "2026-12-21",
+   "s": "epmc",
+   "x": "Signal Transduct Target Ther · Khil J, Kim SM, Park H, Zhou XD, Zheng MH, Jeong S.",
+   "c": "Research"
+  },
+  {
    "t": "Around $6m of unapproved peptides seized at border in three months - 1News",
    "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJJMXFvbG8xTjB2aXVGSkV3eGN2T3A5RFhDQUw0Yml5eXZGR2F3VUh0UW1hTGpGZnF6YURnNTJMTEZOcVBBUkdZaFRvc3RkUy0xVTBFTm5vRkQzbExxbm8wU2thUktCczhraC0ySUJYeWMwVWdaYWIyaDFueXVHWmRVSWxOQ3pJZHFLRXBkckhuVzhUYjhVeGtvUnM3RlEtSEhV?oc=5",
    "d": "2026-12-20",
@@ -166,6 +183,14 @@ window.FEED_ART={
    "s": "gnews-a",
    "x": "The Retatrutide Report Yahoo Health",
    "c": "Industry"
+  },
+  {
+   "t": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions.",
+   "l": "https://doi.org/10.1038/s41413-026-00577-7",
+   "d": "2026-12-20",
+   "s": "epmc",
+   "x": "Bone Res · Khalid A, Caron MMJ, Akker GGHVD, Witlox AMA, Welting TJM, Mobasheri A.",
+   "c": "Research"
   },
   {
    "t": "Eli Lilly’s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial - 2 Minute Medicine",
@@ -989,22 +1014,6 @@ window.FEED_ART={
    "d": "2026-12-01",
    "s": "epmc",
    "x": "J Biochem Mol Toxicol · Huang D, Zhang Y, Huang H, Yang M, Duan Y, Wang Z.",
-   "c": "Research"
-  },
-  {
-   "t": "Abstract Supplement: Basic Science and Pathogenesis.",
-   "l": "https://doi.org/10.1002/alz71965_002858",
-   "d": "2026-12-01",
-   "s": "epmc",
-   "x": "Alzheimers Dement · Wu S, Lee C, Pike C.",
-   "c": "Research"
-  },
-  {
-   "t": "Sarcopenia and Type 2 Diabetes Mellitus: Global Burden, Bidirectional Pathophysiological Links, and Pharmacological Approaches to Preserve Skeletal Muscle.",
-   "l": "https://doi.org/10.1111/1753-0407.70293",
-   "d": "2026-12-01",
-   "s": "epmc",
-   "x": "J Diabetes · Lisco G, Zupo R, Triggiani D, Serripierri G, De Tullio A, Vozza A, Volpe S, Solfrizzi V, Triggiani V, Piazzolla G.",
    "c": "Research"
   },
   {

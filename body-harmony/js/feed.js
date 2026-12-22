@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-22T14:17Z",
+ "generated": "2026-12-22T23:15Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T14:17Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
-   "new": 0,
-   "seen": 4,
-   "lastOk": "2026-12-22T14:17Z"
+   "new": 5,
+   "seen": 6,
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T14:17Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
-   "new": 15,
+   "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-22T14:17Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-22T14:17Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,12 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T14:17Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-22T00:46Z"
+   "checked": "2026-12-22T23:15Z",
+   "ok": true,
+   "new": 171,
+   "seen": 193,
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "fda-recalls",
@@ -93,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T14:17Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "fda-consumer",
@@ -105,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -117,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-22T14:17Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "fr-hhs",
@@ -129,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-22T14:17Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "doj",
@@ -141,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T14:17Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "usada",
@@ -153,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-22T14:17Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "mhra",
@@ -165,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T14:17Z"
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "gnews-state",
@@ -177,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
-   "new": 2,
-   "seen": 25,
-   "lastOk": "2026-12-22T14:17Z"
+   "new": 3,
+   "seen": 26,
+   "lastOk": "2026-12-22T23:15Z"
   },
   {
    "id": "gnews-anab",
@@ -189,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T14:17Z",
+   "checked": "2026-12-22T23:15Z",
    "ok": true,
-   "new": 1,
-   "seen": 12,
-   "lastOk": "2026-12-22T14:17Z"
+   "new": 0,
+   "seen": 10,
+   "lastOk": "2026-12-22T23:15Z"
   }
  ],
  "items": [
@@ -203,6 +202,62 @@ window.FEED={
    "d": "2026-12-22",
    "s": "fr-fda",
    "x": "The Food and Drug Administration (FDA or we) is revoking 12 standards for dairy products. FDA is taking this action because we have determined that these standards are no longer necessary to promote honesty and fair dealing in the interest of consumers. This action will remove…",
+   "c": "Regulation"
+  },
+  {
+   "t": "FDA Sharpens Enforcement Teeth: Pre-Warning Letter Executive Misdemeanor Charges Expected to Rise - Legal 500",
+   "l": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQnExcVVfcXdpNEpYc3IyazdtZkh5WV85Q0FRTEsyZDVVM2xVczZNQ1pSS3lVbEtEQTZkdkdJTVJJWkVKX0x4WTJmdlk1emUxTlg4X3NOYURpY1ZMeXNJNmFTYVRiZlhNZ1F1Y2NFY0hyTFpJeElETmsyZzBYU09vd0RsaDZWb1RoSVVVV01sU1dIM3BqU0NBVk9SeUxjVHQ0U2I0c1F4ZkZsN1p6cnBPSzZaeTB6TmtJT1BjSHE5d1JvZE5Lcy1jWXd2RzJKZzdKN2poOUlwV2gzZFdUTGdrbHo0SHdnQ2ZzbE9IYThDT25qeEhHUklmWEZsWlpjQUlJbjV4SFR2cVBaWEFwR2FiOXN3?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-state",
+   "x": "FDA Sharpens Enforcement Teeth: Pre-Warning Letter Executive Misdemeanor Charges Expected to Rise Legal 500",
+   "c": "Regulation"
+  },
+  {
+   "t": "Vietnamus.store - 741102 - 12/15/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/vietnamusstore-741102-12152026",
+   "d": "2026-12-22",
+   "s": "fda-drugs",
+   "x": "Unapproved New Drug/Misbranded/False & Misleading Claims",
+   "c": "Regulation"
+  },
+  {
+   "t": "USA Pain Relief Store / www.usapainreliefstore.com - 741632 - 12/11/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/usa-pain-relief-store-wwwusapainreliefstorecom-741632-12112026",
+   "d": "2026-12-22",
+   "s": "fda-drugs",
+   "x": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Dose4Cure / www.dose4cure.com - 741223 - 12/11/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dose4cure-wwwdose4curecom-741223-12112026",
+   "d": "2026-12-22",
+   "s": "fda-drugs",
+   "x": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Community Med Store / www.communitymedstore.com - 741182 - 12/11/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/community-med-store-wwwcommunitymedstorecom-741182-12112026",
+   "d": "2026-12-22",
+   "s": "fda-drugs",
+   "x": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Tramotabs / www.tramotabs.com - 741633 - 12/11/2026",
+   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tramotabs-wwwtramotabscom-741633-12112026",
+   "d": "2026-12-22",
+   "s": "fda-drugs",
+   "x": "Unapproved New Drug/Misbranded (Internet Pharmacy)",
+   "c": "Regulation"
+  },
+  {
+   "t": "Pharmacy Shipped 116,786 Semaglutide Vials to Iowa Before FDA Inspectors Found White Particles in Samples - NewsBreak: Local News & Alerts",
+   "l": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPczg5X3dJMzFyTVZwazZjT3M2ZFNXRWlkTXc1eGRCZDM4ZGNEYXBneVlKZ0Q3NlNTY2dGbEpfME0tSk1ZU3BFd1dSSjNzUlJGaGNQOXlqWWg2M3g4bFF5bS1FdXdSMWJOZ2JSbGMyOTEwbkZTNGU1OWF5YjhCVkJrNVdiOTV6Y3FJd2JwY1N3alFUWEQyVUVSdmtiRjhERUtreF9aM3FFdlJsc2VqSzRxWDJXaHZsR0RUQWVtYmRUai1DR0RjWm9zSGV5MGc3cHIxV05HZWYtWUtNUmdMN3NoU0MzVGJBQVRiQjhSS3cwLUo4d2hUOG81YlZ3?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-state",
+   "x": "Pharmacy Shipped 116,786 Semaglutide Vials to Iowa Before FDA Inspectors Found White Particles in Samples NewsBreak: Local News & Alerts",
    "c": "Regulation"
   },
   {
@@ -292,14 +347,6 @@ window.FEED={
    "s": "gnews-anab",
    "x": "Local man has been charged with drug trafficking at construction sites Berwick Star News",
    "c": "Safety"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-19",
-   "s": "gnews",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
-   "c": "Industry"
   },
   {
    "t": "Temporary Cover, Not Immunity In Enforcement Discretion, Experts Warn As Peptides Policy Looms - HBW Insight",
@@ -475,14 +522,6 @@ window.FEED={
    "d": "2026-12-16",
    "s": "gnews-state",
    "x": "Kentucky Board of Pharmacy warns against unapproved peptides marketed for weight loss, anti-aging NewsBreak: Local News & Alerts",
-   "c": "Regulation"
-  },
-  {
-   "t": "FDA Sharpens Enforcement Teeth: Pre-Warning Letter Executive Misdemeanor Charges Expected to Rise - Legal 500",
-   "l": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQnExcVVfcXdpNEpYc3IyazdtZkh5WV85Q0FRTEsyZDVVM2xVczZNQ1pSS3lVbEtEQTZkdkdJTVJJWkVKX0x4WTJmdlk1emUxTlg4X3NOYURpY1ZMeXNJNmFTYVRiZlhNZ1F1Y2NFY0hyTFpJeElETmsyZzBYU09vd0RsaDZWb1RoSVVVV01sU1dIM3BqU0NBVk9SeUxjVHQ0U2I0c1F4ZkZsN1p6cnBPSzZaeTB6TmtJT1BjSHE5d1JvZE5Lcy1jWXd2RzJKZzdKN2poOUlwV2gzZFdUTGdrbHo0SHdnQ2ZzbE9IYThDT25qeEhHUklmWEZsWlpjQUlJbjV4SFR2cVBaWEFwR2FiOXN3?oc=5",
-   "d": "2026-12-16",
-   "s": "gnews-state",
-   "x": "FDA Sharpens Enforcement Teeth: Pre-Warning Letter Executive Misdemeanor Charges Expected to Rise Legal 500",
    "c": "Regulation"
   },
   {
@@ -870,30 +909,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "Good Life Meds - 736497 - 11/24/2026",
-   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/good-life-meds-736497-11242026",
-   "d": "2026-12-08",
-   "s": "fda-drugs",
-   "x": "False & Misleading Claims/Misbranded (Telehealth)",
-   "c": "Regulation"
-  },
-  {
-   "t": "Goal.MD - 736495 - 11/24/2026",
-   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/goalmd-736495-11242026",
-   "d": "2026-12-08",
-   "s": "fda-drugs",
-   "x": "False & Misleading Claims/Misbranded (Telehealth)",
-   "c": "Regulation"
-  },
-  {
-   "t": "Fridays - 736530 - 11/24/2026",
-   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fridays-736530-11242026",
-   "d": "2026-12-08",
-   "s": "fda-drugs",
-   "x": "False & Misleading Claims/Misbranded (Telehealth)",
-   "c": "Regulation"
-  },
-  {
    "t": "Brazilian Jiu-Jitsu Athlete Pedro Pimenta Accepts Additional Sanction for Violating Period of Ineligibility",
    "l": "https://www.usada.org/sanction/pedro-pimenta-accepts-sanction-violation/",
    "d": "2026-12-08",
@@ -908,14 +923,6 @@ window.FEED={
    "s": "gnews",
    "x": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access Herb.co",
    "c": "Industry"
-  },
-  {
-   "t": "CelestaPro - 718613 - 11/03/2025",
-   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/celestapro-718613-11032025",
-   "d": "2026-12-08",
-   "s": "fda-drugs",
-   "x": "Unapproved New Drugs/Misbranded Botox",
-   "c": "Regulation"
   },
   {
    "t": "Independent Arbitrator Imposes Two-Year Sanction on Basketball Athlete Collin Holloway for Anti-Doping Rule Violation",
@@ -1003,14 +1010,6 @@ window.FEED={
    "d": "2026-12-04",
    "s": "gnews-state",
    "x": "HHS says certain peptides can be compounded . . . for now; Kentucky says not so fast BioXconomy",
-   "c": "Regulation"
-  },
-  {
-   "t": "Outin Futures Corp - 684688 - 11/18/2026",
-   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/outin-futures-corp-684688-11182026",
-   "d": "2026-12-03",
-   "s": "fda-drugs",
-   "x": "CGMP/Finished Pharmaceuticals/Adulterated/Misbranded",
    "c": "Regulation"
   },
   {
@@ -1147,14 +1146,6 @@ window.FEED={
    "d": "2026-11-25",
    "s": "gnews-state",
    "x": "FDA Recalls and Warnings: Ibuprofen and Blood Pressure Drug May Contain Metal; Sterility Issues With Compounded GLP-1s MedShadow Foundation",
-   "c": "Regulation"
-  },
-  {
-   "t": "Pharmacies Inundated by Peptide Requests - Drug Topics",
-   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZZmR5dm52OGpCeVJ6R3haRkstU01PZHFDQmRZWE5fVjlOd0ZKWjBCWlBsWTBqYTJrZy1LMFZDSEtXbnZVWWdSMTZuaVN1THBnRlBfOTBjS21QZzJJTV9QUi1VMUZyeEl1bndSVnJnSFVVZnh5d0VEZy00TVY2UTA?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-state",
-   "x": "Pharmacies Inundated by Peptide Requests Drug Topics",
    "c": "Regulation"
   },
   {
@@ -1403,6 +1394,14 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means Cottage Grove Journal",
+   "c": "Industry"
+  },
+  {
+   "t": "Are peptides legal now? What the new HHS policy really means - Stacker",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODRtVDNrX1l3R3lhN3FPM0FmcGRtQWRycy1XUWlzRFNDZGhIcHQyZXlsVGp3S21FdEpyMnZiTUtleGtYWm1EaGloUzlTR0FJeVVqamdtVl9XYnZvUXpHZGZBcmo1MFhKU2JTRy1adXVKOHdidUhRVEdKWEtZNXJxVWx6NzZJVWthckVJa0oySFUzSFFOc040?oc=5",
+   "d": "2026-11-16",
+   "s": "gnews",
+   "x": "Are peptides legal now? What the new HHS policy really means Stacker",
    "c": "Industry"
   },
   {
