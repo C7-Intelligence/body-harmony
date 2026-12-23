@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-22T23:15Z",
+ "generated": "2026-12-23T06:12Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,12 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T23:15Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-22T14:18Z"
+   "checked": "2026-12-23T06:12Z",
+   "ok": true,
+   "new": 110,
+   "seen": 146,
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "epmc",
@@ -20,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
-   "new": 18,
+   "new": 16,
    "seen": 45,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 2,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "gnews-gh",
@@ -56,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   }
  ],
  "items": [
@@ -86,6 +85,46 @@ window.FEED_ART={
    "d": "2026-12-22",
    "s": "stat",
    "x": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
+   "c": "Industry"
+  },
+  {
+   "t": "What are peptides? - American Medical Association | AMA",
+   "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeUNDTF9qaG1kVTg0aWFmODBScXBPSGxpekJNc2I3UWx3OUFZYTBTTzltYzdfZEpjZWppblJFWmVocDJvaUVYMElCa244cTJkRGVvZ2E2cXkxZEpkM2dQV2NtR0ViZFhyRGQ0bFA0OFN4OHF0OHpmb2NUenlWRno1ZjlqX0plbnM?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-a",
+   "x": "What are peptides? American Medical Association | AMA",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides are booming while regulators scramble to keep consumers safe - The Lund Report",
+   "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFJfVWRLZmN6aUEyS3djMlBzX0ZZRUkzQUZ4LU9teW5LTmRlUEdNa2I4M1pvNGtpNmNVeUFoR2NzZHl4ZWVQSlh3aUhxZTNoYlRRdDcxYzZHcVQ0YjJpVlJzYTQ1OHJycFJzN1NXcXhyOTJ2Z3JfWlB0aW5jZG5DNlNKTUJ0d3RyOHd6Q25WdmZJRUVyUVVFM2NoVmFRYTVtMDN3dkhuNA?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-a",
+   "x": "Peptides are booming while regulators scramble to keep consumers safe The Lund Report",
+   "c": "Industry"
+  },
+  {
+   "t": "The Peptide Pitchman Brigham Buhler Finds an Ally in Kennedy - The New York Times",
+   "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQckRYblNCUG9fWk82UTREVURvN1E0b1llaVpscHVlZnVEV0RUV1MzNm5Od2NUM0hxZnljRU9CVW1zbUFKMnZKaDFhNU83TWRxanlCMVQ1NE1HRU5DZkphSDh6S01QRkZtRW9tcEpOQ2s0dVFyVWd2cUl0UldSQUE1QkMwekVkdU0?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-a",
+   "x": "The Peptide Pitchman Brigham Buhler Finds an Ally in Kennedy The New York Times",
+   "c": "Industry"
+  },
+  {
+   "t": "Store owner of London shop says his peptide products were seized by Health Canada - CBC",
+   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbC1EZzU2VVdRQ2gzR1h6czJJeng1YWJ2WjFEQXI0QTFpYUFjV3Y4Vk5FdjRnYUZEcExiaS1zSm5xZS14MGs1VV9rd3RReVBjR3NrU3BSdElYOGR2aEhZUElsdU13bi0yYTRPWGVtQVdTdWJfd3RELWdCTEVQZi1fbk9rcGR4SHE4d3hTTVVR?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-a",
+   "x": "Store owner of London shop says his peptide products were seized by Health Canada CBC",
+   "c": "Industry"
+  },
+  {
+   "t": "What BPC-157 Reveals About One of the Biggest Challenges in Peptide Research - ZME Science",
+   "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWms3Zjlab0FKZjYxXzMtc3hnTkhBeDk0Si03Zk9oMVlKRUxtNDd2aFcxVDA3UjBYcGduaE4xcFQwNThVUFpBeHMxMVQ5aVNCc1VvWEtsZ0NQb2RkTDJlb0IzNjUxd1JSYWtEbW90T3ZYdkVRaTBRVFh1NWRJUHhmdmpHdXYwbkVmY2RYSHpiTmxNdWpRdWt6OVFOamV4eDUtQVBzdWNUWk83ajNTdkVFWWRMdWJraVlJazllbWRlRQ?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-a",
+   "x": "What BPC-157 Reveals About One of the Biggest Challenges in Peptide Research ZME Science",
    "c": "Industry"
   },
   {
@@ -151,6 +190,14 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Signal Transduct Target Ther · Khil J, Kim SM, Park H, Zhou XD, Zheng MH, Jeong S.",
    "c": "Research"
+  },
+  {
+   "t": "When Could Retatrutide Hit The Market? What We Know About FDA Approval - Blavity News",
+   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wdWFVOWZRai12ZG1tdEx1VzdhZzNNNDRjS1lkMzFYOUdYdEl6d3RpM0hUaVJXTHFRZ25iVkE0cWdCSE1aVnVvZ2NkSGRFZjVpb3l2akpCTmZiMHZoQWgtWUg3amdBM2JZZWlFdW0zOEt5Zw?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "When Could Retatrutide Hit The Market? What We Know About FDA Approval Blavity News",
+   "c": "Industry"
   },
   {
    "t": "Around $6m of unapproved peptides seized at border in three months - 1News",
@@ -401,6 +448,14 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "Retatrutide Cost in 2027 - Ro",
+   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WbXdBamFGa0Q1NW5JejN3NWlMNzVBTmk3Tlp0ME95cDhKd3JodHhLNWQwclQzN215OFc5ZmdDODFabFNJU2p0UTlZUnZTUFR2WGdqbA?oc=5",
+   "d": "2026-12-17",
+   "s": "gnews-a",
+   "x": "Retatrutide Cost in 2027 Ro",
+   "c": "Industry"
+  },
+  {
    "t": "Savannah doctor weighs in on risks and benefits of peptide use - WTOC",
    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanU4dF9xR3htc1prSUFXa2lNZmxSMDBPRnROemFTYnJmVjl1eHI1ZW0yS3dRUjIzWUw5enJmUDZfOUdDYTZXUUd5ZV9vcG9SWjVueHhFMFQtLVh5STZULUNNYmhIZkxtUVpqbmNsczFwN05hWUUwTmRkRzhGR090LTVjenFqdDJ5c0HSAZ4BQVVfeXFMTzF0bzZqeUMwLTA4cDN0d1pSMUFjdmR1d01hdS1qbVRmcHpEMk5lMzltNkdfTGwxT1VydmFma2VJbFBaY2otazBYWnhkMHZoVlFsMlloLVdXRHlSd3E5ZjlUWkxSbGc2Z3BYcGRtVWVLOHJWeVNMamk4UmJPNDJkUVk4enlwdUJ1VjBZWnpVMEI3NzFkVGUyVkdtWlMwcnc?oc=5",
    "d": "2026-12-16",
@@ -457,27 +512,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Read News and Stories about Retatrutide - Oncodaily",
-   "l": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NVlVLLVJ6cEZCRW5pSk9IQmpBMmxuN2I5VU1JX2I0VFYtNXV1X2ZmSHhROGRYSTJjZ2hMY0E5TDRJbUlFajN6cHY3S01uUQ?oc=5",
-   "d": "2026-12-16",
-   "s": "gnews-a",
-   "x": "Read News and Stories about Retatrutide Oncodaily",
-   "c": "Industry"
-  },
-  {
    "t": "From Treating Illness to Tracking Health: How Clinic Living Plus Is Rethinking Healthcare - SugerMint",
    "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qY1ZIU1lQN3poSzctWVJoUnNndlE2aTdYVTkxYVB3SGpIX1U5Rlp3M0RIdDdtM1M5RUpEcXprTVZOSmZYTWxmb25XZzFtVmpXSC1MZ1FPaHI4MVg3ZnBSUXJQblQwVzVEQl9pS2ZXbjlRbllyWnJzNHN3?oc=5",
    "d": "2026-12-16",
    "s": "gnews-gh",
    "x": "From Treating Illness to Tracking Health: How Clinic Living Plus Is Rethinking Healthcare SugerMint",
-   "c": "Industry"
-  },
-  {
-   "t": "Clavicular’s peptide customers allegedly lose $380K in hack - Cryptonews.net",
-   "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SRVNjUC13YW1IRkZ2ajN4OWtSbnBfRG9tQ28xUTFuSldkVkpnbHhHbVc5dFJBcHVlVW9jNkZVbzJud1JqaTFwTVp2MUhPVnRtTElCQzdoS3lDZw?oc=5",
-   "d": "2026-12-16",
-   "s": "gnews-a",
-   "x": "Clavicular’s peptide customers allegedly lose $380K in hack Cryptonews.net",
    "c": "Industry"
   },
   {
@@ -495,14 +534,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "MedComm (2020) · Zhang X, Zhan H, Shu L, Yang B, Zhang W, Zhou X, Li Z, Feng J, Zhang Z.",
    "c": "Research"
-  },
-  {
-   "t": "Clovis wellness business touts peptides rising safety concerns - ABC30 Fresno",
-   "l": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByWVhDdUVRMERpb2NyR1hZdTZQSlQ5aFQwRTRtcHY0d0w1LVVyRHU4UnRKUGJ3aEtPSjBSalZNX3lYd1kwdmprRFZWODNmUQ?oc=5",
-   "d": "2026-12-15",
-   "s": "gnews-a",
-   "x": "Clovis wellness business touts peptides rising safety concerns ABC30 Fresno",
-   "c": "Industry"
   },
   {
    "t": "Liver-alpha cell axis: role of hyperglucagonemia and glucagon resistance in MASLD, MASPD and diabetes.",
@@ -534,30 +565,6 @@ window.FEED_ART={
    "d": "2026-12-14",
    "s": "gnews-gh",
    "x": "\"Clinically Proven\" and \"FDA-Registered\": Risky Wellness, Telehealth Marketing Draws FDA's Eye Holland & Knight",
-   "c": "Industry"
-  },
-  {
-   "t": "Kentucky Board of Pharmacy warns ‘Don’t Buy It. Don’t Inject It. Report It’ about ‘research only’ peptides - NKyTribune",
-   "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRnZXZTEyNllXRXVCeGJ1OFl3ZHRuRHZha0VXanhKWVQxdlFBaDFhZk54UEVfXzZpelBnQmdpWlo2T0dQVUpialM4ajNZYk5rRUFWZlk3VFR5UUw2alAyVF8yNDFJdFdXZHFxREliR0tlMWFsQy1RcmZLS2xqQUgtSm1YUVFYVXIzTmNZRzcyOW4ySEQwOW5IUmtOSDVnbWdoaWppTElqNWlfSjg0MGlQODVLVVVnYUI1VktyY0prZUJsaDIyTXhFcmJB?oc=5",
-   "d": "2026-12-14",
-   "s": "gnews-a",
-   "x": "Kentucky Board of Pharmacy warns ‘Don’t Buy It. Don’t Inject It. Report It’ about ‘research only’ peptides NKyTribune",
-   "c": "Industry"
-  },
-  {
-   "t": "Diabetes Dialogue: Oral GLP-1 Approvals, Retatrutide Data, and NAION Risk - HCP Live",
-   "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHVxM2NNZEVYNWlnSk0xT3hrTlBHMERSa2UwUHI1RFh4dkpFRW5fSENTVEJYM0FFc3lOX3REeU5ZOVJPRmI3aFVkZGtsckRMUnpQV3VOS3NjT3dTY1RmVFRCNFE3a1Z5VjVnSzBteDJiN1BrX2VBNVZHZHhINV9pZ2FjdWRHajV4UEpRUlVzOHJodlNTWHJTb0J4OXJob29Q?oc=5",
-   "d": "2026-12-14",
-   "s": "gnews-a",
-   "x": "Diabetes Dialogue: Oral GLP-1 Approvals, Retatrutide Data, and NAION Risk HCP Live",
-   "c": "Industry"
-  },
-  {
-   "t": "GLP-1s are getting a boost: What to know about the next wave of weight loss drugs - NBC News",
-   "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDRabkRjaFJRQnZSaTdPZEN1UDRmWU1pc0RUWklJbmQwUGJTUzZmLWtOR0Q0bVVUNWN5ckNPS2ZsWmJCdXRKMU9QczNfamdpQUd3LThjVUlESkQ0R2xJYjFoTjJrSC1WY3FWOUxOY1BqQVoya0lKRG5OekRTTWdfQlVhczRzQkRCOGpHZ3BDbFlPZGRSbjAxSzlHRmFUTkZaaDJBRnhHVW8?oc=5",
-   "d": "2026-12-14",
-   "s": "gnews-a",
-   "x": "GLP-1s are getting a boost: What to know about the next wave of weight loss drugs NBC News",
    "c": "Industry"
   },
   {
@@ -615,14 +622,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Can Urol Assoc J · Cheng C, Witherspoon L.",
    "c": "Research"
-  },
-  {
-   "t": "Eli Lilly Reports Retatrutide Shows Higher Weight-Loss Efficacy Than Zepbound in Clinical Trials - GeneOnline",
-   "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVNiV21JcW5iQjA0SkI4N3BqZDFPaHh2bGJwRldGOVBJMG9xZUcxb09iUG5vNko3b2o3bWp0X0Y1Sk9hdXFEUGpSZEUwSk9Oc3Z0NlpIUk95WF83VGxLbjl5NmtXallENTNObmJyV3M5Z2xNMC03RUpVVzQzbnZzZmxMeFllMnkxNXRzT2tsS1lxa1dmWFJRNFZzcFV3NmdwTW01ckk4RWNtYWhsRGpnaWxrbmZPVTUxZWRCcmk3QXRqQQ?oc=5",
-   "d": "2026-12-14",
-   "s": "gnews-a",
-   "x": "Eli Lilly Reports Retatrutide Shows Higher Weight-Loss Efficacy Than Zepbound in Clinical Trials GeneOnline",
-   "c": "Industry"
   },
   {
    "t": "Rooted Stem Longevity Clinic’s approach to optimal health focuses on personalized, comprehensive care - San Diego Union-Tribune",

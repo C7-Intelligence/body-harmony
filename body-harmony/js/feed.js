@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-22T23:15Z",
+ "generated": "2026-12-23T06:12Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
-   "new": 5,
-   "seen": 6,
-   "lastOk": "2026-12-22T23:15Z"
+   "new": 0,
+   "seen": 4,
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
-   "new": 171,
+   "new": 170,
    "seen": 193,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-22T23:15Z"
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 3,
-   "seen": 26,
-   "lastOk": "2026-12-22T23:15Z"
+   "seen": 24,
+   "lastOk": "2026-12-23T06:12Z"
   },
   {
    "id": "gnews-anab",
@@ -188,14 +188,22 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-22T23:15Z",
+   "checked": "2026-12-23T06:12Z",
    "ok": true,
    "new": 0,
-   "seen": 10,
-   "lastOk": "2026-12-22T23:15Z"
+   "seen": 11,
+   "lastOk": "2026-12-23T06:12Z"
   }
  ],
  "items": [
+  {
+   "t": "7 Best Tirzepatide Providers for 2027: FDA-Approved and Compounded Options Compared - The Ritz Herald",
+   "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbEx1MzhMOFJzcXRnNXBONnVJLThDWFRET1otaXh3RVFFS1pwLXlNTkJHdDFDdWI0SFlsSldNTWpCbVFtMGRtWncxVGRlU2VDNHBOLWdNeXBVeTY5eUxWMWVPMzBybXI5cWFZRFNZVHV1WEhuVHFSaWlUV1BEaEVqVmJ3Z0xlUDA4c1ViVmhQcExtbDlidHFTU3FUZDNrazM3aFV1dktsLWxMUQ?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews",
+   "x": "7 Best Tirzepatide Providers for 2027: FDA-Approved and Compounded Options Compared The Ritz Herald",
+   "c": "Industry"
+  },
   {
    "t": "Revocation of Food Standards for Milk and Cream, Cheeses and Related Cheese Products, and Frozen Desserts",
    "l": "https://www.federalregister.gov/documents/2026/12/22/2026-26055/revocation-of-food-standards-for-milk-and-cream-cheeses-and-related-cheese-products-and-frozen",
@@ -259,6 +267,14 @@ window.FEED={
    "s": "gnews-state",
    "x": "Pharmacy Shipped 116,786 Semaglutide Vials to Iowa Before FDA Inspectors Found White Particles in Samples NewsBreak: Local News & Alerts",
    "c": "Regulation"
+  },
+  {
+   "t": "US finalizes policy easing curbs on compounding of unapproved peptides - Reuters",
+   "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXFjNWNWNVRLOEhubVZ2blMyVEpXSFhUNGlNU1RqcDYyMmR1djlUVTJfVzdFeGxpRWVaU0x3aGdwRnItTm5CQkJ0V0ZydkVmOG11ZGFld1ZzT3BsR0pVVDlWeFJuS1BYNUphbUNMVzM1M0MyRzh0YWZXcVk3eG94aWJZcm4taWZ0ZVJ5QTZrNG9KQlFudHREbzVxS09IZnlkaW1PYzB4OVJ4eHBxaExLSVkxLXlibHJS?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews",
+   "x": "US finalizes policy easing curbs on compounding of unapproved peptides Reuters",
+   "c": "Industry"
   },
   {
    "t": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food,…",
@@ -757,6 +773,14 @@ window.FEED={
    "c": "Safety"
   },
   {
+   "t": "Hims & Hers details plans for new Peptides+ subscription service - Healthcare Brew",
+   "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUzRGZm82cktnSXNIMVgwck1MZzNYY2NvYjV3ZEZ1UENBSXlocWQ2a3ZDc0lmV2FWWEo4VHJublRnOEhwRFlaLTBIS3hjRkdtRk04OEF5QXdoOVk3STRoVmpOMUNkRWRwN0lJSl8tdGNUNFVKQVpqRHVZQ210dFVJdzJZMzN2c05lR1h2bHF1cDJtYnM?oc=5",
+   "d": "2026-12-10",
+   "s": "gnews",
+   "x": "Hims & Hers details plans for new Peptides+ subscription service Healthcare Brew",
+   "c": "Industry"
+  },
+  {
    "t": "Medical Devices; Orthopedic Devices; Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating",
    "l": "https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with",
    "d": "2026-12-09",
@@ -919,7 +943,7 @@ window.FEED={
   {
    "t": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access - Herb.co",
    "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qQkpwc1Bxb19YQmt1N3dpT1BqdVcxcTFGQTQ3ZTFGNDZ0dW1JRXNLdVBzLTdheEdHWlVkLVNWVmxnYjZ3MS1VbXVhZlJKNnFSQ1pocWc2bFNldw?oc=5",
-   "d": "2026-12-08",
+   "d": "2026-12-07",
    "s": "gnews",
    "x": "Are Peptides Legal in Thailand? 2026 Regulations, Customs and Medical Access Herb.co",
    "c": "Industry"
@@ -1378,30 +1402,6 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means News-Graphic.com",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Manning Live",
-   "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlaZEszMXVLTk80aU1DS2VuUjAxUkIwMU96Vk5CZHR5aUp0Zy1uUlh5bjJmanZVS3RLWTBEV2JTSk5tWlgtZEM0bURkeF9qMUJSNWs4dVB0Vm9UTFRHUjFnTkFRb0ZZdEFkcVZxQjNGc3FkNFlKdWRBMEVqRllYM3I0ZGVPVFFjSzE3LUtIV1JBSmtEMFk2NHBzOVZlTGd6OFJ0QXZMTlZlRXcyWFcwZjVtMGs?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means Manning Live",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Cottage Grove Journal",
-   "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWl1NzRadUk5MDJpemZYV2lrSTdkdy04dEF6ZjV4Z3JRRGRwRExFZzJjM2U0UWRCaTNWSkNiSndHOTNYa0t1aHNQdEhYRzFTUGtFekhyZ2dDaUlWenc4eW50Y09zdFUxT001QU5DRmxUYlRkWkZQb25qMHZKRzl6cEZrUG9BY2l2bXpYNTA3MDJXd2hmdWh5T0RGVzZzUzhOSVJyMUc2am5tSjBER0RuM0tJdUZXQ3llRVZlNUhNY0NaOHp2YkE?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means Cottage Grove Journal",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Stacker",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODRtVDNrX1l3R3lhN3FPM0FmcGRtQWRycy1XUWlzRFNDZGhIcHQyZXlsVGp3S21FdEpyMnZiTUtleGtYWm1EaGloUzlTR0FJeVVqamdtVl9XYnZvUXpHZGZBcmo1MFhKU2JTRy1adXVKOHdidUhRVEdKWEtZNXJxVWx6NzZJVWthckVJa0oySFUzSFFOc040?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means Stacker",
    "c": "Industry"
   },
   {
