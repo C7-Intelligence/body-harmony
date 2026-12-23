@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-23T06:12Z",
+ "generated": "2026-12-23T14:00Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,10 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T06:12Z",
-   "ok": true,
-   "new": 110,
-   "seen": 146,
+   "checked": "2026-12-23T14:00Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-23T06:12Z"
   },
   {
@@ -19,11 +20,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
-   "new": 16,
+   "new": 17,
    "seen": 45,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "stat",
@@ -31,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 2,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "bpd",
@@ -43,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   }
  ],
  "items": [
@@ -126,6 +127,14 @@ window.FEED_ART={
    "s": "gnews-a",
    "x": "What BPC-157 Reveals About One of the Biggest Challenges in Peptide Research ZME Science",
    "c": "Industry"
+  },
+  {
+   "t": "Targeting mitochondria-ER contact integrity with MOTS-c protects against cigarette smoke-driven skeletal muscle dysfunction.",
+   "l": "https://doi.org/10.1016/j.metabol.2026.156907",
+   "d": "2026-12-22",
+   "s": "epmc",
+   "x": "Metabolism · Wang Z, Deng M, Li C, Liao L, Li R, Miao J, Wang H, Zhang Q, Zhou X, Hou G, Wang C.",
+   "c": "Research"
   },
   {
    "t": "Millions of dollars' worth of unapproved peptides stopped at the border - RNZ",
@@ -1006,14 +1015,6 @@ window.FEED_ART={
    "s": "gnews-gh",
    "x": "Oral Peptide Approvals and Specialty Drug Demand Drive 6.9% openPR.com",
    "c": "Industry"
-  },
-  {
-   "t": "miR-18b-5p Suppresses Neuroinflammation and Ferroptosis in Sepsis-Associated Encephalopathy (SAE) by Inhibiting MAPK14.",
-   "l": "https://doi.org/10.1002/jbt.71164",
-   "d": "2026-12-01",
-   "s": "epmc",
-   "x": "J Biochem Mol Toxicol · Huang D, Zhang Y, Huang H, Yang M, Duan Y, Wang Z.",
-   "c": "Research"
   },
   {
    "t": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and…",

@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-23T06:12Z",
+ "generated": "2026-12-23T14:00Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
-   "seen": 4,
-   "lastOk": "2026-12-23T06:12Z"
+   "seen": 6,
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "fr-fda",
@@ -43,10 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-23T06:12Z",
-   "ok": true,
-   "new": 14,
-   "seen": 48,
+   "checked": "2026-12-23T14:00Z",
+   "ok": false,
+   "error": "HTTP Error 503: Service Temporarily Unavailable",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-23T06:12Z"
   },
   {
@@ -55,11 +56,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "fierce",
@@ -67,7 +68,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +81,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
-   "new": 170,
-   "seen": 193,
-   "lastOk": "2026-12-23T06:12Z"
+   "new": 168,
+   "seen": 192,
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +93,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +105,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +117,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +129,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "doj",
@@ -140,11 +141,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "usada",
@@ -152,11 +153,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "mhra",
@@ -164,11 +165,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T06:12Z"
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +177,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
-   "new": 3,
-   "seen": 24,
-   "lastOk": "2026-12-23T06:12Z"
+   "new": 2,
+   "seen": 23,
+   "lastOk": "2026-12-23T14:00Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +189,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T06:12Z",
+   "checked": "2026-12-23T14:00Z",
    "ok": true,
    "new": 0,
-   "seen": 11,
-   "lastOk": "2026-12-23T06:12Z"
+   "seen": 10,
+   "lastOk": "2026-12-23T14:00Z"
   }
  ],
  "items": [
@@ -277,6 +278,22 @@ window.FEED={
    "c": "Industry"
   },
   {
+   "t": "Registered Outsourcing Facilities",
+   "l": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
+   "d": "2026-12-22",
+   "s": "fda-drugs",
+   "x": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified…",
+   "c": "Regulation"
+  },
+  {
+   "t": "DataMEDS AI Announces Corexa Health to Focus on 3PL Services Following FDA's Final Interim Access Policy for Compounding Using Certain Peptides - Newswire",
+   "l": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPODgwb2hLV19ISlMwYm9jRXgzejBpaGxVd2VaSzBDTXA4SGlndzlyY1dIX0c2elhqNlo5WlJoSnBRV1J5TVQySS1JREQ4UTBwWk5oU09BZUdvLW9mZGduRHN3WWNuMmItaF9ZaHhOMy1oMTJGajdoWlRpRXlVeHZkNndENDF4S08zeHF5SW1EWFA2V1VBalNvdDAwQy04MmU5V2UwZzNfMXEyR2I3OUh2dWJ6RzFxbmVhaS1XTzRmbXVSWmp4NnZJWnVKX2ljclVJYXZyb1gzWDRfZ3JrM1ptN2NidnQ?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews",
+   "x": "DataMEDS AI Announces Corexa Health to Focus on 3PL Services Following FDA's Final Interim Access Policy for Compounding Using Certain Peptides Newswire",
+   "c": "Industry"
+  },
+  {
    "t": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food,…",
    "l": "https://www.federalregister.gov/documents/2026/12/21/2026-25929/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
    "d": "2026-12-21",
@@ -314,14 +331,6 @@ window.FEED={
    "d": "2026-12-21",
    "s": "fda-drugs",
    "x": "The Compounding Quality Center of Excellence’s free in-person training programs target outsourcing facility staff and offer continuing education credits. The training will open for state regulators and pharmacy compounders if space is available.",
-   "c": "Regulation"
-  },
-  {
-   "t": "Registered Outsourcing Facilities",
-   "l": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-   "d": "2026-12-21",
-   "s": "fda-drugs",
-   "x": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified…",
    "c": "Regulation"
   },
   {
@@ -1394,14 +1403,6 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means Carroll County News",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - News-Graphic.com",
-   "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSmhoaTZ2YXRqelJhbWZhX05GWDQxeTJVM3lPeUJvcGlGWmc2YnQ0dlFIQjZFc0tNYVVpd2h4VWVpUzVIQWtVN3d4ckUxdHVPeG9XaldaY2VJU3BoblRVY2FQRlM3cWItdDF3ZHAwQzZFLU5DdVVPdl93WUt3T2h6Z2ZBcVg0NGFlZHVONHl5QkxlUDd3TnBrc1VkSzZfcnZUUEpzVHF2WW9xcXhqRTRsRVMtWnI0MGVBZFBtYXpDMWhqMHdGWVZLbExZQkN2a2dDY3dFbXMtZGVHSGxYMXpEcGdFZGRtTnpYSEpxLXoxSGItOFhMWnp4ZTdGTVI?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means News-Graphic.com",
    "c": "Industry"
   },
   {
