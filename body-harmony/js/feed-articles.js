@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-23T14:00Z",
+ "generated": "2026-12-23T23:11Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,12 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T14:00Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-23T06:12Z"
+   "checked": "2026-12-23T23:11Z",
+   "ok": true,
+   "new": 104,
+   "seen": 141,
+   "lastOk": "2026-12-23T23:11Z"
   },
   {
    "id": "epmc",
@@ -20,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-23T14:00Z",
+   "checked": "2026-12-23T23:11Z",
    "ok": true,
-   "new": 17,
+   "new": 19,
    "seen": 45,
-   "lastOk": "2026-12-23T14:00Z"
+   "lastOk": "2026-12-23T23:11Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T14:00Z",
+   "checked": "2026-12-23T23:11Z",
    "ok": true,
    "new": 0,
-   "seen": 2,
-   "lastOk": "2026-12-23T14:00Z"
+   "seen": 1,
+   "lastOk": "2026-12-23T23:11Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T14:00Z",
+   "checked": "2026-12-23T23:11Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T14:00Z"
+   "lastOk": "2026-12-23T23:11Z"
   },
   {
    "id": "gnews-gh",
@@ -56,14 +55,46 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T14:00Z",
+   "checked": "2026-12-23T23:11Z",
    "ok": true,
    "new": 0,
-   "seen": 9,
-   "lastOk": "2026-12-23T14:00Z"
+   "seen": 10,
+   "lastOk": "2026-12-23T23:11Z"
   }
  ],
  "items": [
+  {
+   "t": "Store owner of London shop says his peptide products were seized by Health Canada - CBC",
+   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbC1EZzU2VVdRQ2gzR1h6czJJeng1YWJ2WjFEQXI0QTFpYUFjV3Y4Vk5FdjRnYUZEcExiaS1zSm5xZS14MGs1VV9rd3RReVBjR3NrU3BSdElYOGR2aEhZUElsdU13bi0yYTRPWGVtQVdTdWJfd3RELWdCTEVQZi1fbk9rcGR4SHE4d3hTTVVR?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews-a",
+   "x": "Store owner of London shop says his peptide products were seized by Health Canada CBC",
+   "c": "Industry"
+  },
+  {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews-gh",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
+  },
+  {
+   "t": "Doctors warn parents of teens about risks of peptides - NewsNation",
+   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IS1FRYWRxZmRSQThqVi1pUjM2cmVUWFJXd1ZTYUFPNXd0YUlPR0lObjQ5RW9sbldZMlYyMDZRT3RxNkY1WlJjaVBJOTZvR0JuNnhITnVyMjRISWFmR0JZNjVocnEybHNuN3BsR240SkpIUDJkUWlna2lEVC1NZXPSAYQBQVVfeXFMT0dxcWxLb1UwbE5KdXBDU2haQkpyWUZ2QTdtOXRrdzE4aExhR1hCNDI3ajNYTnpLUnBONGg5QTE3YkZYWlBOUTNDM0pNYjlrUGt1ckVqbVNKZ3VmM2JsWC1fVGw4NEdPSFVFcWticmFFUVFFRmdTYlJMNE5LWC1GbUt2UTJo?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews-a",
+   "x": "Doctors warn parents of teens about risks of peptides NewsNation",
+   "c": "Industry"
+  },
+  {
+   "t": "Public advisory - Health Canada warns about contaminated unauthorized injectable drugs seized from TGM Pure Peptides - PR Newswire Canada",
+   "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcVhPelllTnBSS2FnY1BKS0ozVmRFZ0lIZTcwRm5qTERfakpTdXJlcnUzdF9TcVFxWHROWGRZUUhQUzFwMUltVjktcGdUbzFKMU1HUlpHWGFvTDV6RHY0ajFzV2lwUGUtU1FHbTByTGQ4eXU5cXYwNWE0Z3FPVWlLTjVnaFV1MTR5cGJsNi03enF3TGNJMXZaTFBpU0VfWE1qb0t5OUYtSWYwTmFxaU9uMW9zOTdsM3BNYVE0c2NQQ0xQY0pudnYwUVpzZUpwRy1Bekl5cTJkbUhucHFJZHF0LXh3TEcyVktPLWtLS3JSWGRwY0JrNUYwZ0FNWQ?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews-a",
+   "x": "Public advisory - Health Canada warns about contaminated unauthorized injectable drugs seized from TGM Pure Peptides PR Newswire Canada",
+   "c": "Industry"
+  },
   {
    "t": "Certified Compounds Launches New Research Peptides Website: - GlobeNewswire",
    "l": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWEZMZ2l4NjU4Njd0eTByX1lLemV2eUZMUVhVVFNhRWszQVhDdXMtRVpyQ1FXa3VCR1N5ZXFoQWNyY2xLSHMtaHFYZU85SHZISWVLcTVwX28wTVBIalRuTUlXUHlsYXF4MmRvdVJ1RGFSakQ0MXVEYnY3TTllUkUwcWdmQmVvT2tRbEFPWmE5czVNeS1VeE9RbmlJSEpieW5FVjlIU1NYZ09PMWltb1I3dmVhOFU3ZWVzVUgzc0FWVnlUV3d3OWM5Z0hUQkFNLVh4SVEyN2g2RjJsOElOTkg3YUZoWlZDSWJwWDM5Vlloa01wemUyU2t6Tkt5WTNFY2c4YzFXbGF6UWVRSkJoM1lGcUNqQQ?oc=5",
@@ -113,14 +144,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Store owner of London shop says his peptide products were seized by Health Canada - CBC",
-   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbC1EZzU2VVdRQ2gzR1h6czJJeng1YWJ2WjFEQXI0QTFpYUFjV3Y4Vk5FdjRnYUZEcExiaS1zSm5xZS14MGs1VV9rd3RReVBjR3NrU3BSdElYOGR2aEhZUElsdU13bi0yYTRPWGVtQVdTdWJfd3RELWdCTEVQZi1fbk9rcGR4SHE4d3hTTVVR?oc=5",
-   "d": "2026-12-22",
-   "s": "gnews-a",
-   "x": "Store owner of London shop says his peptide products were seized by Health Canada CBC",
-   "c": "Industry"
-  },
-  {
    "t": "What BPC-157 Reveals About One of the Biggest Challenges in Peptide Research - ZME Science",
    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWms3Zjlab0FKZjYxXzMtc3hnTkhBeDk0Si03Zk9oMVlKRUxtNDd2aFcxVDA3UjBYcGduaE4xcFQwNThVUFpBeHMxMVQ5aVNCc1VvWEtsZ0NQb2RkTDJlb0IzNjUxd1JSYWtEbW90T3ZYdkVRaTBRVFh1NWRJUHhmdmpHdXYwbkVmY2RYSHpiTmxNdWpRdWt6OVFOamV4eDUtQVBzdWNUWk83ajNTdkVFWWRMdWJraVlJazllbWRlRQ?oc=5",
    "d": "2026-12-22",
@@ -134,6 +157,22 @@ window.FEED_ART={
    "d": "2026-12-22",
    "s": "epmc",
    "x": "Metabolism · Wang Z, Deng M, Li C, Liao L, Li R, Miao J, Wang H, Zhang Q, Zhou X, Hou G, Wang C.",
+   "c": "Research"
+  },
+  {
+   "t": "Glucagon-like peptide-1 receptor agonists and gastrointestinal malignancy: Mechanistic plausibility, conflicting epidemiology, and the emergence of metabolic oncology",
+   "l": "https://europepmc.org/article/PMC/PMC13894248",
+   "d": "2026-12-22",
+   "s": "epmc",
+   "x": "World J Gastrointest Pathophysiol",
+   "c": "Research"
+  },
+  {
+   "t": "Cardiometabolic disease: molecular networks, pathway-directed therapies, and precision care.",
+   "l": "https://doi.org/10.1186/s43556-026-00712-0",
+   "d": "2026-12-22",
+   "s": "epmc",
+   "x": "Mol Biomed · Wang C, Zhou F, Sun T, Liu L, Meng Y, Tian L.",
    "c": "Research"
   },
   {
@@ -209,6 +248,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market - Medscape",
+   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHpjdnNraHZKdnNha3VhOTNQY2ZTTk9vd0FlVkJrdzV4bDhFV0lEUnZBMVVsckhuTXJGSHYzWFA5N3I2Ym9wTE56Zmlmd1Y3dWlHam83Q1ZBRzYyWVJFQmNXcFVXX1VuUjBFandfZ0hTdGNBSUkwbGcybjlidUhSRmgxdWxjUzZOcTJTeXNEcU1CcHY2TDRuOUEwZXBGdFRuTnc?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market Medscape",
+   "c": "Industry"
+  },
+  {
    "t": "Around $6m of unapproved peptides seized at border in three months - 1News",
    "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJJMXFvbG8xTjB2aXVGSkV3eGN2T3A5RFhDQUw0Yml5eXZGR2F3VUh0UW1hTGpGZnF6YURnNTJMTEZOcVBBUkdZaFRvc3RkUy0xVTBFTm5vRkQzbExxbm8wU2thUktCczhraC0ySUJYeWMwVWdaYWIyaDFueXVHWmRVSWxOQ3pJZHFLRXBkckhuVzhUYjhVeGtvUnM3RlEtSEhV?oc=5",
    "d": "2026-12-20",
@@ -249,19 +296,19 @@ window.FEED_ART={
    "c": "Research"
   },
   {
+   "t": "The Retatrutide Report: What the Zepbound Trial Found - Men's Fitness",
+   "l": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvTi1Cc2tqM0FwbjJUUGlxV0cwLUV2eHYybkNybENTVUl3VHljY1lEWlJCZm1RcUp6ZHZYcXo2MHlHS1cyNVZuY3hHeVd1S0RKcklFTE1Tck5FZllGTjhUdGdsWVlMVXEtVkVPTU82RTFqcnJWX0E?oc=5",
+   "d": "2026-12-20",
+   "s": "gnews-a",
+   "x": "The Retatrutide Report: What the Zepbound Trial Found Men's Fitness",
+   "c": "Industry"
+  },
+  {
    "t": "Eli Lilly’s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial - 2 Minute Medicine",
    "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnh3WmZhaHVLUnFZSHBnTHRURGhRUU5XUUVHejFkM1pIbjNmM2V6MFJVVjBYZ0NWb2dqYmpzYmhuaHA1S3RqYzBuWlZYLWNHZXdBOE45NWhRYm9pWm9KeHItOTRNUS1KXzBKUG1na2E2b3RyVmRESVN1R0RhbllyREU3ZEppR0dSREVLTmNob29kTkIycC1HLW5BVV9WZ1NBcHpVclo0SjhYQVZmMzVGTl81ZDRSTXJ4UU1iMlRCMnZfMlE5YmxjUnBRTm0?oc=5",
    "d": "2026-12-19",
    "s": "gnews-a",
    "x": "Eli Lilly’s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial 2 Minute Medicine",
-   "c": "Industry"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-19",
-   "s": "gnews-gh",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
    "c": "Industry"
   },
   {
@@ -473,38 +520,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Kentucky Board of Pharmacy warns against unapproved peptides marketed for weight loss, anti-aging - LEX 18 News",
-   "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZjVGdGVFaTBVZVVFMHJlT3FRTi10RVJPTHZKNUUzYlBOVFFKZFpzWENXWG1fYjZVZTlHNC1ZWUJabnNOTDBZNWk0dVNoRzI2N2VacXc2ZEVqMElXNE5ZTFotb29XRjQ5VHNBcERwQzA0Mm9mVkZia0NXbnl3dC1GR0VPNjZvRDdNOG9zck5pNVBiY2M4eVhhQnk2REhpU3l1ek9vRE91RVA4QXZOWDBrQXZVTGp3RXZFdmYzcXBCTTBGUnFmc1ZNdTh4ZFh6c2h5YnE5UjhpNGk?oc=5",
-   "d": "2026-12-16",
-   "s": "gnews-a",
-   "x": "Kentucky Board of Pharmacy warns against unapproved peptides marketed for weight loss, anti-aging LEX 18 News",
-   "c": "Industry"
-  },
-  {
-   "t": "Clavicular’s peptide customers allegedly lose $380K in hack - Protos | Informed crypto news",
-   "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb1VHZDFrZ0stR3ZzWnVvVTVWVUNfWjFaeUM5b2JURm5Jdm5IVFhzRW5LbVZEdHdpVEZZdVhwNG1TTEZkS0RmeGMzdU05U2FHaEUydEVQcG5QQUlVTFlCcG5zRHJNNWVKejZDQmJOMWRCSVgycjROZGFDaFgwcUdOZU13Zw?oc=5",
-   "d": "2026-12-16",
-   "s": "gnews-a",
-   "x": "Clavicular’s peptide customers allegedly lose $380K in hack Protos | Informed crypto news",
-   "c": "Industry"
-  },
-  {
-   "t": "Gilberto Lopes: Retatrutide Products in South Florida Need Independent Verification - Oncodaily",
-   "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44XzBadGJnb1RJRHBpMnprZzNtb2VkY3FzU3lwaHN3VG9xZXhFOUxOelFHTUFiam0zSTM5MWxOelNva1Y2Ti12S3ZVNWNlX2hjOWFWcC1Mc3ZBRGdiSDBlay1qbkpXZHhUZFpEUU1Ga0c?oc=5",
-   "d": "2026-12-16",
-   "s": "gnews-a",
-   "x": "Gilberto Lopes: Retatrutide Products in South Florida Need Independent Verification Oncodaily",
-   "c": "Industry"
-  },
-  {
-   "t": "Protocol MD Now Offers BPC-157, MOTS-c and Epitalon Through Licensed 503A Pharmacies - USA Today",
-   "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbkRuTXc5WS0xRERwZ1NJbGtjOHR5dHdKeXhieWdHeE5NZkJCN2hzWkV2ZTN0eWs3YWNublNaYzNMOHpYX3d6MnFvT2VmMzBRTXlVbUFuYUtIaC1aUFA0OUhPVmxtck9acjFCcXpNNE50MEdsbGd3S2tZMHRqN25raEpQeE5PY2hUUTF5YUJ4MjBoNnhrMlM5RTZsMXdKQ0Q0b2EyZHdMc0xSaklLOHBvVUZ0NHVrbURTWmFHNE02d0lSeWN4NERDekR3RGIzTlZi?oc=5",
-   "d": "2026-12-16",
-   "s": "gnews-a",
-   "x": "Protocol MD Now Offers BPC-157, MOTS-c and Epitalon Through Licensed 503A Pharmacies USA Today",
-   "c": "Industry"
-  },
-  {
    "t": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
    "l": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
    "d": "2026-12-16",
@@ -542,6 +557,14 @@ window.FEED_ART={
    "d": "2026-12-16",
    "s": "epmc",
    "x": "MedComm (2020) · Zhang X, Zhan H, Shu L, Yang B, Zhang W, Zhou X, Li Z, Feng J, Zhang Z.",
+   "c": "Research"
+  },
+  {
+   "t": "PFAS, cholesterol, and lipoproteomics in Swedish adolescents: an exploratory study.",
+   "l": "https://doi.org/10.1186/s12944-026-03155-2",
+   "d": "2026-12-16",
+   "s": "epmc",
+   "x": "Lipids Health Dis · Stensson N, Lignell S, Freeman D, Jordan F, Helmfrid I, Karlsson H, Ljunggren SA.",
    "c": "Research"
   },
   {
@@ -966,30 +989,6 @@ window.FEED_ART={
    "d": "2026-12-01",
    "s": "epmc",
    "x": "Rapid Commun Mass Spectrom · Carneiro GRA, da Costa Nunes IK, Dos Santos Cardoso GR, Dos Santos PF, Padilha MC, Nogueira FCS, Pereira HMG.",
-   "c": "Research"
-  },
-  {
-   "t": "Microglial Labeling in Mouse Spinal Cord Injury: A Review of Timing, Efficacy, and Specificity.",
-   "l": "https://doi.org/10.1002/glia.70240",
-   "d": "2026-12-01",
-   "s": "epmc",
-   "x": "Glia · Colbert R, Di Stefano J, Dooley D.",
-   "c": "Research"
-  },
-  {
-   "t": "Semaglutide-Induced Weight Loss Does Not Impair Muscle Function and Improves Endurance Running Capacity in Obese Mice.",
-   "l": "https://doi.org/10.1002/jcsm.70427",
-   "d": "2026-12-01",
-   "s": "epmc",
-   "x": "J Cachexia Sarcopenia Muscle · Minderis P, Cesanelli L, Sviderskis M, Venckunas T, Gray SR, Ratkevicius A.",
-   "c": "Research"
-  },
-  {
-   "t": "Reduction in T-Cell Mitochondrial Respiratory Capacity After Reaching a Weight Loss Plateau.",
-   "l": "https://doi.org/10.2337/db26-0304",
-   "d": "2026-12-01",
-   "s": "epmc",
-   "x": "Diabetes · Valencia AP, Brandao AF, Melhorn SJ, De Leon MRB, Marcinek DJ, Schur EA.",
    "c": "Research"
   },
   {
