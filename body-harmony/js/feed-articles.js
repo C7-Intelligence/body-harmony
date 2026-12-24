@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-24T06:20Z",
+ "generated": "2026-12-24T18:54Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-24T06:20Z",
+   "checked": "2026-12-24T18:54Z",
    "ok": true,
-   "new": 102,
-   "seen": 141,
-   "lastOk": "2026-12-24T06:20Z"
+   "new": 97,
+   "seen": 135,
+   "lastOk": "2026-12-24T18:54Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-24T06:20Z",
+   "checked": "2026-12-24T18:54Z",
    "ok": true,
-   "new": 16,
+   "new": 18,
    "seen": 45,
-   "lastOk": "2026-12-24T06:20Z"
+   "lastOk": "2026-12-24T18:54Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-24T06:20Z",
+   "checked": "2026-12-24T18:54Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-24T06:20Z"
+   "lastOk": "2026-12-24T18:54Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-24T06:20Z",
+   "checked": "2026-12-24T18:54Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-24T06:20Z"
+   "lastOk": "2026-12-24T18:54Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-24T06:20Z",
+   "checked": "2026-12-24T18:54Z",
    "ok": true,
    "new": 1,
    "seen": 11,
-   "lastOk": "2026-12-24T06:20Z"
+   "lastOk": "2026-12-24T18:54Z"
   }
  ],
  "items": [
@@ -77,6 +77,46 @@ window.FEED_ART={
    "d": "2026-12-24",
    "s": "gnews-a",
    "x": "Health Canada finds bacterial or fungal contamination in injectable drugs seized from online seller TGM Pure Peptides ThinkPol",
+   "c": "Industry"
+  },
+  {
+   "t": "Health Matters: Health Canada issues warning about unauthorized peptides - Yahoo News Canada",
+   "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRXhXQ1BPQ01oQ1haR2l2TjFrNHJUZ3NhTmZ1emtpXzhNSHFUdTN0enVYSmhSRDh0VDRJb2FKaUhxXzVXMWwwM1NObFkxUUZjWmRFekd6T1NES1gzUTdQYVRfbUdMMHJnZzRKQ0FVY3A4dmNZSWVsSjRjWnJWR1FHNXJB?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-a",
+   "x": "Health Matters: Health Canada issues warning about unauthorized peptides Yahoo News Canada",
+   "c": "Industry"
+  },
+  {
+   "t": "Health Canada says these peptides sold online may have bacteria, fungus - Global News",
+   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR2dqVmpBVDRjeVR4MDQxYmFEMVRHV0s0RVpJck9WWWE5VlliZEhJLUpZZXZsRjNYdlp5My02R05zWjJsaG44SkRXTnVBRS1wTnFmMmdUdl9QZ2lPci1lY0c5bWlxSUszc3poSlZQVUtxYWVHMDZnSUFJM1RVWHE3X2RLSThFdGg3dVE?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-a",
+   "x": "Health Canada says these peptides sold online may have bacteria, fungus Global News",
+   "c": "Industry"
+  },
+  {
+   "t": "Health Canada warns against unauthorized peptides after bacteria found in samples - SRN News",
+   "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmRFcUlaRk9sU0Y1aW9JZks4WjZLc1pSTEVaX0Z2UENHdFg2NUw4azlGd1hiZ0J0NVc2RUVLQkxkdk1STUs2RWZBelJpVlUtNFpQRmpuNG1TM0RhTVktNXdEdFZaVGg2ODdNTFUyalVzVGJSYnZ5dDV6MGswbjBpTGMtUlNIOHhsMC1WNlZHWGY1LWotbWJnNkNud2pDYmo5S0p1TA?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-a",
+   "x": "Health Canada warns against unauthorized peptides after bacteria found in samples SRN News",
+   "c": "Industry"
+  },
+  {
+   "t": "Canadian Ministry of Health warns of contaminated peptides after seizing 1,618 products in Edmonton - arabcanadanews.ca",
+   "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ0FxRF84VlE2b0thX09KY05Xd281bXJod2F1Y3hBc1JVb0RvT1owVlRpelp1VW52Qm13Skw1aGgzY0tIbUtqUTJKei1pOTZidTQ2RFNxT2dRc0ZJS3o4QjJ3cHBIdmIzZTdOZ2xjQTNvNXlYT0VVSHJFajFFNU1nbXNFdHpRSVczYWtENWJPdWQ3N05xUGxjdF9OYUhCaGRXWWw0SmkzV01ldHBLcGI2OUdkNG5kUWIwSnVQOFp3TnFKMl9wWGhtYkJrZDZybWFi?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-a",
+   "x": "Canadian Ministry of Health warns of contaminated peptides after seizing 1,618 products in Edmonton arabcanadanews.ca",
+   "c": "Industry"
+  },
+  {
+   "t": "Blue Interactive Agency Publishes New Resource on Peptide Therapy SEO and Patient Acquisition in the Age of AI Search - Tallahassee Democrat",
+   "l": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNX0VMb1VlY0J4bWhTRHp6LU9JMXRzeUhJUVpIUlRsOUx2aDVhNndNVU1qZTJOMmllQWhzcmtKbTJ2bDBfUFRhZkZ1R19WMi1LNkNoMUJjeXhWUzNHcFFsd3JyendvZWtvUERYZGd0cWwzZHdBLVlLXzNNNlllWE1qbXg1bVRLb29jb2hTbzdJZWktXy04U29iMGpvVno3LUZHTGMtTzBtbmdwdVVYQkVqdzFvUm9qUlZTNndVQzZtaEdoN3M3RzA0YnJvdHNjQk1mWWdsUDZpV2Z4eUVCWkoxYUZISkkzd29ZSVZ4VmpzQVNzY2l2N3d0US1uUF9RQmNYZXlZ?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-gh",
+   "x": "Blue Interactive Agency Publishes New Resource on Peptide Therapy SEO and Patient Acquisition in the Age of AI Search Tallahassee Democrat",
    "c": "Industry"
   },
   {
@@ -110,6 +150,14 @@ window.FEED_ART={
    "s": "gnews-gh",
    "x": "The Honest Guide to Choosing an erectile dysfunction clinic toronto: What Works, What Doesn’t, and How to Spot Quality Care - View IVsjAO7d5 NTNU",
    "c": "Industry"
+  },
+  {
+   "t": "A long-acting quintuple agonist for the GLP-1, GIP, glucagon, amylin, and calcitonin receptors induces greater weight loss than retatrutide in obese rats.",
+   "l": "https://doi.org/10.1016/j.molmet.2026.102499",
+   "d": "2026-12-23",
+   "s": "epmc",
+   "x": "Mol Metab · Douros JD, Mowery SA, Dodson WS, Kalwat MA, Shrinivasan R, Ordóñez A, Layer JH, Cannavino J, An J, Schurdak J, Campbell JE, D'Alessio DA, Seeley RJ, Perez-Tilve D, Gupta RK, Knerr PJ.",
+   "c": "Research"
   },
   {
    "t": "Certified Compounds Launches New Research Peptides Website: - GlobeNewswire",
@@ -190,6 +238,14 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Mol Biomed · Wang C, Zhou F, Sun T, Liu L, Meng Y, Tian L.",
    "c": "Research"
+  },
+  {
+   "t": "Certified Compounds Launches New Research Peptides Website: See the Lab Report for Your Exact Batch Before You Buy - The Manila Times",
+   "l": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQYkNoUUc5cXJpd2tFQjZQcEVtTGdqM0owOWVidDRTeWlIZVdGQTV0VkE0OFA3dnhMOHJ3aWpBYS1SOXE0cXpJRTZ6QjBRZnFKUGJuc2NBWlZmSC10TEhsYURneV82ZWt5LU9UTWlVOGRjc1BmY3RMbmQxN2lqbUpiWmxOSkdDdWpQY1VTM0FLM0JJNWNYTlJicW9vZ2RLaGsxS0ZRT0V0Q2xnNUxUV2c0M1V6RTlxakdyWU9XUFhyWDBjZWlfV1Q1cHlWMnVETGZkLTNVTUdpdnVCUDNiaUtQckcwamFubGFFbHQ4NEFzdWpjdkh4VXJQTWZNYURVMzNDOHpKMU0xdm40bW1waGU5cVV4YzEyQdIBmwJBVV95cUxOaUVOblY0T2xPWWxoSnlDV3NaWW5EUlczTnBMR0w2c2xFX0kyN3RwZFFqa0tKcENaRUxSUUdYdWc1aFBSRjY3US1jdWpBaHlieGVBdmFZbGY3WkwxcXRoWjdxYzlXN05tWDM0YjN5c0g5ZWRJOF9SOUpqZkR5b3R0cksydGVSUzlLYzE3S3FlbTI3V29pRkY5VVU0NXBQUnpjaXdlR2QyY2pVZkRlVXdieTNkOXBCcTlhenQ3UVAyeFlWMnJ1cmJOQldtSHNEUjNlaVVPNHpwNDFqdUpNVjM2Wjh5blo3ZzRDSGpLd08yaWFURjh1TUtTMDJGSVhpa1dVcENlUWpib18ta2NmTGc3c2Vxb2JSTmcwNkNV?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-a",
+   "x": "Certified Compounds Launches New Research Peptides Website: See the Lab Report for Your Exact Batch Before You Buy The Manila Times",
+   "c": "Industry"
   },
   {
    "t": "Millions of dollars' worth of unapproved peptides stopped at the border - RNZ",
@@ -456,27 +512,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Peptides Costa Rica Brings Multiple Research Peptides Under One Price With Bundle & Save - Big News Network.com",
-   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObWFUWTFLbnVUbnhxSlMySWZwRUtwbWRNQ1A5THItU19DRHpQUmNIOVpTZFFNbGdqcTBXNW9mNVM5Z0p5QzQxMzZzV0JFR0M1N0NEWnlRSUJHSVN2dk5ablRXcHEzTXhNOUtBS05nOW0xWEZHYkR1d3ladWpWZ1ZWWnp5SnFsd1BWWmtoODlxenRSd24wT2hhTlpLWjkzREhDZm5XVEg0VUx1VS15c0hWeVlLbHdwUEN5dlBESXlMMUlvbGhkeENJYlJST18?oc=5",
-   "d": "2026-12-17",
-   "s": "gnews-a",
-   "x": "Peptides Costa Rica Brings Multiple Research Peptides Under One Price With Bundle & Save Big News Network.com",
-   "c": "Industry"
-  },
-  {
    "t": "10 Cheapest Online Tirzepatide Providers Without Insurance (2027) - Forbes",
    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGh0ZTd4MzBoUkxuYnF6X2lkNFNaWTB1N3dxNFhBOG5jNEhCaU1zTHJlcWF5ZTZ6Y2lpY1dNT3hfYTJxekY3NDdLbFd0RmJOdHQza0VndkF0TVNEVVdXQjdaa21qeHg5bTltX0x5dnljaTRsZHBhdzd6UXhNLVZfeXR1SmN2c0U?oc=5",
    "d": "2026-12-17",
    "s": "gnews-gh",
    "x": "10 Cheapest Online Tirzepatide Providers Without Insurance (2027) Forbes",
-   "c": "Industry"
-  },
-  {
-   "t": "USA Peptide Depot Expands Nationwide Access to Premium Research Peptides - Greater Milwaukee Today",
-   "l": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdFAyRFhsc0Q5c1NzeGxfbTk5QUxaVE1wbGxkY1JfdVAta1pjblNERFZlN0NjSnF2dFpHQUJoUVJUTXY4WmFpaDVIRUtYb3k3VFpPOExTc2Ywb2pSM1JubWloQk80X3pGRE4zb19IT0V4WlR5N1BibjRtNGlza3ZEVnJpdGVVbG1zdnFIQ2ZiLUJMN1EtSmhJenMwY2pydkhOLWJzMXY4LWRuR0QzcG5kNGdJWHdCdllrOTc2TUdpcW95U2JWc0ZYanR0S1lGNmFlQWh1Sm4wNWJ4cG42Q0oyRGtUQ09FeW9NMHdMMElkS2dXU0s1cURicTlwY0lsUE9DbXcxTm13S2w?oc=5",
-   "d": "2026-12-17",
-   "s": "gnews-a",
-   "x": "USA Peptide Depot Expands Nationwide Access to Premium Research Peptides Greater Milwaukee Today",
    "c": "Industry"
   },
   {
@@ -486,30 +526,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Curr Obes Rep · Bezerra A, Mohamed KE, Rombach J, Bay-Jensen AC, Karsdal MA, Henriksen K.",
    "c": "Research"
-  },
-  {
-   "t": "Direct sales from peptide factory - NewsBreak: Local News & Alerts",
-   "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlhpQ3VrdVZJWGdVRjZhR1M0SlMzbGROWUx2X1I5TS1YN29SS0t4d1Vvd2NtbTI1X0RYTUtLM0dVTFJPM0ZfWnFCUkh5b1N1aE01MUFLSUtMQVVBc21Ba2FNaDRDbDhqYjAyLVpvOTZ6VHFzd2YtZUhoOGJzTzJiRDZlVkVmUlI2T0ItMld5MW9XQTNuMjNaXw?oc=5",
-   "d": "2026-12-17",
-   "s": "gnews-a",
-   "x": "Direct sales from peptide factory NewsBreak: Local News & Alerts",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide Cost in 2027 - Ro",
-   "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zWVpWYmFvaGUyS0N1aEhEc2N5OEIzUmRZM1Z6ZXNhX1VNU2xwNVZPdjU5T0p6anR0ejZNWHpMUVJuWmhDb1huNmhNQjV1VDZkXzBvYjJn?oc=5",
-   "d": "2026-12-17",
-   "s": "gnews-a",
-   "x": "Retatrutide Cost in 2027 Ro",
-   "c": "Industry"
-  },
-  {
-   "t": "USA Peptide Depot Expands Nationwide Access to Premium Research Peptides - WKOW",
-   "l": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRXJSckRhNWtjUnZ3Wl9oNEhaR1ZSUDhkRjV5MnRCUlBFUGx0V19nMnAwWkZsZ25majRldlgwRF94X1AwMW5zaFBwYkl6UnZiVjBhU1pBUFg3TkhrNVNRQzNUR0E5XzZzQnJPZlRtZWlwZzJCY2NIRDBNa09LalVlYk9yZzZuYnlab0l3cUZXMFdYdUlKX05RY2NTRjl2WkNMYkM5V01OUURVOXpnbFNiYkF0c0lHMEZpeWQtTkxsNkpsT00ydXdKd0toTWc3X004eWhaMkxZUlFEQ0lUb3pDNDlrNEk1SkRWSWZlNHhnMFpvMzJiLVpkVXpvN3RjeWx0ZnpaaQ?oc=5",
-   "d": "2026-12-17",
-   "s": "gnews-a",
-   "x": "USA Peptide Depot Expands Nationwide Access to Premium Research Peptides WKOW",
-   "c": "Industry"
   },
   {
    "t": "Does Hepatic Glucagon Resistance Modify Retatrutide's Advantage? A Hypothesis Prompted by TRIUMPH-1.",
@@ -992,14 +1008,6 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "Detection and Excretion Profile of Retatrutide in Human Plasma and Urine by LC-HRMS: Implications for Antidoping Analysis.",
-   "l": "https://doi.org/10.1002/rcm.70179",
-   "d": "2026-12-01",
-   "s": "epmc",
-   "x": "Rapid Commun Mass Spectrom · Carneiro GRA, da Costa Nunes IK, Dos Santos Cardoso GR, Dos Santos PF, Padilha MC, Nogueira FCS, Pereira HMG.",
-   "c": "Research"
-  },
-  {
    "t": "OpenLoop Names Dr. Melissa Loseke Senior Director of Longevity and New Programs - The Detroit News",
    "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQjRlZ2pWTnNoNFhoZWh3YzJvMWJoNS1GelZ5UUFTYU9TY0ZYSHdFcFFBR1RodnRyWEIyQnhXZWdqRVl6eEFESk9WdFh1VTBiWFRqNE5wRHNrSkdvVk40bklCdWNjS0ZwZUd4clZSVDJveTB3cXJTbjdMUXNPQnU5SzAtcE5rRjRJLW95QlN0d29VV1ppUXY3WF9maGQzNm1yWTFvaVBEaE9pb05uWllUcU5WVXJlczFlZWZPb0JjVFpyWUp6WTVDMFNSRjEyazg?oc=5",
    "d": "2026-12-01",
@@ -1061,14 +1069,6 @@ window.FEED_ART={
    "d": "2026-11-24",
    "s": "gnews-gh",
    "x": "Supplement brands look to physician-led clinics as personalized medicine expands NutraIngredients.com",
-   "c": "Industry"
-  },
-  {
-   "t": "Humanaut Health Plans Six Longevity Clinics in U.S., Mexico - L’Express Franchise",
-   "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3lNRE9QVUpQVi0tZERnaHVrc3JuUFdsTmlZcUc2NWJ3SVoxLVdGVVktWlpYOHpKZWpqbWV2SGZoQ2Q0b3hxMm1WSC1tNGExTDczX1ZQcXJRUENKWjc2WFB6SnBHQTQ2RGI3dkNITDJQa0tqNmdIdXk1aloxWmgzdlhINklXcUdNenVCX0I2ZDNSbzlLUzR2VWs4UQ?oc=5",
-   "d": "2026-11-23",
-   "s": "gnews-gh",
-   "x": "Humanaut Health Plans Six Longevity Clinics in U.S., Mexico L’Express Franchise",
    "c": "Industry"
   },
   {
