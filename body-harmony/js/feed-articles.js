@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-23T23:11Z",
+ "generated": "2026-12-24T06:20Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
-   "new": 104,
+   "new": 102,
    "seen": 141,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
-   "new": 19,
+   "new": 16,
    "seen": 45,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +55,30 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
-   "new": 0,
-   "seen": 10,
-   "lastOk": "2026-12-23T23:11Z"
+   "new": 1,
+   "seen": 11,
+   "lastOk": "2026-12-24T06:20Z"
   }
  ],
  "items": [
+  {
+   "t": "Doctors warn parents of teens about risks of peptides - NewsNation",
+   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IS1FRYWRxZmRSQThqVi1pUjM2cmVUWFJXd1ZTYUFPNXd0YUlPR0lObjQ5RW9sbldZMlYyMDZRT3RxNkY1WlJjaVBJOTZvR0JuNnhITnVyMjRISWFmR0JZNjVocnEybHNuN3BsR240SkpIUDJkUWlna2lEVC1NZXPSAYQBQVVfeXFMT0dxcWxLb1UwbE5KdXBDU2haQkpyWUZ2QTdtOXRrdzE4aExhR1hCNDI3ajNYTnpLUnBONGg5QTE3YkZYWlBOUTNDM0pNYjlrUGt1ckVqbVNKZ3VmM2JsWC1fVGw4NEdPSFVFcWticmFFUVFFRmdTYlJMNE5LWC1GbUt2UTJo?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-a",
+   "x": "Doctors warn parents of teens about risks of peptides NewsNation",
+   "c": "Industry"
+  },
+  {
+   "t": "Health Canada finds bacterial or fungal contamination in injectable drugs seized from online seller TGM Pure Peptides - ThinkPol",
+   "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYjl3eF9UdEFNZ1pjQWJiMU5JR191RjJ2ZnlMQWtrR2tiVTFja25Xdno2eDZVTEZNejd6alR2NXdQWHNDZkdtWE1kWlJrd3BKVGhIY1hkeHVzY1pWWWdsVFRPVmN3dW1jNUhLMnU5cS1WOEYzWGZwcWVEWmh4S2FPYjlpMnFoM1NtYy01WnZpQ2lRQ3ZtZVZLSjlJNlI2YWRna2VFR2JzMTMwak80X3pVbHRGNVdkOEI0ZUpHeWZEMTV3Z1M4SjdHQU9EZl9ndnREamQtR2pDaTJxSGFZUlI0eEE2aw?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-a",
+   "x": "Health Canada finds bacterial or fungal contamination in injectable drugs seized from online seller TGM Pure Peptides ThinkPol",
+   "c": "Industry"
+  },
   {
    "t": "Store owner of London shop says his peptide products were seized by Health Canada - CBC",
    "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbC1EZzU2VVdRQ2gzR1h6czJJeng1YWJ2WjFEQXI0QTFpYUFjV3Y4Vk5FdjRnYUZEcExiaS1zSm5xZS14MGs1VV9rd3RReVBjR3NrU3BSdElYOGR2aEhZUElsdU13bi0yYTRPWGVtQVdTdWJfd3RELWdCTEVQZi1fbk9rcGR4SHE4d3hTTVVR?oc=5",
@@ -80,19 +96,19 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Doctors warn parents of teens about risks of peptides - NewsNation",
-   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IS1FRYWRxZmRSQThqVi1pUjM2cmVUWFJXd1ZTYUFPNXd0YUlPR0lObjQ5RW9sbldZMlYyMDZRT3RxNkY1WlJjaVBJOTZvR0JuNnhITnVyMjRISWFmR0JZNjVocnEybHNuN3BsR240SkpIUDJkUWlna2lEVC1NZXPSAYQBQVVfeXFMT0dxcWxLb1UwbE5KdXBDU2haQkpyWUZ2QTdtOXRrdzE4aExhR1hCNDI3ajNYTnpLUnBONGg5QTE3YkZYWlBOUTNDM0pNYjlrUGt1ckVqbVNKZ3VmM2JsWC1fVGw4NEdPSFVFcWticmFFUVFFRmdTYlJMNE5LWC1GbUt2UTJo?oc=5",
-   "d": "2026-12-23",
-   "s": "gnews-a",
-   "x": "Doctors warn parents of teens about risks of peptides NewsNation",
-   "c": "Industry"
-  },
-  {
    "t": "Public advisory - Health Canada warns about contaminated unauthorized injectable drugs seized from TGM Pure Peptides - PR Newswire Canada",
    "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcVhPelllTnBSS2FnY1BKS0ozVmRFZ0lIZTcwRm5qTERfakpTdXJlcnUzdF9TcVFxWHROWGRZUUhQUzFwMUltVjktcGdUbzFKMU1HUlpHWGFvTDV6RHY0ajFzV2lwUGUtU1FHbTByTGQ4eXU5cXYwNWE0Z3FPVWlLTjVnaFV1MTR5cGJsNi03enF3TGNJMXZaTFBpU0VfWE1qb0t5OUYtSWYwTmFxaU9uMW9zOTdsM3BNYVE0c2NQQ0xQY0pudnYwUVpzZUpwRy1Bekl5cTJkbUhucHFJZHF0LXh3TEcyVktPLWtLS3JSWGRwY0JrNUYwZ0FNWQ?oc=5",
    "d": "2026-12-23",
    "s": "gnews-a",
    "x": "Public advisory - Health Canada warns about contaminated unauthorized injectable drugs seized from TGM Pure Peptides PR Newswire Canada",
+   "c": "Industry"
+  },
+  {
+   "t": "The Honest Guide to Choosing an erectile dysfunction clinic toronto: What Works, What Doesn’t, and How to Spot Quality Care - View IVsjAO7d5 - NTNU",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmhqTGprN3Brc210azYxMWN2Q2hUYjFUY19QTkExVXBpQkdpanB5dmFjYWN1VExkYjZnOFp2cVQ4OG83RzdSbnk3T0pRLVh3TXN6RzBzelJtNjU4c2hsR0tsX2NjLUZqYzlGeTd5WGQtdW42NUcyWXFwNU9rTFJwRnVaMXdhQmE2Tmw0czNqODk0bHdaZ1Nj?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews-gh",
+   "x": "The Honest Guide to Choosing an erectile dysfunction clinic toronto: What Works, What Doesn’t, and How to Spot Quality Care - View IVsjAO7d5 NTNU",
    "c": "Industry"
   },
   {
@@ -253,6 +269,14 @@ window.FEED_ART={
    "d": "2026-12-21",
    "s": "gnews-a",
    "x": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market Medscape",
+   "c": "Industry"
+  },
+  {
+   "t": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? - Ro",
+   "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZUW80WEF2MURYcWZnazdCakczd0d5X3pmZU1jVUdtdWx6dGFrV2RfSkZ6Y25LUTU3Y3VnajNpai1SeGJHN0J4WHpuQQ?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? Ro",
    "c": "Industry"
   },
   {
@@ -502,22 +526,6 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Anal Sci Adv · Alhalabi H, Peters I, Naumann N, Thomas A, Thevis M.",
    "c": "Research"
-  },
-  {
-   "t": "Retatrutide Cost in 2027 - Ro",
-   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WbXdBamFGa0Q1NW5JejN3NWlMNzVBTmk3Tlp0ME95cDhKd3JodHhLNWQwclQzN215OFc5ZmdDODFabFNJU2p0UTlZUnZTUFR2WGdqbA?oc=5",
-   "d": "2026-12-17",
-   "s": "gnews-a",
-   "x": "Retatrutide Cost in 2027 Ro",
-   "c": "Industry"
-  },
-  {
-   "t": "Savannah doctor weighs in on risks and benefits of peptide use - WTOC",
-   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanU4dF9xR3htc1prSUFXa2lNZmxSMDBPRnROemFTYnJmVjl1eHI1ZW0yS3dRUjIzWUw5enJmUDZfOUdDYTZXUUd5ZV9vcG9SWjVueHhFMFQtLVh5STZULUNNYmhIZkxtUVpqbmNsczFwN05hWUUwTmRkRzhGR090LTVjenFqdDJ5c0HSAZ4BQVVfeXFMTzF0bzZqeUMwLTA4cDN0d1pSMUFjdmR1d01hdS1qbVRmcHpEMk5lMzltNkdfTGwxT1VydmFma2VJbFBaY2otazBYWnhkMHZoVlFsMlloLVdXRHlSd3E5ZjlUWkxSbGc2Z3BYcGRtVWVLOHJWeVNMamk4UmJPNDJkUVk4enlwdUJ1VjBZWnpVMEI3NzFkVGUyVkdtWlMwcnc?oc=5",
-   "d": "2026-12-16",
-   "s": "gnews-a",
-   "x": "Savannah doctor weighs in on risks and benefits of peptide use WTOC",
-   "c": "Industry"
   },
   {
    "t": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
@@ -1061,14 +1069,6 @@ window.FEED_ART={
    "d": "2026-11-23",
    "s": "gnews-gh",
    "x": "Humanaut Health Plans Six Longevity Clinics in U.S., Mexico L’Express Franchise",
-   "c": "Industry"
-  },
-  {
-   "t": "Ozari Health Launches Prescription Peptides Online: BPC-157 - GlobeNewswire",
-   "l": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPbVRRZFBYR3JWa0dFYWluMXFzY1ZNUzU2Ulk5Nk00YXAxUkktc3R5dDQ2LWxMS1c1VVZkRXJKNTJDbXdwZWF4aFBBMlR2d2ptZUlGcENUaWNFNUl1QjdRdVVsRFFYa2RPVm1XaE9PcWlndDNBWkZhY0U5M2ZGSDJ3QTFPemY4SFFXT3k2ZGlXRmZVWG55b1BDNVM3SERmRTYwOGVZbzJDbTlvdEhUUWZWVkp6X1hPNkVIemVEMzdyY1JoRW5wOUh6Ym1uZERUSWtCQTNsNU5kMW44azlpY3NsTEo1eUJ5amwzc3pkSFhGRFVlQ0N4VFpWWmFaTFRBN3ZYcGJHNlBnMXNnXy1zOUQxUlRvTW0yY29QYzB6Smk3YnhnSEJCdmFLTjlmTURvck5kalF5RGQ2YTJBZWoz?oc=5",
-   "d": "2026-11-23",
-   "s": "gnews-gh",
-   "x": "Ozari Health Launches Prescription Peptides Online: BPC-157 GlobeNewswire",
    "c": "Industry"
   },
   {

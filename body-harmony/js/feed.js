@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-23T23:11Z",
+ "generated": "2026-12-24T06:20Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,10 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-23T23:11Z",
-   "ok": true,
-   "new": 167,
-   "seen": 192,
+   "checked": "2026-12-24T06:20Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-23T23:11Z"
   },
   {
@@ -92,11 +93,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +105,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +117,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +129,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 7,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "doj",
@@ -140,11 +141,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "usada",
@@ -152,11 +153,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "mhra",
@@ -164,11 +165,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-23T23:11Z"
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +177,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
-   "new": 3,
-   "seen": 24,
-   "lastOk": "2026-12-23T23:11Z"
+   "new": 2,
+   "seen": 21,
+   "lastOk": "2026-12-24T06:20Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +189,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-23T23:11Z",
+   "checked": "2026-12-24T06:20Z",
    "ok": true,
    "new": 1,
-   "seen": 15,
-   "lastOk": "2026-12-23T23:11Z"
+   "seen": 17,
+   "lastOk": "2026-12-24T06:20Z"
   }
  ],
  "items": [
@@ -579,6 +580,14 @@ window.FEED={
    "s": "gnews-state",
    "x": "Kentucky Board of Pharmacy warns against unapproved peptides marketed for weight loss, anti-aging NewsBreak: Local News & Alerts",
    "c": "Regulation"
+  },
+  {
+   "t": "Florida Teen And Suspected Supplier Arrested In Drug Operation Targeting High Schoolers, Deputies Say - AOL.com",
+   "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM0llc3B4X0hxUkVaNnRJUXZRTDNOUlI3Y3NHS3M2dFNNb0F2UnMtSURsZFE0bUk4a1EtZUlMMmhzVzBJNEtLVG5CVXRhOFlBclFFUDc1YUxkWlVPUVFGdXNMLWVMaGZrTThjZmNXNU1uWnprOEhoZUhXMk9xZVV0QUVXbTlvUkk2aHV4Rw?oc=5",
+   "d": "2026-12-16",
+   "s": "gnews-anab",
+   "x": "Florida Teen And Suspected Supplier Arrested In Drug Operation Targeting High Schoolers, Deputies Say AOL.com",
+   "c": "Safety"
   },
   {
    "t": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
@@ -1219,14 +1228,6 @@ window.FEED={
    "s": "gnews",
    "x": "FDA Warns Compounded GLP-1 Sellers Over Claims Wisevoter",
    "c": "Industry"
-  },
-  {
-   "t": "Latest News - NSW Police",
-   "l": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbEJSQTNpWGs0UGRpZk5hcnRiVXA3aVVrc1JwS2dtZWp6NHJPMi1zdzRKbW5lQ1JETmRjdGVNTGdtLVc0Y1NQTEMwcXJfX2VxQmNTSWJmLVNZcmllOVhpT29GTmw2R3hKSU1QLUdBc2lXbExDblRKWWt3bTBVSEJUNkxaNGZ2UXhCbDhtMXM3MXY2RVZHbFlsZl85N3V4SEVZcXc3cFhWUktlVVZxY1Ffbkh1UjRnZkEzUnZ4T3ZZY3RESno5SEtGNGRBUTE2WG9BNEN2LVh0QTFDZFZ3T1lWMERzYkNyMkhkeXNCYzk3ZVpQZHQ3TUln?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-anab",
-   "x": "Latest News NSW Police",
-   "c": "Safety"
   },
   {
    "t": "Guidance: GLP-1 medicines for weight loss and diabetes: what you need to know",
