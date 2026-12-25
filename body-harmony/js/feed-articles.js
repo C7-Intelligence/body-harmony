@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-24T18:54Z",
+ "generated": "2026-12-25T06:22Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-24T18:54Z",
+   "checked": "2026-12-25T06:22Z",
    "ok": true,
-   "new": 97,
-   "seen": 135,
-   "lastOk": "2026-12-24T18:54Z"
+   "new": 94,
+   "seen": 133,
+   "lastOk": "2026-12-25T06:22Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-24T18:54Z",
+   "checked": "2026-12-25T06:22Z",
    "ok": true,
    "new": 18,
    "seen": 45,
-   "lastOk": "2026-12-24T18:54Z"
+   "lastOk": "2026-12-25T06:22Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-24T18:54Z",
+   "checked": "2026-12-25T06:22Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-24T18:54Z"
+   "lastOk": "2026-12-25T06:22Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-24T18:54Z",
+   "checked": "2026-12-25T06:22Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-24T18:54Z"
+   "lastOk": "2026-12-25T06:22Z"
   },
   {
    "id": "gnews-gh",
@@ -55,22 +55,14 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-24T18:54Z",
+   "checked": "2026-12-25T06:22Z",
    "ok": true,
    "new": 1,
-   "seen": 11,
-   "lastOk": "2026-12-24T18:54Z"
+   "seen": 12,
+   "lastOk": "2026-12-25T06:22Z"
   }
  ],
  "items": [
-  {
-   "t": "Doctors warn parents of teens about risks of peptides - NewsNation",
-   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IS1FRYWRxZmRSQThqVi1pUjM2cmVUWFJXd1ZTYUFPNXd0YUlPR0lObjQ5RW9sbldZMlYyMDZRT3RxNkY1WlJjaVBJOTZvR0JuNnhITnVyMjRISWFmR0JZNjVocnEybHNuN3BsR240SkpIUDJkUWlna2lEVC1NZXPSAYQBQVVfeXFMT0dxcWxLb1UwbE5KdXBDU2haQkpyWUZ2QTdtOXRrdzE4aExhR1hCNDI3ajNYTnpLUnBONGg5QTE3YkZYWlBOUTNDM0pNYjlrUGt1ckVqbVNKZ3VmM2JsWC1fVGw4NEdPSFVFcWticmFFUVFFRmdTYlJMNE5LWC1GbUt2UTJo?oc=5",
-   "d": "2026-12-24",
-   "s": "gnews-a",
-   "x": "Doctors warn parents of teens about risks of peptides NewsNation",
-   "c": "Industry"
-  },
   {
    "t": "Health Canada finds bacterial or fungal contamination in injectable drugs seized from online seller TGM Pure Peptides - ThinkPol",
    "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYjl3eF9UdEFNZ1pjQWJiMU5JR191RjJ2ZnlMQWtrR2tiVTFja25Xdno2eDZVTEZNejd6alR2NXdQWHNDZkdtWE1kWlJrd3BKVGhIY1hkeHVzY1pWWWdsVFRPVmN3dW1jNUhLMnU5cS1WOEYzWGZwcWVEWmh4S2FPYjlpMnFoM1NtYy01WnZpQ2lRQ3ZtZVZLSjlJNlI2YWRna2VFR2JzMTMwak80X3pVbHRGNVdkOEI0ZUpHeWZEMTV3Z1M4SjdHQU9EZl9ndnREamQtR2pDaTJxSGFZUlI0eEE2aw?oc=5",
@@ -120,19 +112,51 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-gh",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-a",
+   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
+   "c": "Industry"
+  },
+  {
+   "t": "Health Matters: Health Canada issues warning about unauthorized peptides - Global News",
+   "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTRWYXlVRTBwZ0RuUHl5V1l0bm9zNURtZV9NRXdnaThHTklFN1p1Tmo5ZHN3dlI3U2xva2N3TS1sb0NWWEQ1QlBZLWZpX1ZPbHUyRWx5aHlobTlPUzJDOElRRklVay1WVWI3amVReTFyN2Fhb3RfLU5ySUlZOFNWZUp0dG9vSFRmME5ITkQ3MV9ZbTVtS3pyX1dmNG8wNGlmcnYzcVVidEhlUG1m?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-a",
+   "x": "Health Matters: Health Canada issues warning about unauthorized peptides Global News",
+   "c": "Industry"
+  },
+  {
+   "t": "Best Anti-Aging Peptides for Men: Sermorelin & NAD+ (2026) - Finding Dulcinea",
+   "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcG1oa3AyVXB2aHBucTBXdVVhNkNMQlRKb05LUkFyQ2hYWFJZbWoyRi1vaVFwSndGaTllRkh3STV2ZG11YjdneWNQWXdSS1h4Z1FuOGZZSDQ2UWxpVHhUUzhfU29hZTM4bWNmYzBDR01Bc0ZxNnJLeTJyenFWb0FrQUJjd28tTDhTTmVIOVIwSlB1RTJDLU8zNEhyMW40djA?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-gh",
+   "x": "Best Anti-Aging Peptides for Men: Sermorelin & NAD+ (2026) Finding Dulcinea",
+   "c": "Industry"
+  },
+  {
+   "t": "Doctors warn parents of teens about risks of peptides - NewsNation",
+   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IS1FRYWRxZmRSQThqVi1pUjM2cmVUWFJXd1ZTYUFPNXd0YUlPR0lObjQ5RW9sbldZMlYyMDZRT3RxNkY1WlJjaVBJOTZvR0JuNnhITnVyMjRISWFmR0JZNjVocnEybHNuN3BsR240SkpIUDJkUWlna2lEVC1NZXPSAYQBQVVfeXFMT0dxcWxLb1UwbE5KdXBDU2haQkpyWUZ2QTdtOXRrdzE4aExhR1hCNDI3ajNYTnpLUnBONGg5QTE3YkZYWlBOUTNDM0pNYjlrUGt1ckVqbVNKZ3VmM2JsWC1fVGw4NEdPSFVFcWticmFFUVFFRmdTYlJMNE5LWC1GbUt2UTJo?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews-a",
+   "x": "Doctors warn parents of teens about risks of peptides NewsNation",
+   "c": "Industry"
+  },
+  {
    "t": "Store owner of London shop says his peptide products were seized by Health Canada - CBC",
    "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbC1EZzU2VVdRQ2gzR1h6czJJeng1YWJ2WjFEQXI0QTFpYUFjV3Y4Vk5FdjRnYUZEcExiaS1zSm5xZS14MGs1VV9rd3RReVBjR3NrU3BSdElYOGR2aEhZUElsdU13bi0yYTRPWGVtQVdTdWJfd3RELWdCTEVQZi1fbk9rcGR4SHE4d3hTTVVR?oc=5",
    "d": "2026-12-23",
    "s": "gnews-a",
    "x": "Store owner of London shop says his peptide products were seized by Health Canada CBC",
-   "c": "Industry"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-23",
-   "s": "gnews-gh",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
    "c": "Industry"
   },
   {
@@ -248,6 +272,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Certified Compounds Launches New Research Peptides Website: See the Lab Report for Your Exact Batch Before You Buy - Yahoo Finance",
+   "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2t4S2pLMFg2WkQxZ0VabDhrT3F6SUptXzRLNE1jTDlCQ09zdWtHektnLXV1T2d4SXZPUjJWY29uQVk5ZnhyclhVamRST3B3ZGQ4Yk1iRjMtRmZwOVl6RU83WjlTT2xzWnVLYlRfZlBNR2w5WkFfTEl5UFNaV3U1M1MycFRacmM4REx2Q0E5T2hxajFnWUU2a2YzUUN6UzhvQnZKZDk4aFlsWGc?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-a",
+   "x": "Certified Compounds Launches New Research Peptides Website: See the Lab Report for Your Exact Batch Before You Buy Yahoo Finance",
+   "c": "Industry"
+  },
+  {
    "t": "Millions of dollars' worth of unapproved peptides stopped at the border - RNZ",
    "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXFaTElPUklXalVTaFFjWnhJanQtOFF0Um81RDZtV0pSUkg3UG40aUc0dWtyeDAwRHo2bUYzU1dEQmszZ0ZNWWhOWUJ1b1hsVHktb19odWZtUTRsMVROSmNEcURnNFRNNWVVQlJjYlp1OG1BbXRBVHY4Rnp0bF8tY0ZYVERfSzVISmNiR2VmaEFjWDRUYXZlcmJCZWpyTmNOZjF1YzJxc3I1alBNb0FVUmNn?oc=5",
    "d": "2026-12-21",
@@ -277,14 +309,6 @@ window.FEED_ART={
    "d": "2026-12-21",
    "s": "gnews-a",
    "x": "Retatrutide May Be the Next Big Player in the Treatment of Steatotic Liver Disease Verywell Health",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
    "c": "Industry"
   },
   {
@@ -493,22 +517,6 @@ window.FEED_ART={
    "d": "2026-12-18",
    "s": "gnews-gh",
    "x": "HIMS - Hims & Hers Health, Inc. | News OTC Markets",
-   "c": "Industry"
-  },
-  {
-   "t": "Justin Sylvester Reveals He’s Microdosing Retatrutide - NewBeauty",
-   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KeTFSNE5SYmFqZlJ0aGpmYXF6RDFnLUtDMzdVaE5RNVpZNUx1WVh6N0gxcWJFWGtTTi0wUF8yWjBjQWZBSlNzaEdOZ2VvUGNzMGFZcmRjNUZVcUR6U2tUbHZCcThMek9HYW1PdExyRzB1Zlk?oc=5",
-   "d": "2026-12-17",
-   "s": "gnews-a",
-   "x": "Justin Sylvester Reveals He’s Microdosing Retatrutide NewBeauty",
-   "c": "Industry"
-  },
-  {
-   "t": "USA Peptide Depot Expands Nationwide Access to Premium Research Peptides - Yahoo Finance",
-   "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdWNTQ2lPTUczQzhUYlhRV2hjQ1VxNlpVc2luSE9xcHdYbnpHWHViRFEzbGxEU0QwUk5VN3BJYXdKdGJuWF9fOEZYYlJ4dVFEM01keTdaVVBhSzk3aGZQVndyaXZQaEpUY2ppQ3RyN0NyMEJuM3ZJcU9WWlFVQ3BpdkpDcTlaR2pZRG1RY3R6OFVHWUs2V0c4a1ZJdFFOdw?oc=5",
-   "d": "2026-12-17",
-   "s": "gnews-a",
-   "x": "USA Peptide Depot Expands Nationwide Access to Premium Research Peptides Yahoo Finance",
    "c": "Industry"
   },
   {
@@ -1061,14 +1069,6 @@ window.FEED_ART={
    "d": "2026-11-24",
    "s": "stat",
    "x": "In this edition of STAT Health Tech: Alaskan hospitals using AI to improve stroke care, a look ahead at RSNA 2026, and peptides go mainstream.",
-   "c": "Industry"
-  },
-  {
-   "t": "Supplement brands look to physician-led clinics as personalized medicine expands - NutraIngredients.com",
-   "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUVRiZVRSS3ZxRmtJdDRvMnBzYlVUTWhNZHJDYU90WWVDX2FkNHdZd2ZnUDkwbUpBTk1WUTZYS3V0UnA2QmJMUm1XSWlGQ0UzYlhwYVFKRzRHTDNwX1Y2OWhJa1hXWHM3c2FjWWVVamFmMGhCd1pqNF9GRS0wdGVjUHlrVGtTTG1rdjVva2NrdE14bUNjTUQ0alNEbldKNjZkWko2TnVMRk1BWnJRSzRwTXc2dVVfd3JncmhCenUzUVMyOHhyYnB5eVA5RVJPUQ?oc=5",
-   "d": "2026-11-24",
-   "s": "gnews-gh",
-   "x": "Supplement brands look to physician-led clinics as personalized medicine expands NutraIngredients.com",
    "c": "Industry"
   },
   {
