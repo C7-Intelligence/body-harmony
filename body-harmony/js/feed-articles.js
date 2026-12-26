@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-26T13:23Z",
+ "generated": "2026-12-26T22:00Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T13:23Z",
+   "checked": "2026-12-26T22:00Z",
    "ok": true,
-   "new": 92,
-   "seen": 128,
-   "lastOk": "2026-12-26T13:23Z"
+   "new": 94,
+   "seen": 131,
+   "lastOk": "2026-12-26T22:00Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-26T13:23Z",
+   "checked": "2026-12-26T22:00Z",
    "ok": true,
    "new": 18,
    "seen": 45,
-   "lastOk": "2026-12-26T13:23Z"
+   "lastOk": "2026-12-26T22:00Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T13:23Z",
+   "checked": "2026-12-26T22:00Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-26T13:23Z"
+   "lastOk": "2026-12-26T22:00Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T13:23Z",
+   "checked": "2026-12-26T22:00Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-26T13:23Z"
+   "lastOk": "2026-12-26T22:00Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +55,30 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T13:23Z",
+   "checked": "2026-12-26T22:00Z",
    "ok": true,
    "new": 0,
-   "seen": 10,
-   "lastOk": "2026-12-26T13:23Z"
+   "seen": 8,
+   "lastOk": "2026-12-26T22:00Z"
   }
  ],
  "items": [
+  {
+   "t": "New Year’s resolution rush for GLP-1 ‘fat jabs’ sparks black market warning – the telltale signs you’re being misled - www.the-sun.com",
+   "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTlFuVVhyalZFZF9ISk53WEVYdlh0U0VWNWkyTXgtWE16QzdDZDdDUlVOTjVhVlFGWl9JQ2tsaDZHS1MtRXFDSVJGSWVOZE1mRFlZR3lhQWg2Nk93T3BQNGYwaUZoZkVPeWVtRV9wR0psNzZrUm5aaDAtbVB0RHk4MFFwUlkydU4wZmxJdHRuWTQ0M1U?oc=5",
+   "d": "2026-12-26",
+   "s": "gnews-a",
+   "x": "New Year’s resolution rush for GLP-1 ‘fat jabs’ sparks black market warning – the telltale signs you’re being misled www.the-sun.com",
+   "c": "Industry"
+  },
+  {
+   "t": "Good! Many Peptides have been studied in Russia for a long time a - NewsBreak: Local News & Alerts",
+   "l": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNYnRvVmdzSFhPN2VEQ1p3dndDLVN4d1c5U3d5SEFSZEdIa0F2cDVlSUdRLVE1eVZMcTNsRE4xTms3SGxVNHBWTnlUMDFzcllmckU5MVpDRzBseF9ibi02WnVsb0ZHYTZPMTVOZzRmZGRYbDRGRHY4cjB3Tm5iRlp5SV9rbzVON284WV8yRFVWVFAtdnFZbTk3aGIwOVg1M2RhVHVLMDRxRWpUclpYSi0tNlJuTVR4b2EtUmt6OHdMNklUTWhmNV9rWC1vQ0hfZldxVm9YQmQ1VjlWcDB4aG9ZUDFRU0ZQeXFwbU5hd3BjR09sYlN1eHg3NGpCQmVUMXdLVU9xZTdkSGlOeFpWLWRkOTFHLW5VX3lmUXZ1aXIzNUVmUGZJMGxVaXhwOVlPSVRIbVpPOWw1VUhoR0NKMWZoOFk0bjdTTTJSa290RUlRS1g3RnpGa3VCdHV0X2djbGliMmlwbVNmREtHLXVOZ1lXTUJFWVZWX21LX215cjVIWFNvSnEzUWRwU0k3TGtmR0NvWEdEMjh2R3lteXRLLXE0VG1QN052T21lVHpkbWxRT2RUZHdnSVgzUGFtU1AwU3dSRms3YjJZcjJIRXBXRkE?oc=5",
+   "d": "2026-12-26",
+   "s": "gnews-a",
+   "x": "Good! Many Peptides have been studied in Russia for a long time a NewsBreak: Local News & Alerts",
+   "c": "Industry"
+  },
   {
    "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
@@ -197,6 +213,14 @@ window.FEED_ART={
    "d": "2026-12-23",
    "s": "gnews-a",
    "x": "Public advisory - Health Canada warns about contaminated unauthorized injectable drugs seized from TGM Pure Peptides Yahoo! Finance Canada",
+   "c": "Industry"
+  },
+  {
+   "t": "Health Canada warns against unauthorized peptides after bacteria found in samples - 740 The FAN",
+   "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONUo0NVVYSTFUU2JwVDdfQWJSeE1BRGlWRkx3VU9Gb3R2a2dRd01aQ2xRNGNMbGgwcHZuNV9CVjBoWnBYbUNnZkQ4bkJLcUE4RFlmaXJkQm1yM19fR1BRRVpGNVN1aG1FcDdXZUVsb3Uyak9XVXJDNGRMMDVhQi1ScmU4TnlTN0xwQVA1UVJRcUNTZE1xYk55UHg0UGJwLUJhZk4zb25KVXIxVDU1bi10dzRaM3hFZw?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews-a",
+   "x": "Health Canada warns against unauthorized peptides after bacteria found in samples 740 The FAN",
    "c": "Industry"
   },
   {
@@ -469,30 +493,6 @@ window.FEED_ART={
    "d": "2026-12-18",
    "s": "gnews-a",
    "x": "Australia's TGA Warns of Severe Risks From Unapproved Peptides Dosya Haber",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide Tops Tirzepatide for Weight Loss in TRIUMPH-5 - HCP Live",
-   "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWHh6RmZmTXVCcEhsSWJRT3N6Umlka1lWdm5VclZzNDRyT0h3MjVuams3c19iTFJHN2M4UjNWWTJWTVlETjFoeUJiSE5TY3B6TXNLTGF4WVpCMFA1b1lhdXpTY1V0RFBXOVQ2MWFkc2lpejBUUzNJT3Y3b005ZTRrc3FvLWc0QkNsTS1MUjZiZw?oc=5",
-   "d": "2026-12-18",
-   "s": "gnews-a",
-   "x": "Retatrutide Tops Tirzepatide for Weight Loss in TRIUMPH-5 HCP Live",
-   "c": "Industry"
-  },
-  {
-   "t": "People Lost More Weight With Retatrutide Than Zepbound in a Phase 3 Trial - Verywell Health",
-   "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmZ3bTNrQ21UUlNRblFaNEVlOHRwQ0MzRnFWYy1HTEgwTy1PR2lFZ3E3OVJxalBRcGplUjl6XzUyTkZQVFNHOHZWVmRORGlKRTEwYzZPQm94bTJCSk10bW1YM0VSY2hZU0wtbFliRkIzTWN4RlBkSWlGUFN3bHhrSWZ0Q0s?oc=5",
-   "d": "2026-12-18",
-   "s": "gnews-a",
-   "x": "People Lost More Weight With Retatrutide Than Zepbound in a Phase 3 Trial Verywell Health",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptides and Compounding Pharmacies: 2026 Review/2027 Outlook - PharmTech.com",
-   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeXNGcjZLaHVpSXVhckJLX2lZVDdJcVpjZzdmNjZHQ2h1VDdaOVVJR3pQNVdqWlFXZnFjcmVhQTNrQV9WaGlMa0swbS1FN0tzTmVqODF4WnExU1duNzIwaUZRYmJ1RXVZbTM5c2RGY0paY0NyckhXVFVYR3ZiVVhiWS1nb0R6UDFNNUZUWUtQOGo3ZWtfX1E?oc=5",
-   "d": "2026-12-18",
-   "s": "gnews-a",
-   "x": "Peptides and Compounding Pharmacies: 2026 Review/2027 Outlook PharmTech.com",
    "c": "Industry"
   },
   {
