@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-25T18:48Z",
+ "generated": "2026-12-26T06:09Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
-   "new": 164,
+   "new": 165,
    "seen": 192,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
-   "new": 1,
-   "seen": 16,
-   "lastOk": "2026-12-25T18:48Z"
+   "new": 0,
+   "seen": 14,
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "gnews-anab",
@@ -188,18 +188,18 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 2,
    "seen": 17,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   }
  ],
  "items": [
   {
    "t": "Pharmacy Compounding Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-Bulk Drug Substances Nominated for Inclusion on the Section 503A Bulk Drug…",
    "l": "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request",
-   "d": "2026-12-25",
+   "d": "2026-12-26",
    "s": "fr-hhs",
    "x": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Pharmacy Compounding Advisory Committee (the Committee). The general function of the Committee is to provide advice and recommendations to FDA on scientific, technical, and…",
    "c": "Regulation"
@@ -207,10 +207,26 @@ window.FEED={
   {
    "t": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations; Correction",
    "l": "https://www.federalregister.gov/documents/2026/12/28/2026-26298/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-correction",
-   "d": "2026-12-25",
+   "d": "2026-12-26",
    "s": "fr-dea",
    "x": "The Drug Enforcement Administration (DEA) is correcting a Final rule that appeared in the Federal Register on December 2, 2026. The DEA published a Final rule titled \"Special Registrations for Telemedicine and Limited State Telemedicine Registrations.\" The Final rule amends the…",
    "c": "Regulation"
+  },
+  {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-25",
+   "s": "gnews",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
+  },
+  {
+   "t": "Who Is the Best Telehealth Provider for Compounded Tirzepatide? 7 Programs Compared for 2027 - The Ritz Herald",
+   "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONXhuT1BOaWFBODJYcEgwSzFYallJREMyNjlFWE9MTS02UzVfTTlXZ2RWN1c5eTRuTFBGSXRLYWRuNzhROWc5TlE0MUpwR2dSbjFHM29SSDh2TkFyWUVYeC1iR0RrOWg5MF9nUzVsN3dnS3oxa01GbGlESE1rTGI2bUU0b25qdUNBYXhvVHJOZ1ptOHItdnl0Mm1aSE5McTlVVDVxR18ycGE3bVdFSnpvMURkMWprUQ?oc=5",
+   "d": "2026-12-25",
+   "s": "gnews",
+   "x": "Who Is the Best Telehealth Provider for Compounded Tirzepatide? 7 Programs Compared for 2027 The Ritz Herald",
+   "c": "Industry"
   },
   {
    "t": "HHS finalizes policy letting pharmacies compound six unapproved peptides - MLQ.ai",
@@ -218,14 +234,6 @@ window.FEED={
    "d": "2026-12-24",
    "s": "gnews",
    "x": "HHS finalizes policy letting pharmacies compound six unapproved peptides MLQ.ai",
-   "c": "Industry"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-24",
-   "s": "gnews",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
    "c": "Industry"
   },
   {
@@ -1200,9 +1208,9 @@ window.FEED={
    "t": "Congress Introduces SAFE Drugs Act of 2025, Expanding FDA Oversight of Compounded GLP-1 Drugs and Telehealth Providers - Dykema",
    "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR2FpZTR2Z2FsdWM0UC1oWFNTZDJGMDBpbzF4MXhBbUxGdVIzVXhEZURyUU9lVXY4N1hOTjlhRGNLQ0lmVUhjaTdLQlVMR3FndzZQd0R4cUVLWXM2ME92SmFHNnZ6RzhSY3otOWpvV0dLMW5KSDVtVDVBVWJmeVNRbGVKdS1zbDBHT0RLcmV4UE5wb3NoLUNPcVZIakNlc3paZHZkbUFWcFdVM0pjSElqeTVFMnVqZ0QtUFRwNTE4NGtrUzgxa2lEYXVJNkV4cFBfR2d1b09FU3dmSk83ZlEzbTg1dko1QUwtbHlmRzQ0cjU?oc=5",
    "d": "2026-12-02",
-   "s": "gnews-state",
+   "s": "gnews",
    "x": "Congress Introduces SAFE Drugs Act of 2025, Expanding FDA Oversight of Compounded GLP-1 Drugs and Telehealth Providers Dykema",
-   "c": "Regulation"
+   "c": "Industry"
   },
   {
    "t": "RFK Jr. Cleared 6 Unproven Peptides for Pharmacies. Your Insurance Didn’t Get the Memo - Money Talks News",
@@ -1410,22 +1418,6 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means The Bradenton Times",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - coppercountrynews.com",
-   "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTUlsVU5GdlF1TXZvby1td1l0dlhVaXNhOGRhTUtaMi14ZFRMLWRFeWZfQTF6ZWhMN1hXUlg2NHdiOEFYNXZ4WG5qOU4xWFBFbnphaGZjcU1kb2E3T2phZHhyMDZTcmRXX08tdUhKbUp1VU5kS1Y2Qlk2VVJ1dWVQbjcxODA0SV91ZEpyUGxuMXkzb1l0QTJmRTlEXzJiZzR3Y2xsWURlbWFlZndfWGxkbXFDOVlKVUt2bHUzazJhRnBIQQ?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means coppercountrynews.com",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - North Country Now",
-   "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb3hCQTE5OEF0UzdYX3NzbGowZjlEd0JuTHgzSmJQd0h4cVY4aHVnZ0FJLXI3T1lVcWhvRjIzUlFQdDNOd0dFTjFTYWJoMzBXc2E2cWhQQS1DMzQ0Y1hxdlF0V25vSVgwZmxoLWJCTFlDOXYzX0Fxd01aLUh6TkdCcXpNNUdCcFdNcGc4NVJVMndWNWlzM0JyNlUtbFNtWTRvckpCQlhVa0J6M0tlSjV5elpNQkhmTW5zdnc?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means North Country Now",
    "c": "Industry"
   },
   {

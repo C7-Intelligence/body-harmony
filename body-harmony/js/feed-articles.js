@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-25T18:48Z",
+ "generated": "2026-12-26T06:09Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
-   "new": 94,
-   "seen": 135,
-   "lastOk": "2026-12-25T18:48Z"
+   "new": 97,
+   "seen": 133,
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 18,
    "seen": 45,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +55,30 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-25T18:48Z",
+   "checked": "2026-12-26T06:09Z",
    "ok": true,
    "new": 0,
    "seen": 11,
-   "lastOk": "2026-12-25T18:48Z"
+   "lastOk": "2026-12-26T06:09Z"
   }
  ],
  "items": [
+  {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-25",
+   "s": "gnews-gh",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides Seized by Customs: How to Contest the Notice or Claim Your Money Back - Hassan KOHEN",
+   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHBhZzFlQ0hieUtva3NCM2lMXzRJLXlaa1d6QTFOLVFUci03STZ4X3FrOEN0UkU3TW1DTXQ2bHBqc0FJLTktN0FTQkxkNkhpWkY0dFpFUHg2bG9hNl9Nc1ozcjNxV2pvSVNVQkdSODM1N2sxZmx0V2xyZkhXQmhrVXNnRExodFBUYWxKYUZOSm0yOEhQNzBsbnhzVFZWZ0EtalJF?oc=5",
+   "d": "2026-12-25",
+   "s": "gnews-a",
+   "x": "Peptides Seized by Customs: How to Contest the Notice or Claim Your Money Back Hassan KOHEN",
+   "c": "Industry"
+  },
   {
    "t": "Health Canada finds bacterial or fungal contamination in injectable drugs seized from online seller TGM Pure Peptides - ThinkPol",
    "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYjl3eF9UdEFNZ1pjQWJiMU5JR191RjJ2ZnlMQWtrR2tiVTFja25Xdno2eDZVTEZNejd6alR2NXdQWHNDZkdtWE1kWlJrd3BKVGhIY1hkeHVzY1pWWWdsVFRPVmN3dW1jNUhLMnU5cS1WOEYzWGZwcWVEWmh4S2FPYjlpMnFoM1NtYy01WnZpQ2lRQ3ZtZVZLSjlJNlI2YWRna2VFR2JzMTMwak80X3pVbHRGNVdkOEI0ZUpHeWZEMTV3Z1M4SjdHQU9EZl9ndnREamQtR2pDaTJxSGFZUlI0eEE2aw?oc=5",
@@ -109,14 +125,6 @@ window.FEED_ART={
    "d": "2026-12-24",
    "s": "gnews-gh",
    "x": "Blue Interactive Agency Publishes New Resource on Peptide Therapy SEO and Patient Acquisition in the Age of AI Search Tallahassee Democrat",
-   "c": "Industry"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-24",
-   "s": "gnews-gh",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
    "c": "Industry"
   },
   {
@@ -174,6 +182,14 @@ window.FEED_ART={
    "s": "epmc",
    "x": "Mol Metab · Douros JD, Mowery SA, Dodson WS, Kalwat MA, Shrinivasan R, Ordóñez A, Layer JH, Cannavino J, An J, Schurdak J, Campbell JE, D'Alessio DA, Seeley RJ, Perez-Tilve D, Gupta RK, Knerr PJ.",
    "c": "Research"
+  },
+  {
+   "t": "Public advisory - Health Canada warns about contaminated unauthorized injectable drugs seized from TGM Pure Peptides - Yahoo! Finance Canada",
+   "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN0lnSld1UDBsZ1hFa21EN3Q2XzVGQS1tN2JzTmthaV9ab1lUcVBaUU85dW9CWjJZT3ZWV1p3QjhNZUxQbkYtUEc0NWM1V2hOcWpaMW9fSkZ6U0VZdnpMMmlmeXQyOFVQeTh0dmR3cVN3c0JMcTJFSzdRSE5zQ1dKNUx5T0s4ZzhwUTV3MQ?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews-a",
+   "x": "Public advisory - Health Canada warns about contaminated unauthorized injectable drugs seized from TGM Pure Peptides Yahoo! Finance Canada",
+   "c": "Industry"
   },
   {
    "t": "Certified Compounds Launches New Research Peptides Website: - GlobeNewswire",
@@ -416,14 +432,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Blue dye found in place of unapproved peptide in TGA testing - ABC News & Headlines – Australian Broadcasting Corporation",
-   "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTG5tUXdLM1VXTlJ1TWVmelo0Sm5LVWROLUhpTVVxYV9VdEdDQWdxcENxUFFtbVJzMjlnVHNub2d3RXBlY3dveDdxTGNRalYwUjFGa1Izc3RCQzZXbmROOUFEcUxmSk9ZZk5vWEhxVTJrMm5wMDRBMTNpUDJuRHZvSnducUFWYjRyc1pwQXV1M3Y?oc=5",
-   "d": "2026-12-18",
-   "s": "gnews-a",
-   "x": "Blue dye found in place of unapproved peptide in TGA testing ABC News & Headlines – Australian Broadcasting Corporation",
-   "c": "Industry"
-  },
-  {
    "t": "‘Expect to be caught’: TGA gets tougher on peptides - Medical Republic",
    "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWGltcjBFWXRTeWttdTh6ZnVPMWplR0FRWVlOZDMwWmtRUEszU1dPZ0VNMlZjQlhKQjNoSFpyS3R4ZnlVUmpRMHppbHdTMklaWVVtVVU0Vkgzc21JajkycmM4NjNVWXp5cDNvUHJGcVhTZzI4U21fSjhMRUh1bTV0R0VYT0xhOU1NYW9FbFo4Skl2VFZq?oc=5",
    "d": "2026-12-18",
@@ -485,14 +493,6 @@ window.FEED_ART={
    "d": "2026-12-18",
    "s": "gnews-a",
    "x": "Peptides and Compounding Pharmacies: 2026 Review/2027 Outlook PharmTech.com",
-   "c": "Industry"
-  },
-  {
-   "t": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides - The Guardian",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFZGb29YbXV4bnplS2k0THJYWEw5TG80cmtSYlIyRi1QQkVNaU1rZkkxNnlWR1JNcXZKQlBLOG85MGZuSzd6Y29vWHJvM2VsZlBEUXVyVk9qdGlZbVVXVWNYN0JFTFBqRGgtM0ZvZVZ6NWRrRkJBNXAwMmVCczZOc1JxMVNpZ05BaTczamRiVlhhWUpYMDI2RmNmRHVjRUF4cFE?oc=5",
-   "d": "2026-12-18",
-   "s": "gnews-a",
-   "x": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides The Guardian",
    "c": "Industry"
   },
   {
