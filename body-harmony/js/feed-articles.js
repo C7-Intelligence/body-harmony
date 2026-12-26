@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-26T06:09Z",
+ "generated": "2026-12-26T13:23Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T06:09Z",
+   "checked": "2026-12-26T13:23Z",
    "ok": true,
-   "new": 97,
-   "seen": 133,
-   "lastOk": "2026-12-26T06:09Z"
+   "new": 92,
+   "seen": 128,
+   "lastOk": "2026-12-26T13:23Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-26T06:09Z",
+   "checked": "2026-12-26T13:23Z",
    "ok": true,
    "new": 18,
    "seen": 45,
-   "lastOk": "2026-12-26T06:09Z"
+   "lastOk": "2026-12-26T13:23Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T06:09Z",
+   "checked": "2026-12-26T13:23Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-26T06:09Z"
+   "lastOk": "2026-12-26T13:23Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T06:09Z",
+   "checked": "2026-12-26T13:23Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-26T06:09Z"
+   "lastOk": "2026-12-26T13:23Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T06:09Z",
+   "checked": "2026-12-26T13:23Z",
    "ok": true,
    "new": 0,
-   "seen": 11,
-   "lastOk": "2026-12-26T06:09Z"
+   "seen": 10,
+   "lastOk": "2026-12-26T13:23Z"
   }
  ],
  "items": [
@@ -141,6 +141,14 @@ window.FEED_ART={
    "d": "2026-12-24",
    "s": "gnews-gh",
    "x": "Best Anti-Aging Peptides for Men: Sermorelin & NAD+ (2026) Finding Dulcinea",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-a",
+   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
    "c": "Industry"
   },
   {
@@ -285,14 +293,6 @@ window.FEED_ART={
    "d": "2026-12-22",
    "s": "gnews-a",
    "x": "Certified Compounds Launches New Research Peptides Website: See the Lab Report for Your Exact Batch Before You Buy Yahoo Finance",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
    "c": "Industry"
   },
   {
