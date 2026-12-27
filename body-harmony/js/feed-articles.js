@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-26T22:00Z",
+ "generated": "2026-12-27T05:57Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T22:00Z",
+   "checked": "2026-12-27T05:57Z",
    "ok": true,
-   "new": 94,
-   "seen": 131,
-   "lastOk": "2026-12-26T22:00Z"
+   "new": 96,
+   "seen": 132,
+   "lastOk": "2026-12-27T05:57Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-26T22:00Z",
+   "checked": "2026-12-27T05:57Z",
    "ok": true,
    "new": 18,
    "seen": 45,
-   "lastOk": "2026-12-26T22:00Z"
+   "lastOk": "2026-12-27T05:57Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T22:00Z",
+   "checked": "2026-12-27T05:57Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-26T22:00Z"
+   "lastOk": "2026-12-27T05:57Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T22:00Z",
+   "checked": "2026-12-27T05:57Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-26T22:00Z"
+   "lastOk": "2026-12-27T05:57Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-26T22:00Z",
+   "checked": "2026-12-27T05:57Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-26T22:00Z"
+   "lastOk": "2026-12-27T05:57Z"
   }
  ],
  "items": [
@@ -80,6 +80,22 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "2026: The year AI played God, peptides promised youth and the world lost the plot - Deccan Herald",
+   "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVNCUDZiN3Q1MTl0U3ZnZ3oxc041VmZYYXBPNmtlNVJzOXg2RVdKQWR2YWNudEQxRTBBRW9MTDFKM3ZUZy1DS1kxZFI4Q3pfek1ZTkNMdGhqM0FvY3d3RGRmWTRGVVdfaDBvcGNFRVJxaDVpWTktUWRuQzFucnFObzIwdTZ3UkZfa2VQd2NuamN1Zl9KcTRTY2dXY0QxMmI5RUxGZFBWb2MxM05BanljWlRIcFpYdFBkc3Q0aVpzcw?oc=5",
+   "d": "2026-12-26",
+   "s": "gnews-a",
+   "x": "2026: The year AI played God, peptides promised youth and the world lost the plot Deccan Herald",
+   "c": "Industry"
+  },
+  {
+   "t": "2026: The year AI played God, peptides promised youth and the world lost the plot - Dailyhunt",
+   "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSnlJTlMxWVVRbWpJMVQ1YjlWWTJFVThuTTItSWE1Zml4OV9JV0RWbm5EUTIyUEVzWDI4bERnZGk2RzJ5XzBsSXFxdTVYYVlFeU9CSVBJbWpBZGNMeHpLb0FTbXVpdTdZdUdZMDFwT1BGdU1Eck95bXdydDE1X1B0VkhVYXRYN0EtYlFfLXdlNUFqSkFiT1oybVgxZThUTUR4cmo3T29jdjYtZm1xSVNLMGowTm9ES2JsdWwxT3p5NWE4VEpkbE44MDNodHFjZWtZZmNwX0VQemVDM1JtMFE2NWhsNHYwT1NGSGxOdVZtTUt1a2RBWHFJajViMkk?oc=5",
+   "d": "2026-12-26",
+   "s": "gnews-a",
+   "x": "2026: The year AI played God, peptides promised youth and the world lost the plot Dailyhunt",
+   "c": "Industry"
+  },
+  {
    "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
    "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
    "d": "2026-12-25",
@@ -93,6 +109,14 @@ window.FEED_ART={
    "d": "2026-12-25",
    "s": "gnews-a",
    "x": "Peptides Seized by Customs: How to Contest the Notice or Claim Your Money Back Hassan KOHEN",
+   "c": "Industry"
+  },
+  {
+   "t": "Retatrutide Produces Substantial Weight Loss and Improves Knee Pain and Sleep Apnea in TRIUMPH-1 Trial - Medical Dialogues",
+   "l": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbG1MVmZvUTRnNzdJMFJUWDF3S3k2X1hJTUdpVEsyQWEwOGcwcWIwcm43TDdNWmdNcGFDMGs0eXB0Qjk4VjVPNV9BUVZCb2U1V2U0a05sVmt0UXRBOUpVa0had21Cb0JjSmxZdHVqVFEyZjF3eWFHVjRBVGlVZDlpUk02aEctTHN5MmQzVG9NdzBnYkRVRjdzaDZuUktNVEszWFNTbzRWSWdVNFdGbFpES2N1aXcya0hiSWtjTmRvOVlwSjJ6b1lFRWJ4VUpjMUppOHl2QjdWbjdEYmgzdVVVX2hrN01EUElIdi1zZGNqVGNKd01yaEdnbdIB_gFBVV95cUxOcUdNRDNLTlliSnAwT0kzbDhFRS1za2o3alhMLXpxZnZjS1dScXVjemItdHBwQThQWV9LcHR4N1NKcUhfdjBzQ3pUaktqaW5CaE9iV1g2d1RNNFlDd3pBeERNaGctOUVoN2pNQnJaZjM0VmZEME9vQzkzMGVTRnhESkIzSTBSNDd3cTB4UzVtZTdLN2thbnlVLVpabzkyaGQ1UUM0V0VFWUhIX2NqeXFtajFQcTNjb1ZxRkZRVi1aLXE2TXNiN01NVHlqazlJYlJzNE1BWUZZd2xta1FIaXcwTmNPYmd5SGkzdkx6c3BzTXVGR3FvejZMQnBnRTkxdw?oc=5",
+   "d": "2026-12-25",
+   "s": "gnews-a",
+   "x": "Retatrutide Produces Substantial Weight Loss and Improves Knee Pain and Sleep Apnea in TRIUMPH-1 Trial Medical Dialogues",
    "c": "Industry"
   },
   {
@@ -464,35 +488,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Many injectable peptides aren't approved or backed by science. But men and boys are flocking to them - CBC",
-   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrdDBZemJtUGFHdHRtUzFjN1VVOHVYN1pnSVp0Wm9iS2o5Z1N0Rk03RXdsVHlwVHU1SjB2b3BtSENHNzJtSTRRZm9mNC1hQ1hZYkZxSXpTeWxDSUpRRlZpRW1ibVk0SlZ3Z2stMnc3Sks1UQ?oc=5",
-   "d": "2026-12-18",
-   "s": "gnews-a",
-   "x": "Many injectable peptides aren't approved or backed by science. But men and boys are flocking to them CBC",
-   "c": "Industry"
-  },
-  {
-   "t": "Lilly’s retatrutide produced greater weight loss than tirzepatide in topline phase 3 TRIUMPH-5 results - 2 Minute Medicine",
-   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbW91YmlxYUR3TkFscHRmU21wbnF1RlhIdklSZzN0SjJRWXlQWEI1aWJFNGRfQXF2QWNlTHc3YXQxVXV4NmdPc1h0c0c3dmJmMmVRV0M4ZTdyZjNsRkdrQnJ2YnZIN000NjRKSGJkV0lhZk1SNS1JX3I4bV9pa1k4TWtTblFIeE1vUy1KQUlJd1NJZjAwcGR5N0tUa0J2WGZ6UmtKOGduZVhMa1JEejFqbXlneDB2amhxZjQ3bWNMY1owZFVLSGJCRms3UmV2aEU?oc=5",
-   "d": "2026-12-18",
-   "s": "gnews-a",
-   "x": "Lilly’s retatrutide produced greater weight loss than tirzepatide in topline phase 3 TRIUMPH-5 results 2 Minute Medicine",
-   "c": "Industry"
-  },
-  {
    "t": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
    "l": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
    "d": "2026-12-18",
    "s": "stat",
    "x": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
-   "c": "Industry"
-  },
-  {
-   "t": "Australia's TGA Warns of Severe Risks From Unapproved Peptides - Dosya Haber",
-   "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWjBqaHRKOW9Db3NOSjM5ZktyUHpma2lvT2pzTHUyNXRDWXR3bmNrX1doMU9PR1FDZWRPdEotdDVvaUNadHpnUm1uaGladzc0b3RCZktBTmgzbXAzcDcyRG1TX0pjUG9TWnIweFU4V0lJNy1XcGVhdFlTMTIzRUltd2N4LVM2Tm9pVEJ0UDJWM0NqVmFqYXlxTVBqQXNvSXZ6TFV6Y21PWXU?oc=5",
-   "d": "2026-12-18",
-   "s": "gnews-a",
-   "x": "Australia's TGA Warns of Severe Risks From Unapproved Peptides Dosya Haber",
    "c": "Industry"
   },
   {
