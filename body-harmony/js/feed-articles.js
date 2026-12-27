@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-27T13:34Z",
+ "generated": "2026-12-27T22:26Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T13:34Z",
+   "checked": "2026-12-27T22:26Z",
    "ok": true,
    "new": 96,
-   "seen": 133,
-   "lastOk": "2026-12-27T13:34Z"
+   "seen": 132,
+   "lastOk": "2026-12-27T22:26Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-27T13:34Z",
+   "checked": "2026-12-27T22:26Z",
    "ok": true,
    "new": 18,
    "seen": 45,
-   "lastOk": "2026-12-27T13:34Z"
+   "lastOk": "2026-12-27T22:26Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T13:34Z",
+   "checked": "2026-12-27T22:26Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-27T13:34Z"
+   "lastOk": "2026-12-27T22:26Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T13:34Z",
+   "checked": "2026-12-27T22:26Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T13:34Z"
+   "lastOk": "2026-12-27T22:26Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T13:34Z",
+   "checked": "2026-12-27T22:26Z",
    "ok": true,
-   "new": 0,
-   "seen": 8,
-   "lastOk": "2026-12-27T13:34Z"
+   "new": 1,
+   "seen": 7,
+   "lastOk": "2026-12-27T22:26Z"
   }
  ],
  "items": [
@@ -93,6 +93,14 @@ window.FEED_ART={
    "d": "2026-12-26",
    "s": "gnews-a",
    "x": "2026: The year AI played God, peptides promised youth and the world lost the plot Dailyhunt",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides are booming while regulators scramble to keep consumers safe - NewsBreak: Local News & Alerts",
+   "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdnBOMkc3S2RWc0dQRWo3bEY2NTc5YmJUYXdGeExjRE50RUJ4dkZxajBSd1U2eEFoNk1OTXVXQXFGbnotRE9TRlhJa3pjNTE0U0NaaWp2bW5sU0t5Vy1HOFd3ZUJjWjFmZjhuejF3UVFQSUhoLXpyWWNFb3hoamVVN1BBZ0lWdWxzV2M4dlM5WGdMUDRpVmswRmtiVDktU1VKV2pkalFZOUNoWVFCWkZXa3JGZVVQTThPc0hUaVYwaUdUZW9aNjM5N0V4Nko5UQ?oc=5",
+   "d": "2026-12-26",
+   "s": "gnews-a",
+   "x": "Peptides are booming while regulators scramble to keep consumers safe NewsBreak: Local News & Alerts",
    "c": "Industry"
   },
   {
@@ -189,6 +197,14 @@ window.FEED_ART={
    "d": "2026-12-24",
    "s": "gnews-a",
    "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
+   "c": "Industry"
+  },
+  {
+   "t": "The best facials in London, according to Bazaar's beauty team - Harper's BAZAAR",
+   "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiVFdyS0F5NHV0X3RBMVlhWE1UWWh0d25DOHlBcEFKcEJmbW8tRjdNM0xLc0s4cFlOZHpzVXdkYk10Q29SdVd6eC1pSEpiS2xZTkJ2bm9UcDUyYmRDQi00OUJZQjFaYU90aE4zTVhFelladE5qTnh0REEyN0w?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews-gh",
+   "x": "The best facials in London, according to Bazaar's beauty team Harper's BAZAAR",
    "c": "Industry"
   },
   {
@@ -405,14 +421,6 @@ window.FEED_ART={
    "d": "2026-12-21",
    "s": "gnews-a",
    "x": "When Could Retatrutide Hit The Market? What We Know About FDA Approval Blavity News",
-   "c": "Industry"
-  },
-  {
-   "t": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market - Medscape",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHpjdnNraHZKdnNha3VhOTNQY2ZTTk9vd0FlVkJrdzV4bDhFV0lEUnZBMVVsckhuTXJGSHYzWFA5N3I2Ym9wTE56Zmlmd1Y3dWlHam83Q1ZBRzYyWVJFQmNXcFVXX1VuUjBFandfZ0hTdGNBSUkwbGcybjlidUhSRmgxdWxjUzZOcTJTeXNEcU1CcHY2TDRuOUEwZXBGdFRuTnc?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market Medscape",
    "c": "Industry"
   },
   {
@@ -1053,14 +1061,6 @@ window.FEED_ART={
    "d": "2026-11-30",
    "s": "gnews-gh",
    "x": "Erectile Dysfunction Clinics Franchise: A Practical Guide for Men Seeking Reliable Care - View vTHtOffdA Comité Asesor de Vacunas de la AEP",
-   "c": "Industry"
-  },
-  {
-   "t": "Living Better, Longer - City Lifestyle",
-   "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VQ0VJaDdWLWV1eE5MQUZIX0VrTDIzNF9MY1VfaDZyQjRpQjZLYWhvY1lHWEN6U0Rnei0ta3pWRUhHckphaDYwSnFzVlBaRUVNc0R4d3lpRUJaM09takpzdFc1YURhUQ?oc=5",
-   "d": "2026-11-25",
-   "s": "gnews-gh",
-   "x": "Living Better, Longer City Lifestyle",
    "c": "Industry"
   },
   {
