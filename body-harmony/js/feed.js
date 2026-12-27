@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-27T05:57Z",
+ "generated": "2026-12-27T13:34Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 163,
    "seen": 192,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T05:57Z"
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
-   "new": 1,
-   "seen": 16,
-   "lastOk": "2026-12-27T05:57Z"
+   "new": 2,
+   "seen": 11,
+   "lastOk": "2026-12-27T13:34Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T05:57Z",
+   "checked": "2026-12-27T13:34Z",
    "ok": true,
-   "new": 2,
-   "seen": 18,
-   "lastOk": "2026-12-27T05:57Z"
+   "new": 1,
+   "seen": 17,
+   "lastOk": "2026-12-27T13:34Z"
   }
  ],
  "items": [
@@ -824,9 +824,9 @@ window.FEED={
    "t": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know - Medical Economics",
    "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXVMS3RCUUhJZmNkODJvTEtWV05GTlVyX2lYeGRZcTYzQ1g3OTFHcXhOYUh2UHUtSzV4LXJZWDg3cFRkQkdOcURTTFRGNlJXWFZsZzlFWjZsSzdFTG9HaVRaUGo1Q2JwS1NzLW5BTE9kMVFtWEZPd0xUaFlMOFprZGhmdjNsWmJpM3c?oc=5",
    "d": "2026-12-11",
-   "s": "gnews-state",
+   "s": "gnews",
    "x": "Patients are asking about BPC-157 and other peptides. Here's what physicians need to know Medical Economics",
-   "c": "Regulation"
+   "c": "Industry"
   },
   {
    "t": "FDA Approves New Oral GLP-1 Treatment for Type 2 Diabetes Mellitus",
@@ -1213,6 +1213,14 @@ window.FEED={
    "c": "Regulation"
   },
   {
+   "t": "Congress Introduces SAFE Drugs Act of 2025, Expanding FDA Oversight of Compounded GLP-1 Drugs and Telehealth Providers - Dykema",
+   "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR2FpZTR2Z2FsdWM0UC1oWFNTZDJGMDBpbzF4MXhBbUxGdVIzVXhEZURyUU9lVXY4N1hOTjlhRGNLQ0lmVUhjaTdLQlVMR3FndzZQd0R4cUVLWXM2ME92SmFHNnZ6RzhSY3otOWpvV0dLMW5KSDVtVDVBVWJmeVNRbGVKdS1zbDBHT0RLcmV4UE5wb3NoLUNPcVZIakNlc3paZHZkbUFWcFdVM0pjSElqeTVFMnVqZ0QtUFRwNTE4NGtrUzgxa2lEYXVJNkV4cFBfR2d1b09FU3dmSk83ZlEzbTg1dko1QUwtbHlmRzQ0cjU?oc=5",
+   "d": "2026-12-02",
+   "s": "gnews-state",
+   "x": "Congress Introduces SAFE Drugs Act of 2025, Expanding FDA Oversight of Compounded GLP-1 Drugs and Telehealth Providers Dykema",
+   "c": "Regulation"
+  },
+  {
    "t": "Opinion | Our Patients May Already Be Using Peptides. Counseling Matters. - MedPage Today",
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RcTA0X0NYejBoZnRzWGsydXItMjBWZnl1eVcxSlEtcTd6NDlFN0JtZ1Jqb0tNMXpiMldFcnowNmZFRDVGQVJaQzU0Nm1BSXJldjNpdFdVTFFOWnVWMHU3cnQ4RG5zVVYwaDc4?oc=5",
    "d": "2026-11-27",
@@ -1418,14 +1426,6 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means Stacker",
-   "c": "Industry"
-  },
-  {
-   "t": "When a Licensed Pharmacy Becomes an Illegal Factory: Modernizing Oversight of Large-Scale Drug Compounding - Food and Drug Law Institute (FDLI)",
-   "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY3g4UVYxQ0s1LVdVOWhobTBHanNlUG5QMElzVjZvNmtydkFWQU5xcWVTWTFiTnF6dzUtTUx5SUpWcUUwMVBrdFg2bDFzd2tXMkhHNkZlZDB0Y19kOEh1dDVWWjI3NlVOeC1iSmc2VHVMZEoyNnN2cXZ1bTZvRzEyUEN0VW1SWGg2NFQycUkwdm9rcVNMU3Z6MjQtbmpKRklHLWFocGxsLXpndm02Sng1N3VnOG1jdF8yUm43ZjI4SVNUQXA4T0ZOUFM4VUp6WF9w?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "When a Licensed Pharmacy Becomes an Illegal Factory: Modernizing Oversight of Large-Scale Drug Compounding Food and Drug Law Institute (FDLI)",
    "c": "Industry"
   },
   {
