@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-28T06:53Z",
+ "generated": "2026-12-28T22:38Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 0,
-   "seen": 6,
-   "lastOk": "2026-12-28T06:53Z"
+   "seen": 0,
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
-   "new": 164,
+   "new": 166,
    "seen": 192,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 2,
    "seen": 12,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
-   "new": 1,
-   "seen": 16,
-   "lastOk": "2026-12-28T06:53Z"
+   "new": 0,
+   "seen": 14,
+   "lastOk": "2026-12-28T22:38Z"
   }
  ],
  "items": [
@@ -290,6 +290,22 @@ window.FEED={
    "d": "2026-12-23",
    "s": "gnews",
    "x": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide Manufacturers Following New FDA Compounding Policy The Detroit News",
+   "c": "Industry"
+  },
+  {
+   "t": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide Manufacturers Following New FDA Compounding Policy - The Des Moines Register",
+   "l": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNalVLcFl3ZUhZdzVvYlh5bzRNb2RPcjZBZDlZYXFpUWpyQy1DcmNQcU55M2NlOU4xOFBEWnNpZEllM1B1dmU0dmpiaWw5NmpHbWpuSUFUNXdRaGQ2bEJieWhhaUUtTE9CRDJ5dGF6c1BSclVDV1ZPOVpZZTZGZDc4ejM3cEZ4LUUtdDJ1NXFBLUtzWDA5ZmU5SHJTTklkdGFoUnl6c2t2LWVYNUt5X3V1VDNnUzU1Q0FHXzlPcHBoMWVRZGs0Y2YtRnljRDdSSW9iemtFdlJKUEIyQngyMDg4QWxicV9uZDRZdUVrODYwaUh4TVVXbXh5QWMtdW9aZ1Q3Q1E3dGdUZHprNDRTRklzMw?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews",
+   "x": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide Manufacturers Following New FDA Compounding Policy The Des Moines Register",
+   "c": "Industry"
+  },
+  {
+   "t": "FDA Recalls and Warnings: Potentially Nonsterile GLP-1s, Hidden Drug in Men’s Supplement, and More - MedShadow Foundation",
+   "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmR3M0NUOVNwVjRHODRGQzZBN1hUOFJrS19YUDF5VVM1TDNuSGoxZ2pJaFNfU2EtVXBIVlNBNHk1QXg0RmtIakxfMkV4VUc3Ym1yOGc3Q2lPQ1JMUWFwT2podndKQTJ1dmJsQ0FrTkhjNnpNaVNocng1d0QxdkZjNjFsTEhXMkxRUXpPb0JRRFVDTlBGV2k1WU5RenltOVMtZ0ZycEdvcG4zZTcwamNYRk0yWTRLNUYw?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews",
+   "x": "FDA Recalls and Warnings: Potentially Nonsterile GLP-1s, Hidden Drug in Men’s Supplement, and More MedShadow Foundation",
    "c": "Industry"
   },
   {
@@ -1410,22 +1426,6 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means The Bradenton Times",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Caledonian Record",
-   "l": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWnlMS0pZd1pQcFZyb2hJWjFWbzh2cTFWb0JLRlBHa2lqck5hTGlVN1lIamxUR3p2VWVMR3RPcndpLUlYUWZsRkN2NVRoWkM4WE5qQTJ0MldYc212VV92RGI0dm9Lc1pzRkhqN3NqdXFsbXllR3VRYjBJczRiSVY4bjlVU0QzRXdjaV9kaEJaQUVZYVdyUHVfZDl3ZGdqMXc4QkxqN08tRFg2eFAtNjJxSE96U0t0dHNlVV9FdzhSTTJtd2dCaFExQkdjN1lFakdLXzgzQ3ZDTE0xTTRBdzVSU0JtOXZ6ay1Gel9YdndCQ1pGZ0MxWUJsS2l0Rm1STVE?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means Caledonian Record",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Stacker",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODRtVDNrX1l3R3lhN3FPM0FmcGRtQWRycy1XUWlzRFNDZGhIcHQyZXlsVGp3S21FdEpyMnZiTUtleGtYWm1EaGloUzlTR0FJeVVqamdtVl9XYnZvUXpHZGZBcmo1MFhKU2JTRy1adXVKOHdidUhRVEdKWEtZNXJxVWx6NzZJVWthckVJa0oySFUzSFFOc040?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means Stacker",
    "c": "Industry"
   },
   {

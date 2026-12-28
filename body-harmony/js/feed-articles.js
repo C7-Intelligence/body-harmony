@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-28T06:53Z",
+ "generated": "2026-12-28T22:38Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
-   "new": 98,
-   "seen": 134,
-   "lastOk": "2026-12-28T06:53Z"
+   "new": 103,
+   "seen": 138,
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 18,
    "seen": 45,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "seen": 1,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T06:53Z"
+   "lastOk": "2026-12-28T22:38Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-28T06:53Z",
+   "checked": "2026-12-28T22:38Z",
    "ok": true,
-   "new": 0,
-   "seen": 7,
-   "lastOk": "2026-12-28T06:53Z"
+   "new": 2,
+   "seen": 9,
+   "lastOk": "2026-12-28T22:38Z"
   }
  ],
  "items": [
@@ -85,6 +85,38 @@ window.FEED_ART={
    "d": "2026-12-28",
    "s": "gnews-a",
    "x": "Does the ‘Wolverine’ peptide stack work? What research shows NewsNation",
+   "c": "Industry"
+  },
+  {
+   "t": "Influencer Hospitalized For Taking His Own Brand Of Peptides - Which He Continues To Push - BJJDOC",
+   "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHVTZDYwQzlMcHNNTVduRE12bng5UnRLQi1jN2pLelc3MVloWjRZWlhBanpJTFRIRDBwN1VvZzZaRXo1YldHeURxdEpxOXpXemFneHJfNEN5a2ZCQWxZTkliXzI1UmI3Q1RWQ29WUk5GbzVreWUtaUU4VzF3YkZBNW5FQ2V5WnBrcDlWcWpDc0Q4VENsaFB4b0NYdXBIaHpqd0d5RHpFNG5WSnVpOGtWZzRGTjVGbUZJRlE?oc=5",
+   "d": "2026-12-28",
+   "s": "gnews-a",
+   "x": "Influencer Hospitalized For Taking His Own Brand Of Peptides - Which He Continues To Push BJJDOC",
+   "c": "Industry"
+  },
+  {
+   "t": "Indian Pharma Industry Looks Beyond Generics in 2027, Bets on Research, Peptides, Complex Therapies - Medical Dialogues",
+   "l": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU0JPVjhQZnowekZla2tfSFJPR0JTY05Genl6SjJwQ19yRnoxMW9iTGpweFhoZkVON0RwVEpyRHVZemI3SExJNGdxaVFwVzNFZFB2THRxYXpPZzR1M0UwT0x1MDQxZTdRMDhib3FJR1hrMDEtLUw0WXJia05wdTNWM1J5cVc5M3BkeDF4V3JfdDlWTUE1WEJITTFmenVTRFZycmpWWW5WRkNmZ1EwaEtWaXk4cGpBcXdyS0NzSUs4UU10N0M5bC1abjM4eDRTaHlMTHhrMEVRQjNOVF9uR0lFV2l1WU9zeG_SAewBQVVfeXFMUGdFcDVsaHlwQjItZWFVaE85TzF1QzRTZDAwdXhfQzJWaHp2WjFFZ3MyQk5jNkZ6WVV5LUx3R0F5X3ZyMG9ZYlB2emtyQUhIU2FnUTFQbVhRdkcwV1paWGdMczhCMnZNYlNUQm52LTdPWUpLV0R5THFKS19KcVZCc0N3ZHFDUmVqMzY0Nnk5UTUtTDZ4cmpRSUZqMlk1QU1zRUt6dWM3aXpnbEpVVVV3V1REd2JDNzlLRENvQjFoMUdraUk0WlZIZEZZUzYwVkdFZU9QdEZqNXZ3cTJmaFljc1N5MFRnR2hfVmJQWXc?oc=5",
+   "d": "2026-12-28",
+   "s": "gnews-a",
+   "x": "Indian Pharma Industry Looks Beyond Generics in 2027, Bets on Research, Peptides, Complex Therapies Medical Dialogues",
+   "c": "Industry"
+  },
+  {
+   "t": "STAT+: 3 major trends to watch in telehealth",
+   "l": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
+   "d": "2026-12-28",
+   "s": "stat",
+   "x": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+   "c": "Industry"
+  },
+  {
+   "t": "The Science of Aging Well | Renewl | Rochester Hills, MI - City Lifestyle",
+   "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1aHY4OGRIVHZDc3ItZDNQT2dXTUF4ejZjb0NRc3JUcWE1dnIyVGt6R3JMblIteUVWQjNPQ0J1c1dtYkVHTG5MVUhPMHhIMlRDdjlNa2lmdkJxMDhZZjJIa1ZGbGczR1FqMEE1eg?oc=5",
+   "d": "2026-12-28",
+   "s": "gnews-gh",
+   "x": "The Science of Aging Well | Renewl | Rochester Hills, MI City Lifestyle",
    "c": "Industry"
   },
   {
@@ -464,27 +496,19 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Best Testosterone Replacement Therapy Near Punta Gorda: 6 Clinics for Healthy Aging - Resident Magazine",
+   "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUjFYLW9uVmM5bHpHQTMzcGgxZHc0bWNNUjRWYWt0X1M4bUxVeUQ0WG1YOC1mdkd2Vko3TVlLU3ozNjNhY2tEUzBOZDdiSnhnUkhXUm1UckhnZG82SHZ5bFJCdEctYWp4cHBkSjFBWDlWY0Y1VGJYQk01cTc5bm42dHRXZzRBWnlqeFc5b3RWa20tREsyekx1LTF3Tl9nai1aODNaTzVGdTNQdmcwX1Bwc09ZdWw4YUwtNVF0WnhYa3habFAwMFhlQTA5Vkg0eUFQTm1aek9LR2JyQUZS?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-gh",
+   "x": "Best Testosterone Replacement Therapy Near Punta Gorda: 6 Clinics for Healthy Aging Resident Magazine",
+   "c": "Industry"
+  },
+  {
    "t": "Around $6m of unapproved peptides seized at border in three months - 1News",
    "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJJMXFvbG8xTjB2aXVGSkV3eGN2T3A5RFhDQUw0Yml5eXZGR2F3VUh0UW1hTGpGZnF6YURnNTJMTEZOcVBBUkdZaFRvc3RkUy0xVTBFTm5vRkQzbExxbm8wU2thUktCczhraC0ySUJYeWMwVWdaYWIyaDFueXVHWmRVSWxOQ3pJZHFLRXBkckhuVzhUYjhVeGtvUnM3RlEtSEhV?oc=5",
    "d": "2026-12-20",
    "s": "gnews-a",
    "x": "Around $6m of unapproved peptides seized at border in three months 1News",
-   "c": "Industry"
-  },
-  {
-   "t": "Video: Ali Krzyszton claims school kids are now using peptides - Daily Mail",
-   "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDZzelQ3VDctd2piSU9IbFhva0pQQWt4RDY1Rm5NS01aY1V6VU10VFF2RFl2bmRBZzNfc3QyRlRZOExfbEVrV1FwZG1TR3JoV1VxZGJiSmpzNWJPWEJtYXlMZXlMcGxwOHA4OG5GaTdfNWNnWXdOd29UeXB6V1A4MF8wR3ZQZEJpdkV2M1ctV0VJbVkySE5mOHB3aEJFN2RpUHo4a0VhZjB0TzhvQmFmTjFVdlZ0Zw?oc=5",
-   "d": "2026-12-20",
-   "s": "gnews-a",
-   "x": "Video: Ali Krzyszton claims school kids are now using peptides Daily Mail",
-   "c": "Industry"
-  },
-  {
-   "t": "The Retatrutide Report - AOL.com",
-   "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80TXRPaE4tQmkxU3BGV0VGQWo1bURyS1JiWEpzdkp6NVpWTnVSVzcwMkZUUU8tcUtia0U1OWxSUFVIQTAya3lXYkF2U3ZJZmF3UmpwdkRhLXR5elE3WXE0U0gtZG9haVJJVzJaU3JCMA?oc=5",
-   "d": "2026-12-20",
-   "s": "gnews-a",
-   "x": "The Retatrutide Report AOL.com",
    "c": "Industry"
   },
   {
@@ -653,14 +677,6 @@ window.FEED_ART={
    "d": "2026-12-14",
    "s": "stat",
    "x": "AstraZeneca is nearing a deal to acquire Rhythm Pharmaceuticals, which would complement its ongoing development efforts for anti-obesity GLP-1 drugs",
-   "c": "Industry"
-  },
-  {
-   "t": "December 14, 2026: More than half of peptide vials fail basic testing in ABC investigation - Partnership for Safe Medicines",
-   "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81LUQ0akVKRVBGSUVUbjFXaXlielNOTzEtU3pMdUtfdDA2eVkxOUZYX3g5cXZocDFRdFlTQmRYaDR2VTBLYTNiOTR1Wmd0QjJBbXctREhZSmpfcHpUQm1Pb0tPc0hRbjJtNktn?oc=5",
-   "d": "2026-12-14",
-   "s": "gnews-gh",
-   "x": "December 14, 2026: More than half of peptide vials fail basic testing in ABC investigation Partnership for Safe Medicines",
    "c": "Industry"
   },
   {
@@ -1053,14 +1069,6 @@ window.FEED_ART={
    "d": "2026-11-30",
    "s": "gnews-gh",
    "x": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and longevity craze sweeping the wellness industry. Dhea E LinkedIn",
-   "c": "Industry"
-  },
-  {
-   "t": "Erectile Dysfunction Clinics Franchise: A Practical Guide for Men Seeking Reliable Care - View vTHtOffdA - Comité Asesor de Vacunas de la AEP",
-   "l": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRlRjMldxUUhDRzQ4ZmpJMkFzWGFJazdac1NnZFRGREhVUXRBT25OZFhJM2dsQ01NRHowckNkcFdsWUlHNm9mVzU0enJnM1RVbzdfSlJWYVU2dGxnbTJ0Ry1Rd25VU0swS0w0OWNpZm5MQlQteUhNc0R0SXhCbEd3WHAxaTNfaFpuTWQ2U09tczlCMjZuR29SQS1tbVpDRXR5N3JnMjdmVEljT2k4ZXNYcVVWRFJjTDdSRnpHWnpzeWsyQWRQNDZ2Ul8xRzJzVzZ2d2FpQktUT0JvVUFiQ2xBM2RiMF9BTTIxV0V3Rw?oc=5",
-   "d": "2026-11-30",
-   "s": "gnews-gh",
-   "x": "Erectile Dysfunction Clinics Franchise: A Practical Guide for Men Seeking Reliable Care - View vTHtOffdA Comité Asesor de Vacunas de la AEP",
    "c": "Industry"
   },
   {
