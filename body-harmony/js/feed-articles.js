@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-27T22:26Z",
+ "generated": "2026-12-28T06:53Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T22:26Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
-   "new": 96,
-   "seen": 132,
-   "lastOk": "2026-12-27T22:26Z"
+   "new": 98,
+   "seen": 134,
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-27T22:26Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 18,
    "seen": 45,
-   "lastOk": "2026-12-27T22:26Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T22:26Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-27T22:26Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T22:26Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T22:26Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +55,46 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T22:26Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "seen": 7,
-   "lastOk": "2026-12-27T22:26Z"
+   "lastOk": "2026-12-28T06:53Z"
   }
  ],
  "items": [
+  {
+   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
+   "d": "2026-12-28",
+   "s": "gnews-a",
+   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
+   "c": "Industry"
+  },
+  {
+   "t": "Health Canada warns against unauthorized peptides after bacteria found in samples - ETPharma",
+   "l": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxON1hKUDIwWkJkOWN3T0xjMUJxVW1KX1NDYTloRmpFZ21tbnV4QXB5ZHNIN3RCVkJMNGNmWnUxWTdxZkE3RUUyUHFJVmpSeUxwcjhPdUlTSG5hc21iajI5WnM3X2Z4WlFpbzBaTUN0V2M3WXhEQVZIb045UVd3NjZKTjF0NDZiTHVNQlhUQ1hqWVVQdl9CdDZ0OHBaRlFKMlA0QnVIczBtcGh0TG4xTGlPSWRVaTZBb2MtYmVXYXRieDFNTmh6MDlhZTBGUjZwZjFEN2JNNnRkMVlDWXhHQXdyV2FOd3dlOVRUdlp3U9IB8gFBVV95cUxQVkpIODVTZjJ1WDV5X2FKd0ZMODlRSy14Q1dPNmpNcU91RU1CTVA0OVh4NmJkTktlMTdXY1IwTU1DcUROend5Ty1wWVBZdXRBSXhFdk1Bb3dyU2taZ0xfbFRtUmxUemFKNFRfdVVHckZwNE1FRjR4Ynk2Wl9IZUVtUUZKUDRxMFc1V2xER21ublBJUHNxWExmNk9CZ2JnaElIZnp2Q1MxRV8xaHBLWTRYLWR2R0FPTU9xU3RGdGlnZFZGRUo4cHluTDE3Wkk4VUo5VzJUbWZhLXgxV19zM0ZGYTNlRUVOZUVtaGhBMHBYNXktUQ?oc=5",
+   "d": "2026-12-28",
+   "s": "gnews-a",
+   "x": "Health Canada warns against unauthorized peptides after bacteria found in samples ETPharma",
+   "c": "Industry"
+  },
+  {
+   "t": "Does the ‘Wolverine’ peptide stack work? What research shows - NewsNation",
+   "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11enJmTjZwZU1xbV9GQjg2dVFpYmNiclBhRTdzRlhjelVuVldUS2FaOHZLZTBKWkFJWUpQZmhzbm5CbUNkSjQtT0UzWUJXVG1hTU16Y2VMUTlFTDNFaEttZU1TWkJmbHVSM3FpanlPclF6UHk2Z3VOc3JjNTVteEnSAYQBQVVfeXFMT2dyMm1RdDlIdDRTTlVsRUtjN3I3eDFmMmtqc19PSFhsdGowQWc4LU9jSjhjSlZUTEtlNndqR1J3WUVuaWRTb2phWlNRWXROTE44R2prV2Znb1lxMTJ1MUJSbmZfRTZ3ZlU2UGE5UGZrd1g2U3JuY0xrSTBNRUl0aTlsanh3?oc=5",
+   "d": "2026-12-28",
+   "s": "gnews-a",
+   "x": "Does the ‘Wolverine’ peptide stack work? What research shows NewsNation",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides are booming while regulators scramble to keep consumers safe - WPTA | 21Alive | Fort Wayne, IN",
+   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzZXcVBfYUR4dU1ib3dqR2djRkpodmI4bGNSUDc0dGlIUVBSZ2lWSkU4cXM4TUMwT20xYktVRTVvRVdKTms2VEtJNEFYSXEyLTZxckR6UVQ0NHNXSFpWaE50VFcxd1FWZnUzYlZmR2VfLW54MHRQb2RpWDRLNkZSdUJGMjhUSEJSRTJGeDR5OXFPanBFUk0wVXE5WFVGTWNFOGR0aklMSjhFNzY1TGtETi1B?oc=5",
+   "d": "2026-12-27",
+   "s": "gnews-a",
+   "x": "Peptides are booming while regulators scramble to keep consumers safe WPTA | 21Alive | Fort Wayne, IN",
+   "c": "Industry"
+  },
   {
    "t": "New Year’s resolution rush for GLP-1 ‘fat jabs’ sparks black market warning – the telltale signs you’re being misled - www.the-sun.com",
    "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTlFuVVhyalZFZF9ISk53WEVYdlh0U0VWNWkyTXgtWE16QzdDZDdDUlVOTjVhVlFGWl9JQ2tsaDZHS1MtRXFDSVJGSWVOZE1mRFlZR3lhQWg2Nk93T3BQNGYwaUZoZkVPeWVtRV9wR0psNzZrUm5aaDAtbVB0RHk4MFFwUlkydU4wZmxJdHRuWTQ0M1U?oc=5",
@@ -192,14 +224,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
-   "d": "2026-12-24",
-   "s": "gnews-a",
-   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
-   "c": "Industry"
-  },
-  {
    "t": "The best facials in London, according to Bazaar's beauty team - Harper's BAZAAR",
    "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiVFdyS0F5NHV0X3RBMVlhWE1UWWh0d25DOHlBcEFKcEJmbW8tRjdNM0xLc0s4cFlOZHpzVXdkYk10Q29SdVd6eC1pSEpiS2xZTkJ2bm9UcDUyYmRDQi00OUJZQjFaYU90aE4zTVhFelladE5qTnh0REEyN0w?oc=5",
    "d": "2026-12-24",
@@ -216,11 +240,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Store owner of London shop says his peptide products were seized by Health Canada - CBC",
+   "t": "Owner of London shop says his peptide products were seized by Health Canada - CBC",
    "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbC1EZzU2VVdRQ2gzR1h6czJJeng1YWJ2WjFEQXI0QTFpYUFjV3Y4Vk5FdjRnYUZEcExiaS1zSm5xZS14MGs1VV9rd3RReVBjR3NrU3BSdElYOGR2aEhZUElsdU13bi0yYTRPWGVtQVdTdWJfd3RELWdCTEVQZi1fbk9rcGR4SHE4d3hTTVVR?oc=5",
    "d": "2026-12-23",
    "s": "gnews-a",
-   "x": "Store owner of London shop says his peptide products were seized by Health Canada CBC",
+   "x": "Owner of London shop says his peptide products were seized by Health Canada CBC",
    "c": "Industry"
   },
   {
@@ -432,6 +456,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market - Medscape",
+   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHpjdnNraHZKdnNha3VhOTNQY2ZTTk9vd0FlVkJrdzV4bDhFV0lEUnZBMVVsckhuTXJGSHYzWFA5N3I2Ym9wTE56Zmlmd1Y3dWlHam83Q1ZBRzYyWVJFQmNXcFVXX1VuUjBFandfZ0hTdGNBSUkwbGcybjlidUhSRmgxdWxjUzZOcTJTeXNEcU1CcHY2TDRuOUEwZXBGdFRuTnc?oc=5",
+   "d": "2026-12-21",
+   "s": "gnews-a",
+   "x": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market Medscape",
+   "c": "Industry"
+  },
+  {
    "t": "Around $6m of unapproved peptides seized at border in three months - 1News",
    "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJJMXFvbG8xTjB2aXVGSkV3eGN2T3A5RFhDQUw0Yml5eXZGR2F3VUh0UW1hTGpGZnF6YURnNTJMTEZOcVBBUkdZaFRvc3RkUy0xVTBFTm5vRkQzbExxbm8wU2thUktCczhraC0ySUJYeWMwVWdaYWIyaDFueXVHWmRVSWxOQ3pJZHFLRXBkckhuVzhUYjhVeGtvUnM3RlEtSEhV?oc=5",
    "d": "2026-12-20",
@@ -456,44 +488,12 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "The Retatrutide Report - Yahoo Health",
-   "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOV9HbWZjWXRjU3FJLUJIRUh6Qm9oc3FqZnpkUXFIQzN5S3FDaE5vME1iTXZ1NWZtZnEtVF9XWC1VVFpuUmE0RHVNeWtuZ05PSFF5Z2VzdmQ0QTltbmczZzhHZU0td1ZkdWx0Zy0wTnNMXzM5X215U0xmR0JYcUluZ3Z0RmFmSTBhLVNhcHVXWU5GTHJsUzV2OWlkTWRNX0x6Q3cyVDEtT3BTbjQ?oc=5",
-   "d": "2026-12-20",
-   "s": "gnews-a",
-   "x": "The Retatrutide Report Yahoo Health",
-   "c": "Industry"
-  },
-  {
    "t": "Targeting osteoarthritis with therapeutic peptides: current landscape and future directions.",
    "l": "https://doi.org/10.1038/s41413-026-00577-7",
    "d": "2026-12-20",
    "s": "epmc",
    "x": "Bone Res · Khalid A, Caron MMJ, Akker GGHVD, Witlox AMA, Welting TJM, Mobasheri A.",
    "c": "Research"
-  },
-  {
-   "t": "The Retatrutide Report: What the Zepbound Trial Found - Men's Fitness",
-   "l": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvTi1Cc2tqM0FwbjJUUGlxV0cwLUV2eHYybkNybENTVUl3VHljY1lEWlJCZm1RcUp6ZHZYcXo2MHlHS1cyNVZuY3hHeVd1S0RKcklFTE1Tck5FZllGTjhUdGdsWVlMVXEtVkVPTU82RTFqcnJWX0E?oc=5",
-   "d": "2026-12-20",
-   "s": "gnews-a",
-   "x": "The Retatrutide Report: What the Zepbound Trial Found Men's Fitness",
-   "c": "Industry"
-  },
-  {
-   "t": "Eli Lilly’s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial - 2 Minute Medicine",
-   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnh3WmZhaHVLUnFZSHBnTHRURGhRUU5XUUVHejFkM1pIbjNmM2V6MFJVVjBYZ0NWb2dqYmpzYmhuaHA1S3RqYzBuWlZYLWNHZXdBOE45NWhRYm9pWm9KeHItOTRNUS1KXzBKUG1na2E2b3RyVmRESVN1R0RhbllyREU3ZEppR0dSREVLTmNob29kTkIycC1HLW5BVV9WZ1NBcHpVclo0SjhYQVZmMzVGTl81ZDRSTXJ4UU1iMlRCMnZfMlE5YmxjUnBRTm0?oc=5",
-   "d": "2026-12-19",
-   "s": "gnews-a",
-   "x": "Eli Lilly’s retatrutide produced greater weight loss than tirzepatide in the phase 3 TRIUMPH-5 trial 2 Minute Medicine",
-   "c": "Industry"
-  },
-  {
-   "t": "‘Expect to be caught’: TGA gets tougher on peptides - Medical Republic",
-   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWGltcjBFWXRTeWttdTh6ZnVPMWplR0FRWVlOZDMwWmtRUEszU1dPZ0VNMlZjQlhKQjNoSFpyS3R4ZnlVUmpRMHppbHdTMklaWVVtVVU0Vkgzc21JajkycmM4NjNVWXp5cDNvUHJGcVhTZzI4U21fSjhMRUh1bTV0R0VYT0xhOU1NYW9FbFo4Skl2VFZq?oc=5",
-   "d": "2026-12-18",
-   "s": "gnews-a",
-   "x": "‘Expect to be caught’: TGA gets tougher on peptides Medical Republic",
-   "c": "Industry"
   },
   {
    "t": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",

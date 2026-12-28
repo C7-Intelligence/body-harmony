@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-27T22:25Z",
+ "generated": "2026-12-28T06:53Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
-   "new": 163,
+   "new": 164,
    "seen": 192,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
-   "new": 3,
+   "new": 2,
    "seen": 12,
-   "lastOk": "2026-12-27T22:25Z"
+   "lastOk": "2026-12-28T06:53Z"
   },
   {
    "id": "gnews-anab",
@@ -188,18 +188,18 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-27T22:25Z",
+   "checked": "2026-12-28T06:53Z",
    "ok": true,
    "new": 1,
-   "seen": 17,
-   "lastOk": "2026-12-27T22:25Z"
+   "seen": 16,
+   "lastOk": "2026-12-28T06:53Z"
   }
  ],
  "items": [
   {
    "t": "Pharmacy Compounding Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-Bulk Drug Substances Nominated for Inclusion on the Section 503A Bulk Drug…",
    "l": "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request",
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "s": "fr-hhs",
    "x": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Pharmacy Compounding Advisory Committee (the Committee). The general function of the Committee is to provide advice and recommendations to FDA on scientific, technical, and…",
    "c": "Regulation"
@@ -207,7 +207,7 @@ window.FEED={
   {
    "t": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations; Correction",
    "l": "https://www.federalregister.gov/documents/2026/12/28/2026-26298/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-correction",
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "s": "fr-dea",
    "x": "The Drug Enforcement Administration (DEA) is correcting a Final rule that appeared in the Federal Register on December 2, 2026. The DEA published a Final rule titled \"Special Registrations for Telemedicine and Limited State Telemedicine Registrations.\" The Final rule amends the…",
    "c": "Regulation"
