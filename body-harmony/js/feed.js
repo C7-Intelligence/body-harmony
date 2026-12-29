@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-28T22:38Z",
+ "generated": "2026-12-29T07:20Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 166,
    "seen": 192,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 2,
    "seen": 12,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-28T22:38Z",
+   "checked": "2026-12-29T07:20Z",
    "ok": true,
    "new": 0,
    "seen": 14,
-   "lastOk": "2026-12-28T22:38Z"
+   "lastOk": "2026-12-29T07:20Z"
   }
  ],
  "items": [
