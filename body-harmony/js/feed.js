@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-29T07:20Z",
+ "generated": "2026-12-29T20:06Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
-   "new": 166,
+   "new": 165,
    "seen": 192,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 2,
    "seen": 12,
-   "lastOk": "2026-12-29T07:20Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +188,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T07:20Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
-   "seen": 14,
-   "lastOk": "2026-12-29T07:20Z"
+   "seen": 13,
+   "lastOk": "2026-12-29T20:06Z"
   }
  ],
  "items": [
@@ -781,11 +781,11 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "Kentucky Board of Pharmacy warns ‘Don’t Buy It. Don’t Inject It. Report It’ about ‘research only’ peptides - NKyTribune",
+   "t": "Kentucky Board of Pharmacy warns ‘Don’t Buy It. Don’t Inject It. Report It’ about ‘research only’ peptides - Northern Kentucky Tribune",
    "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRnZXZTEyNllXRXVCeGJ1OFl3ZHRuRHZha0VXanhKWVQxdlFBaDFhZk54UEVfXzZpelBnQmdpWlo2T0dQVUpialM4ajNZYk5rRUFWZlk3VFR5UUw2alAyVF8yNDFJdFdXZHFxREliR0tlMWFsQy1RcmZLS2xqQUgtSm1YUVFYVXIzTmNZRzcyOW4ySEQwOW5IUmtOSDVnbWdoaWppTElqNWlfSjg0MGlQODVLVVVnYUI1VktyY0prZUJsaDIyTXhFcmJB?oc=5",
    "d": "2026-12-14",
    "s": "gnews-state",
-   "x": "Kentucky Board of Pharmacy warns ‘Don’t Buy It. Don’t Inject It. Report It’ about ‘research only’ peptides NKyTribune",
+   "x": "Kentucky Board of Pharmacy warns ‘Don’t Buy It. Don’t Inject It. Report It’ about ‘research only’ peptides Northern Kentucky Tribune",
    "c": "Regulation"
   },
   {
@@ -869,6 +869,14 @@ window.FEED={
    "c": "Regulation"
   },
   {
+   "t": "A super popular peptide is made from human gastric juice — and was originally nicknamed ‘Substance God Help Me’ - New York Post",
+   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOTY0OUdKNE05ZTlvVFV3QU1kcEJ5cjhVVU10aTgzNE1VVW9qQkUzTEdKOE9aemtnclJUOEZCZXc0UnVWRlcxbDdxeFJYcGRiSVhYQ1NiTkYzSVRvT2J4UW5jTDJPNzJ4M1ZXRmI4dDlOcU9nYXZMVGRCYzNWU0Y5OC1jdGhLNTBfcGk0ZTI5emFrc19R?oc=5",
+   "d": "2026-12-11",
+   "s": "gnews",
+   "x": "A super popular peptide is made from human gastric juice — and was originally nicknamed ‘Substance God Help Me’ New York Post",
+   "c": "Industry"
+  },
+  {
    "t": "Isaac Corney, M.D.; Decision And Order",
    "l": "https://www.federalregister.gov/documents/2026/12/10/2026-25023/isaac-corney-md-decision-and-order",
    "d": "2026-12-10",
@@ -896,9 +904,9 @@ window.FEED={
    "t": "Are Peptides Legal in the US? FDA Status, Research-Use-Only Labels and 2027 Regulatory Updates - Herb.co",
    "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUVnRCR3JJMUxIUWNjOXFfVHpzZXRhUmhKQS1qcEswX3JwQURYaC1pbnotS1VLXzM3amtfbWIxQWR6dVdvZVZUSGxtcUhScm52TkE?oc=5",
    "d": "2026-12-10",
-   "s": "gnews-state",
+   "s": "gnews",
    "x": "Are Peptides Legal in the US? FDA Status, Research-Use-Only Labels and 2027 Regulatory Updates Herb.co",
-   "c": "Regulation"
+   "c": "Industry"
   },
   {
    "t": "FDA cracks down on telehealth companies selling compounded weight loss drugs - Pharmaceutical Technology",
@@ -1237,6 +1245,14 @@ window.FEED={
    "c": "Regulation"
   },
   {
+   "t": "Congress Introduces SAFE Drugs Act of 2025, Expanding FDA Oversight of Compounded GLP-1 Drugs and Telehealth Providers - Dykema",
+   "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR2FpZTR2Z2FsdWM0UC1oWFNTZDJGMDBpbzF4MXhBbUxGdVIzVXhEZURyUU9lVXY4N1hOTjlhRGNLQ0lmVUhjaTdLQlVMR3FndzZQd0R4cUVLWXM2ME92SmFHNnZ6RzhSY3otOWpvV0dLMW5KSDVtVDVBVWJmeVNRbGVKdS1zbDBHT0RLcmV4UE5wb3NoLUNPcVZIakNlc3paZHZkbUFWcFdVM0pjSElqeTVFMnVqZ0QtUFRwNTE4NGtrUzgxa2lEYXVJNkV4cFBfR2d1b09FU3dmSk83ZlEzbTg1dko1QUwtbHlmRzQ0cjU?oc=5",
+   "d": "2026-12-02",
+   "s": "gnews-state",
+   "x": "Congress Introduces SAFE Drugs Act of 2025, Expanding FDA Oversight of Compounded GLP-1 Drugs and Telehealth Providers Dykema",
+   "c": "Regulation"
+  },
+  {
    "t": "Opinion | Our Patients May Already Be Using Peptides. Counseling Matters. - MedPage Today",
    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RcTA0X0NYejBoZnRzWGsydXItMjBWZnl1eVcxSlEtcTd6NDlFN0JtZ1Jqb0tNMXpiMldFcnowNmZFRDVGQVJaQzU0Nm1BSXJldjNpdFdVTFFOWnVWMHU3cnQ4RG5zVVYwaDc4?oc=5",
    "d": "2026-11-27",
@@ -1410,22 +1426,6 @@ window.FEED={
    "d": "2026-11-16",
    "s": "gnews",
    "x": "Are peptides legal now? What the new HHS policy really means KMZU.com",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Clay Today",
-   "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcXg2SlZjeWVkbVNLYzJFWFE2OXEtNzFVV09pM1RHMmFTU19MdVlxSVE2OFdXWXl6cWVQZ1p2bEhpVUh3TTRFWEhaR2VCVHhObTdtTk52WFhQdHNuVG5qWU9FMXRSc3dlUFZ6Z0tZa3NBcExVSG81MnZvbHkzV2lDdTd1empIcW90bThmSmxCcVpjMmFoN0NoZWNqZ3ItQmV1al9GSENtQng4WlN3R1R4WDk5WnZDYTdNa1pUTTNKSQ?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means Clay Today",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - The Bradenton Times",
-   "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTJlYUUzcUUtWHRfc3NYVzF3VXNHcDE5UjFyajV6U2lmSzM5LXNZa0I1cXRWZVFuVEplZThLTF8zOUkwMHVaZzR5TDVLMkhOdUZYbEVaZjNqOFZsOHU5MHdjY0swQ1ZaSEpDMDdiaW5KampuR3RSS1JwM0h4TnJ1eTRvdmdtUmlVZEpsaW92UnVNSnFKZDlQbWExbi02a1MtYnEwTkJLUnJlY0JSLTBfYkRyOTFWenJiRmF3Zg?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means The Bradenton Times",
    "c": "Industry"
   },
   {

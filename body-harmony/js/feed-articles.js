@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-29T07:21Z",
+ "generated": "2026-12-29T20:06Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,12 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-29T07:21Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-28T22:38Z"
+   "checked": "2026-12-29T20:06Z",
+   "ok": true,
+   "new": 103,
+   "seen": 136,
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "epmc",
@@ -20,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-29T07:21Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
-   "new": 18,
+   "new": 20,
    "seen": 45,
-   "lastOk": "2026-12-29T07:21Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-29T07:21Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-29T07:21Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-29T07:21Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T07:21Z"
+   "lastOk": "2026-12-29T20:06Z"
   },
   {
    "id": "gnews-gh",
@@ -56,14 +55,30 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-29T07:21Z",
+   "checked": "2026-12-29T20:06Z",
    "ok": true,
-   "new": 0,
-   "seen": 9,
-   "lastOk": "2026-12-29T07:21Z"
+   "new": 1,
+   "seen": 10,
+   "lastOk": "2026-12-29T20:06Z"
   }
  ],
  "items": [
+  {
+   "t": "Health Ministry issues warning against weight loss drug retatrutide after 2 women hospitalized - The Times of Israel",
+   "l": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV1hGQW9SSE96U25wQW9yNGVsZnlpa1dFYzJDOTlUMEFWYmFfRUw5WHlkWGZQejEzUFltWUpfUjVKaHlsMUFjR3hNRDhhcTI0TTNKdk5RN1VMTUkzbHc3NEFQdmtXUGJpMlBTVGdYMjdPT0E3Wm1OTVpxbTJzYmN6TzI1S2hlVFV4TDUxOElCaXNXdW9CVU9TYTNubDRBcHRyVGs5TURGQkN2OEUwRlhud1kyYXU3aHdJVHV3RVRjVzNNWk4yTmxHemxCWVRiRGJiYmlMQ1JoWQ?oc=5",
+   "d": "2026-12-29",
+   "s": "gnews-a",
+   "x": "Health Ministry issues warning against weight loss drug retatrutide after 2 women hospitalized The Times of Israel",
+   "c": "Industry"
+  },
+  {
+   "t": "Longevity clinics draw cash-pay patients faster - New Hope Network",
+   "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM2hGUjY0MXQwMW1RT2RTdUQ0VHBLaWVaTmdDLUJQQ0JQUzlnQmJaNFB0alZ0WFIyY2xYRFFMdzFFQm9IUzAzdnpOWHM2V3RSd2p6OU5sX05DV0lHbVVNMXFMcXNLa3Q0SjZicFBoNUJQQzBJWVFsOGUwS1FkWVpHcUtzZ2JVNHduamJhNzQ4Q3E0cEkzOTNKMjZtcUFyMnNBQ2U4YUMtTmY0UC04X3JBd2VkbXBST2loR181QnQyYlRFQWw5SjRvTFNuVzNKVV90djZYd1Y0QzJxdw?oc=5",
+   "d": "2026-12-29",
+   "s": "gnews-gh",
+   "x": "Longevity clinics draw cash-pay patients faster New Hope Network",
+   "c": "Industry"
+  },
   {
    "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
@@ -73,11 +88,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Health Canada warns against unauthorized peptides after bacteria found in samples - ETPharma",
+   "t": "Health Canada warns against unauthorized peptides after bacteria found in samples - pharma.economictimes.indiatimes.com",
    "l": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxON1hKUDIwWkJkOWN3T0xjMUJxVW1KX1NDYTloRmpFZ21tbnV4QXB5ZHNIN3RCVkJMNGNmWnUxWTdxZkE3RUUyUHFJVmpSeUxwcjhPdUlTSG5hc21iajI5WnM3X2Z4WlFpbzBaTUN0V2M3WXhEQVZIb045UVd3NjZKTjF0NDZiTHVNQlhUQ1hqWVVQdl9CdDZ0OHBaRlFKMlA0QnVIczBtcGh0TG4xTGlPSWRVaTZBb2MtYmVXYXRieDFNTmh6MDlhZTBGUjZwZjFEN2JNNnRkMVlDWXhHQXdyV2FOd3dlOVRUdlp3U9IB8gFBVV95cUxQVkpIODVTZjJ1WDV5X2FKd0ZMODlRSy14Q1dPNmpNcU91RU1CTVA0OVh4NmJkTktlMTdXY1IwTU1DcUROend5Ty1wWVBZdXRBSXhFdk1Bb3dyU2taZ0xfbFRtUmxUemFKNFRfdVVHckZwNE1FRjR4Ynk2Wl9IZUVtUUZKUDRxMFc1V2xER21ublBJUHNxWExmNk9CZ2JnaElIZnp2Q1MxRV8xaHBLWTRYLWR2R0FPTU9xU3RGdGlnZFZGRUo4cHluTDE3Wkk4VUo5VzJUbWZhLXgxV19zM0ZGYTNlRUVOZUVtaGhBMHBYNXktUQ?oc=5",
    "d": "2026-12-28",
    "s": "gnews-a",
-   "x": "Health Canada warns against unauthorized peptides after bacteria found in samples ETPharma",
+   "x": "Health Canada warns against unauthorized peptides after bacteria found in samples pharma.economictimes.indiatimes.com",
    "c": "Industry"
   },
   {
@@ -486,14 +501,6 @@ window.FEED_ART={
    "d": "2026-12-21",
    "s": "gnews-a",
    "x": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? Ro",
-   "c": "Industry"
-  },
-  {
-   "t": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market - Medscape",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHpjdnNraHZKdnNha3VhOTNQY2ZTTk9vd0FlVkJrdzV4bDhFV0lEUnZBMVVsckhuTXJGSHYzWFA5N3I2Ym9wTE56Zmlmd1Y3dWlHam83Q1ZBRzYyWVJFQmNXcFVXX1VuUjBFandfZ0hTdGNBSUkwbGcybjlidUhSRmgxdWxjUzZOcTJTeXNEcU1CcHY2TDRuOUEwZXBGdFRuTnc?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "Who Gets to Access Retatrutide? The Ethics of an Emerging Market Medscape",
    "c": "Industry"
   },
   {
@@ -1062,14 +1069,6 @@ window.FEED_ART={
    "d": "2026-12-01",
    "s": "gnews-gh",
    "x": "Oral Peptide Approvals and Specialty Drug Demand Drive 6.9% openPR.com",
-   "c": "Industry"
-  },
-  {
-   "t": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and…",
-   "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEN2X1RNbzI1RE10QzVhb1VUaU80VUlDdFhvZjFWOXpqeW1GVVcxb05HdUtiM2ZIaVZDNGZJTDBBR2c2UUFTNS1pLUN2cWNLcl9BaGNXQ05CcUtPYTNrV0dOdE9mc2dZLW1wV05UNVQ5TUN1dklQTGNITHFqZEp3Zkl4OU5tdld2ak1lRUlIaVJOQ3RSUldCOW5SZVl1d0NHcnltNkwtY1loLWhMVFJ3?oc=5",
-   "d": "2026-11-30",
-   "s": "gnews-gh",
-   "x": "₹60,000 for an IV drip. Thousands more for skin-brightening infusions, peptide injections, oxygen chambers and cryotherapy. But how much of it is backed by science? We investigate the anti-ageing and longevity craze sweeping the wellness industry. Dhea E LinkedIn",
    "c": "Industry"
   },
   {
