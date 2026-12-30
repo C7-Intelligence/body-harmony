@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-29T20:06Z",
+ "generated": "2026-12-30T06:45Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-29T20:06Z"
+   "new": 3,
+   "seen": 4,
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
-   "new": 165,
+   "new": 162,
    "seen": 192,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 2,
    "seen": 12,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   },
   {
    "id": "gnews-anab",
@@ -188,14 +188,46 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-29T20:06Z",
+   "checked": "2026-12-30T06:45Z",
    "ok": true,
    "new": 0,
    "seen": 13,
-   "lastOk": "2026-12-29T20:06Z"
+   "lastOk": "2026-12-30T06:45Z"
   }
  ],
  "items": [
+  {
+   "t": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
+   "l": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
+   "d": "2026-12-30",
+   "s": "fda-drugs",
+   "x": "On July 23-24, 2026, the Committee will discuss bulk drug substances being considered for inclusion on the 503A Bulks List.",
+   "c": "Regulation"
+  },
+  {
+   "t": "Registered Outsourcing Facilities",
+   "l": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
+   "d": "2026-12-29",
+   "s": "fda-drugs",
+   "x": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified…",
+   "c": "Regulation"
+  },
+  {
+   "t": "FDA approves weekly therapy for adult growth hormone deficiency",
+   "l": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weekly-therapy-adult-growth-hormone-deficiency",
+   "d": "2026-12-29",
+   "s": "fda-drugs",
+   "x": "FDA approved Sogroya (somapacitan) on August 28 for adults with growth hormone deficiency. Sogroya is the first human growth hormone (hGH) therapy that adult patients only take once a week; other FDA-approved hGH formulations for adults with growth hormone deficiency must be…",
+   "c": "Regulation"
+  },
+  {
+   "t": "FDA approves weight management drug for patients aged 12 and older",
+   "l": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weight-management-drug-patients-aged-12-and-older",
+   "d": "2026-12-29",
+   "s": "fda-drugs",
+   "x": "The U.S. Food and Drug Administration has approved Saxenda (liraglutide) for chronic weight management among patients aged 12 and older who are obese.",
+   "c": "Regulation"
+  },
   {
    "t": "Pharmacy Compounding Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-Bulk Drug Substances Nominated for Inclusion on the Section 503A Bulk Drug…",
    "l": "https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-public-docket-request",
@@ -211,6 +243,14 @@ window.FEED={
    "s": "fr-dea",
    "x": "The Drug Enforcement Administration (DEA) is correcting a Final rule that appeared in the Federal Register on December 2, 2026. The DEA published a Final rule titled \"Special Registrations for Telemedicine and Limited State Telemedicine Registrations.\" The Final rule amends the…",
    "c": "Regulation"
+  },
+  {
+   "t": "Embody Announces New Pricing and Terms for GLP-1 Program Amid Regulatory Changes - WBOC TV",
+   "l": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbUhMekVhZHZGSHZTeWVpaGFyT3BrbWRrbHV6TkRtVkZPSURZTnVxNEFhUnFPNFN3dGNERW9LYTV6bVZ6b1lyYVhKdTVKUDBzWFBiN1hqTVJmcEQ1TGdJNXVERjlDQmlFTkVnR0lhdk9iQ3R1NGVWMFMweFNPVEE3bVAtRW9rWmNwWV9FNVZuNFU4MGlzUXFBNmdYMEFiTXdpMnF3N2RzQXIzTnpvckg3Qnh0QnZrQVhCTk1RRks5Y05JWVpRcHRwWER1c1JLRjJwZFFhTjFleno2UHdxa1hJWTA1dzBSczBaZ3pqeGMzQm12RVhSbVU3YXVUaGdqNkRxV3d1UVRMLUt0V2xFMnRv?oc=5",
+   "d": "2026-12-28",
+   "s": "gnews",
+   "x": "Embody Announces New Pricing and Terms for GLP-1 Program Amid Regulatory Changes WBOC TV",
+   "c": "Industry"
   },
   {
    "t": "Peptides are booming while regulators scramble to keep consumers safe - WPTA | 21Alive | Fort Wayne, IN",
@@ -379,14 +419,6 @@ window.FEED={
    "s": "gnews",
    "x": "US finalizes policy easing curbs on compounding of unapproved peptides Reuters",
    "c": "Industry"
-  },
-  {
-   "t": "Registered Outsourcing Facilities",
-   "l": "http://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities",
-   "d": "2026-12-22",
-   "s": "fda-drugs",
-   "x": "Discover FDA's comprehensive list of registered outsourcing facilities engaged in human drug compounding. Get the latest updates, compliance guidelines, and resources to ensure safe, high-quality compounded medications. Explore regulations and stay informed with verified…",
-   "c": "Regulation"
   },
   {
    "t": "DataMEDS AI Announces Corexa Health to Focus on 3PL Services Following FDA's Final Interim Access Policy for Compounding Using Certain Peptides - Newswire",
@@ -1085,30 +1117,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "ReadyRx - 736511 - 11/24/2026",
-   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/readyrx-736511-11242026",
-   "d": "2026-12-08",
-   "s": "fda-drugs",
-   "x": "False & Misleading Claims/Misbranded (Telehealth)",
-   "c": "Regulation"
-  },
-  {
-   "t": "Pomegranate Health - 736509 - 11/24/2026",
-   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pomegranate-health-736509-11242026",
-   "d": "2026-12-08",
-   "s": "fda-drugs",
-   "x": "False & Misleading Claims/Misbranded (Telehealth)",
-   "c": "Regulation"
-  },
-  {
-   "t": "PlexusDx - 736507 - 11/24/2026",
-   "l": "http://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/plexusdx-736507-11242026",
-   "d": "2026-12-08",
-   "s": "fda-drugs",
-   "x": "False & Misleading Claims/Misbranded (Telehealth)",
-   "c": "Regulation"
-  },
-  {
    "t": "Brazilian Jiu-Jitsu Athlete Pedro Pimenta Accepts Additional Sanction for Violating Period of Ineligibility",
    "l": "https://www.usada.org/sanction/pedro-pimenta-accepts-sanction-violation/",
    "d": "2026-12-08",
@@ -1155,14 +1163,6 @@ window.FEED={
    "s": "gnews-state",
    "x": "Peptide Marketing Claims: 6 Rules Brands Must Follow Everything-PR",
    "c": "Regulation"
-  },
-  {
-   "t": "Compounding Oversight Bill advances amid FDA warnings on unapproved retatrutide - Generics and Biosimilars Initiative",
-   "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQODZGYkZFemhwc3JUWWx1UHp4eHBsY1NMaEpCWkx0QnVlT2tWY3NHTmwyaXVFeWc4VWZYUGhYUVpSTEhGQ2lKSGdNVm5QRHRDSVkxVjJNZGc1RlZsS251ZEZwYmFGX2stV1JmdGRMWE5PcnNjLWFPLVBhdUtqdWdEYmN5dVZTQVkyZnZ6QTlQcDZFU01BODNENFktUmtKblZKRHpfVDlwb3RZdWxCYkU2b0tDaVM?oc=5",
-   "d": "2026-12-06",
-   "s": "gnews",
-   "x": "Compounding Oversight Bill advances amid FDA warnings on unapproved retatrutide Generics and Biosimilars Initiative",
-   "c": "Industry"
   },
   {
    "t": "Benin 4.83 million FCFA in counterfeit bills seized in Péhunco, a merchant wanted - beninwebtv.com",
