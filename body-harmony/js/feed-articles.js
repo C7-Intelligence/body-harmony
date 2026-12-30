@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-30T06:45Z",
+ "generated": "2026-12-30T19:41Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,7 +7,7 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests",
    "new": 0,
@@ -20,11 +20,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 20,
    "seen": 45,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "stat",
@@ -32,11 +32,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "bpd",
@@ -44,11 +44,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "gnews-gh",
@@ -56,10 +56,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-30T06:45Z",
-   "ok": true,
+   "checked": "2026-12-30T19:41Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "new": 0,
-   "seen": 10,
+   "seen": 0,
    "lastOk": "2026-12-30T06:45Z"
   }
  ],

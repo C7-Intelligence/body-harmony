@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-30T06:45Z",
+ "generated": "2026-12-30T19:41Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
-   "new": 3,
+   "new": 0,
    "seen": 4,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 162,
    "seen": 192,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-30T06:45Z"
+   "lastOk": "2026-12-30T19:41Z"
   },
   {
    "id": "gnews-state",
@@ -176,10 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-30T06:45Z",
-   "ok": true,
-   "new": 2,
-   "seen": 12,
+   "checked": "2026-12-30T19:41Z",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "new": 0,
+   "seen": 0,
    "lastOk": "2026-12-30T06:45Z"
   },
   {
@@ -188,11 +189,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-30T06:45Z",
+   "checked": "2026-12-30T19:41Z",
    "ok": true,
    "new": 0,
-   "seen": 13,
-   "lastOk": "2026-12-30T06:45Z"
+   "seen": 11,
+   "lastOk": "2026-12-30T19:41Z"
   }
  ],
  "items": [
@@ -464,9 +465,9 @@ window.FEED={
    "t": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition - Legal 500",
    "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRXJoSDM3dkFKR3JubXI1Z0d3bFk4eDZKWXRWUzhKZVBuTzFPekpPMjVpUGI4MVJtM0lNZUNsSGJBaFJDUjZzLVBPWUQ2YzhPdVRXQUt5eEt1Wl9DN1NIQkx5RG5oakQzYmpTVVlGTTBLbWFZYTVjUUwtbzRjZnpad0xRMkd1LWc2Q0Y5eHY2ZWNLaVk5Qy1PRlg0MzJta3ZNa0UzZG9yZjd1S3F1RW1ockZGYnZLQmZuTEpxdGVMZHduRWliNnZVWlhJODdQZ2hhTFpwLUpQcEZ6eVhndzROSXc2X3BTSEJY?oc=5",
    "d": "2026-12-21",
-   "s": "gnews-state",
+   "s": "gnews",
    "x": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition Legal 500",
-   "c": "Regulation"
+   "c": "Industry"
   },
   {
    "t": "Compounding Quality Center of Excellence | Instructor-Led Trainings",
@@ -1008,9 +1009,9 @@ window.FEED={
    "t": "HHS Moves to Ease Compounding Restrictions on Six Unapproved Peptides - Telehealth.org",
    "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdnJVWWhrSGFOWF85SUVfdWN1dU1qOVhBakZLWjFvbDJXV2lZWl8xWU9yYkplclBOMmVuMHhPZlc5WGVuZGwzZGlBaFZqY3lPendwam9JQ3JFci14Y0FNNjZMajZsaVNYSGNIanIzWWpQajlLWEhaN3NkSEpWeUs0TW1TbjFvNmVENU54NjdtVHhPMDh5NzV5U21Jd1JRYnM?oc=5",
    "d": "2026-12-09",
-   "s": "gnews-state",
+   "s": "gnews",
    "x": "HHS Moves to Ease Compounding Restrictions on Six Unapproved Peptides Telehealth.org",
-   "c": "Regulation"
+   "c": "Industry"
   },
   {
    "t": "Wellness Peptides: What to know about the growing trend - ABC News - Breaking News, Latest News and Videos",
@@ -1248,9 +1249,9 @@ window.FEED={
    "t": "Congress Introduces SAFE Drugs Act of 2025, Expanding FDA Oversight of Compounded GLP-1 Drugs and Telehealth Providers - Dykema",
    "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR2FpZTR2Z2FsdWM0UC1oWFNTZDJGMDBpbzF4MXhBbUxGdVIzVXhEZURyUU9lVXY4N1hOTjlhRGNLQ0lmVUhjaTdLQlVMR3FndzZQd0R4cUVLWXM2ME92SmFHNnZ6RzhSY3otOWpvV0dLMW5KSDVtVDVBVWJmeVNRbGVKdS1zbDBHT0RLcmV4UE5wb3NoLUNPcVZIakNlc3paZHZkbUFWcFdVM0pjSElqeTVFMnVqZ0QtUFRwNTE4NGtrUzgxa2lEYXVJNkV4cFBfR2d1b09FU3dmSk83ZlEzbTg1dko1QUwtbHlmRzQ0cjU?oc=5",
    "d": "2026-12-02",
-   "s": "gnews-state",
+   "s": "gnews",
    "x": "Congress Introduces SAFE Drugs Act of 2025, Expanding FDA Oversight of Compounded GLP-1 Drugs and Telehealth Providers Dykema",
-   "c": "Regulation"
+   "c": "Industry"
   },
   {
    "t": "Opinion | Our Patients May Already Be Using Peptides. Counseling Matters. - MedPage Today",
@@ -1403,30 +1404,6 @@ window.FEED={
    "s": "fr-hhs",
    "x": "The Food and Drug Administration (FDA or we) is proposing to issue a regulation finding that N-acetyl-L-cysteine (NAC) is not excluded from the dietary supplement definition in the Federal Food, Drug, and Cosmetic Act (FD&C Act). This action, if finalized, would allow products…",
    "c": "Regulation"
-  },
-  {
-   "t": "Are Peptides Legal Now? What the New HHS Policy Really Means - Hone Health",
-   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82WUUxQi1rc1k1VlhGOWJKRTFIOXpPbGhLVDJUcW5SVVBVMVk5WDRubWxTazBCOFZLWFpNQWd5ZDJfMjNselF3UzN6dGRrQjMyU3VxS3NteDlTc1U?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are Peptides Legal Now? What the New HHS Policy Really Means Hone Health",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - Shelbyville Times-Gazette",
-   "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWlB3cUtyY3dfZ2J5NUxpMF93M2NZQUd4SmFUeWdHWjVzT3N4b0tGRzFKX055T3ZLQmlxZDRmTVJtVmdBUlF3ekNzcWEtSmJFaXZoVTZYaW9rckZValh3Yzc5bUIwVHlHTlpkWjJEUXUtUXFXalh5N1VUYmMzY3k1ZkJKM1dUMjdQS19ScHd5WDlUWkNSaElpcVNmLUI1OGdaR3AzYk5TeGdiTm1iWkFF?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means Shelbyville Times-Gazette",
-   "c": "Industry"
-  },
-  {
-   "t": "Are peptides legal now? What the new HHS policy really means - KMZU.com",
-   "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdU5SSjNCOS03Z3hWM19nbFN3a0dvX2FNSkNVMGxraWNXVzI1QlhfR0Jmakt3Y19OYUtqZnF6NHc0TWFSRHcwOUZJZFVyYWcyNHdUbzNodThPNTNZS1hWVno5NFY1eVFMUm9lZnV4bFBYRkYwODMxZThMZ2Rqcjh0aXZqOGE1N213QTBIc2RXZUhqSmRSbEtxbjdBb2Fjek96WFpVczBiQWliNTJ4bW9KTjAxWHB5c0RaR2I1aU5FNHd3d2ZkRk9FbzUtdWhycWc0c1VXTWdCWnpNTXBtZHlIQy1n?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are peptides legal now? What the new HHS policy really means KMZU.com",
-   "c": "Industry"
   },
   {
    "t": "Schedules of Controlled Substances: Placement of Oveporexton in Schedule IV",
