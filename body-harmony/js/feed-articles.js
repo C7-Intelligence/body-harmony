@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-30T19:41Z",
+ "generated": "2026-12-31T06:44Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,12 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-30T19:41Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-29T20:06Z"
+   "checked": "2026-12-31T06:44Z",
+   "ok": true,
+   "new": 107,
+   "seen": 138,
+   "lastOk": "2026-12-31T06:44Z"
   },
   {
    "id": "epmc",
@@ -20,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-30T19:41Z",
+   "checked": "2026-12-31T06:44Z",
    "ok": true,
    "new": 20,
    "seen": 45,
-   "lastOk": "2026-12-30T19:41Z"
+   "lastOk": "2026-12-31T06:44Z"
   },
   {
    "id": "stat",
@@ -32,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-30T19:41Z",
+   "checked": "2026-12-31T06:44Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-30T19:41Z"
+   "lastOk": "2026-12-31T06:44Z"
   },
   {
    "id": "bpd",
@@ -44,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-30T19:41Z",
+   "checked": "2026-12-31T06:44Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-30T19:41Z"
+   "lastOk": "2026-12-31T06:44Z"
   },
   {
    "id": "gnews-gh",
@@ -56,15 +55,30 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-30T19:41Z",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
+   "checked": "2026-12-31T06:44Z",
+   "ok": true,
    "new": 0,
-   "seen": 0,
-   "lastOk": "2026-12-30T06:45Z"
+   "seen": 6,
+   "lastOk": "2026-12-31T06:44Z"
   }
  ],
  "items": [
+  {
+   "t": "'I have the energy of a 21-year-old': The peptide wellness boom taking over your social media - NZ Herald",
+   "l": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYXozbUdYblpxS09lZTA1S3RpbjdneE9jSU1NMlVSU09oYTdBMFNxT2FkWUN2eFMwNE5TaXRFQzFCaG00Z1VOR255c1Y5NWVJaHFJRFpWR2UtTm13T1FSeU5XaExCaDNvQW1SdXNQblMyZHpQWFlnX0p0dHNLVlQtQng3VVJ0S28tVlZPTGZKQkF6Q1pxd21YWlRrZ1o3WklaUjhWNXRuQmx4aUlybW5neEFaQ1FYVnRQcDNqNDZEd2tWeXFBOFRTeEJHQW9jZXVlMHVjdVNhRFhpYVdmeHRLVF8xMkVFZw?oc=5",
+   "d": "2026-12-30",
+   "s": "gnews-a",
+   "x": "'I have the energy of a 21-year-old': The peptide wellness boom taking over your social media NZ Herald",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptide Development Labs Inc. (PEPT) Says HHS Policy Covers BPC-157 Acetate - TradingView",
+   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1ZUM0NjRmV3d243c0VqVVRmWDdjZTZuTVNmQ0xtczY0bmVjOUh0eHlLbTZqTi1rUkVXQjc0dTlZOTRMYlQ5NjNlajBoNEpuVjk5TmdmTzRLc3ZaMnJDa2V0NndUTm96R3lJb196R3ZZend3a0U1ZW1nb1dfRUVuUzFScE53Q2Y2UFlhb0xqUVduZ045QW01YkNlWjZvT1NpYzhlQVYxSVpIazRwOW5XWnZfNXFoMFJnNUlBTVZQNU9uX0UxcTA0Wlp2elp0d1E?oc=5",
+   "d": "2026-12-30",
+   "s": "gnews-a",
+   "x": "Peptide Development Labs Inc. (PEPT) Says HHS Policy Covers BPC-157 Acetate TradingView",
+   "c": "Industry"
+  },
   {
    "t": "Health Ministry issues warning against weight loss drug retatrutide after 2 women hospitalized - The Times of Israel",
    "l": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV1hGQW9SSE96U25wQW9yNGVsZnlpa1dFYzJDOTlUMEFWYmFfRUw5WHlkWGZQejEzUFltWUpfUjVKaHlsMUFjR3hNRDhhcTI0TTNKdk5RN1VMTUkzbHc3NEFQdmtXUGJpMlBTVGdYMjdPT0E3Wm1OTVpxbTJzYmN6TzI1S2hlVFV4TDUxOElCaXNXdW9CVU9TYTNubDRBcHRyVGs5TURGQkN2OEUwRlhud1kyYXU3aHdJVHV3RVRjVzNNWk4yTmxHemxCWVRiRGJiYmlMQ1JoWQ?oc=5",
@@ -79,6 +93,14 @@ window.FEED_ART={
    "d": "2026-12-29",
    "s": "gnews-gh",
    "x": "Longevity clinics draw cash-pay patients faster New Hope Network",
+   "c": "Industry"
+  },
+  {
+   "t": "Watch Dr. Stephanie Widmer outlines future of obesity drugs and warning on peptides - FOX Across America - FOX One",
+   "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONGNQQjk2S1NGTTNBWHB5SlJsOFhpUVJtRUMxYjg4SHpqdXdYblFJMEhwenF4d201RDBSRDBTY05EVjloZW9ZcEt6NkcyLXR0NEpJYVVLbXdrTlhYNk9MQjViQjB6bUxiblI1QklONUFRXzYtbFNFaFBIUVlqUXZUQ1dCdFZvZG5IYTZHR0lub3lUdW1yYzd6YWN5aFRzRlUyQmZoaXJ2ajRvRlRtYXUzWFI1MUxyMWYwZy1VUmlsSzVTUWdLODVN?oc=5",
+   "d": "2026-12-29",
+   "s": "gnews-a",
+   "x": "Watch Dr. Stephanie Widmer outlines future of obesity drugs and warning on peptides - FOX Across America FOX One",
    "c": "Industry"
   },
   {
@@ -290,14 +312,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Owner of London shop says his peptide products were seized by Health Canada - CBC",
-   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbC1EZzU2VVdRQ2gzR1h6czJJeng1YWJ2WjFEQXI0QTFpYUFjV3Y4Vk5FdjRnYUZEcExiaS1zSm5xZS14MGs1VV9rd3RReVBjR3NrU3BSdElYOGR2aEhZUElsdU13bi0yYTRPWGVtQVdTdWJfd3RELWdCTEVQZi1fbk9rcGR4SHE4d3hTTVVR?oc=5",
-   "d": "2026-12-23",
-   "s": "gnews-a",
-   "x": "Owner of London shop says his peptide products were seized by Health Canada CBC",
-   "c": "Industry"
-  },
-  {
    "t": "Public advisory - Health Canada warns about contaminated unauthorized injectable drugs seized from TGM Pure Peptides - PR Newswire Canada",
    "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcVhPelllTnBSS2FnY1BKS0ozVmRFZ0lIZTcwRm5qTERfakpTdXJlcnUzdF9TcVFxWHROWGRZUUhQUzFwMUltVjktcGdUbzFKMU1HUlpHWGFvTDV6RHY0ajFzV2lwUGUtU1FHbTByTGQ4eXU5cXYwNWE0Z3FPVWlLTjVnaFV1MTR5cGJsNi03enF3TGNJMXZaTFBpU0VfWE1qb0t5OUYtSWYwTmFxaU9uMW9zOTdsM3BNYVE0c2NQQ0xQY0pudnYwUVpzZUpwRy1Bekl5cTJkbUhucHFJZHF0LXh3TEcyVktPLWtLS3JSWGRwY0JrNUYwZ0FNWQ?oc=5",
    "d": "2026-12-23",
@@ -335,6 +349,14 @@ window.FEED_ART={
    "d": "2026-12-23",
    "s": "gnews-a",
    "x": "Health Canada warns against unauthorized peptides after bacteria found in samples 740 The FAN",
+   "c": "Industry"
+  },
+  {
+   "t": "Owner of London shop says his peptide products were seized by Health Canada - CBC",
+   "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbC1EZzU2VVdRQ2gzR1h6czJJeng1YWJ2WjFEQXI0QTFpYUFjV3Y4Vk5FdjRnYUZEcExiaS1zSm5xZS14MGs1VV9rd3RReVBjR3NrU3BSdElYOGR2aEhZUElsdU13bi0yYTRPWGVtQVdTdWJfd3RELWdCTEVQZi1fbk9rcGR4SHE4d3hTTVVR?oc=5",
+   "d": "2026-12-22",
+   "s": "gnews-a",
+   "x": "Owner of London shop says his peptide products were seized by Health Canada CBC",
    "c": "Industry"
   },
   {
@@ -490,35 +512,11 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "When Could Retatrutide Hit The Market? What We Know About FDA Approval - Blavity News",
-   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wdWFVOWZRai12ZG1tdEx1VzdhZzNNNDRjS1lkMzFYOUdYdEl6d3RpM0hUaVJXTHFRZ25iVkE0cWdCSE1aVnVvZ2NkSGRFZjVpb3l2akpCTmZiMHZoQWgtWUg3amdBM2JZZWlFdW0zOEt5Zw?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "When Could Retatrutide Hit The Market? What We Know About FDA Approval Blavity News",
-   "c": "Industry"
-  },
-  {
-   "t": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? - Ro",
-   "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZUW80WEF2MURYcWZnazdCakczd0d5X3pmZU1jVUdtdWx6dGFrV2RfSkZ6Y25LUTU3Y3VnajNpai1SeGJHN0J4WHpuQQ?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "8 Best Peptides for Weight Loss: Are They Approved & Do They Work? Ro",
-   "c": "Industry"
-  },
-  {
    "t": "Best Testosterone Replacement Therapy Near Punta Gorda: 6 Clinics for Healthy Aging - Resident Magazine",
    "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUjFYLW9uVmM5bHpHQTMzcGgxZHc0bWNNUjRWYWt0X1M4bUxVeUQ0WG1YOC1mdkd2Vko3TVlLU3ozNjNhY2tEUzBOZDdiSnhnUkhXUm1UckhnZG82SHZ5bFJCdEctYWp4cHBkSjFBWDlWY0Y1VGJYQk01cTc5bm42dHRXZzRBWnlqeFc5b3RWa20tREsyekx1LTF3Tl9nai1aODNaTzVGdTNQdmcwX1Bwc09ZdWw4YUwtNVF0WnhYa3habFAwMFhlQTA5Vkg0eUFQTm1aek9LR2JyQUZS?oc=5",
    "d": "2026-12-21",
    "s": "gnews-gh",
    "x": "Best Testosterone Replacement Therapy Near Punta Gorda: 6 Clinics for Healthy Aging Resident Magazine",
-   "c": "Industry"
-  },
-  {
-   "t": "Around $6m of unapproved peptides seized at border in three months - 1News",
-   "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJJMXFvbG8xTjB2aXVGSkV3eGN2T3A5RFhDQUw0Yml5eXZGR2F3VUh0UW1hTGpGZnF6YURnNTJMTEZOcVBBUkdZaFRvc3RkUy0xVTBFTm5vRkQzbExxbm8wU2thUktCczhraC0ySUJYeWMwVWdaYWIyaDFueXVHWmRVSWxOQ3pJZHFLRXBkckhuVzhUYjhVeGtvUnM3RlEtSEhV?oc=5",
-   "d": "2026-12-20",
-   "s": "gnews-a",
-   "x": "Around $6m of unapproved peptides seized at border in three months 1News",
    "c": "Industry"
   },
   {
