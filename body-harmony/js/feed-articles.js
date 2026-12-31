@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-31T06:44Z",
+ "generated": "2026-12-31T19:57Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-31T06:44Z",
+   "checked": "2026-12-31T19:57Z",
    "ok": true,
-   "new": 107,
-   "seen": 138,
-   "lastOk": "2026-12-31T06:44Z"
+   "new": 103,
+   "seen": 135,
+   "lastOk": "2026-12-31T19:57Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-31T06:44Z",
+   "checked": "2026-12-31T19:57Z",
    "ok": true,
-   "new": 20,
+   "new": 21,
    "seen": 45,
-   "lastOk": "2026-12-31T06:44Z"
+   "lastOk": "2026-12-31T19:57Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-31T06:44Z",
+   "checked": "2026-12-31T19:57Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-31T06:44Z"
+   "lastOk": "2026-12-31T19:57Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-31T06:44Z",
+   "checked": "2026-12-31T19:57Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-31T06:44Z"
+   "lastOk": "2026-12-31T19:57Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +55,22 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-31T06:44Z",
+   "checked": "2026-12-31T19:57Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-31T06:44Z"
+   "lastOk": "2026-12-31T19:57Z"
   }
  ],
  "items": [
+  {
+   "t": "RFK Jr.'s HHS Is Easing Peptide Restrictions. Many Users Are Still Stuck in the Gray Market. - Reason Magazine",
+   "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGxFMEpqb0pRY2p0a3VKZlFweXZvZ3cwT21FQW5SZWlKV19kSENFUUxFUFpTNmk3NkFNNm1mOHh2dWNMTmk3THhSbEY3SzNRUzMtMHJxLTNVb3MxMWVNenFMVEZSOFB1Mk5ZbEkyVmxNSXhrY0M3bnN2LW9ueEI3c3JSbExFWXNoMG1FT09fR2gybnhKZVdtY3YxQ01DTmh3a2NSZWpYNjZZLVlSYk45UnJiQ1JCclRPXzlwTA?oc=5",
+   "d": "2026-12-31",
+   "s": "gnews-a",
+   "x": "RFK Jr.'s HHS Is Easing Peptide Restrictions. Many Users Are Still Stuck in the Gray Market. Reason Magazine",
+   "c": "Industry"
+  },
   {
    "t": "'I have the energy of a 21-year-old': The peptide wellness boom taking over your social media - NZ Herald",
    "l": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYXozbUdYblpxS09lZTA1S3RpbjdneE9jSU1NMlVSU09oYTdBMFNxT2FkWUN2eFMwNE5TaXRFQzFCaG00Z1VOR255c1Y5NWVJaHFJRFpWR2UtTm13T1FSeU5XaExCaDNvQW1SdXNQblMyZHpQWFlnX0p0dHNLVlQtQng3VVJ0S28tVlZPTGZKQkF6Q1pxd21YWlRrZ1o3WklaUjhWNXRuQmx4aUlybW5neEFaQ1FYVnRQcDNqNDZEd2tWeXFBOFRTeEJHQW9jZXVlMHVjdVNhRFhpYVdmeHRLVF8xMkVFZw?oc=5",
@@ -104,6 +112,22 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
+   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
+   "d": "2026-12-29",
+   "s": "gnews-gh",
+   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
+   "c": "Industry"
+  },
+  {
+   "t": "Health Ministry warns against use of weight-loss drug retatrutide: '2 women hospitalized' - Ynetnews",
+   "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFWkxCczBwUGRfLU9BcmJEVXJBcHNyalRKbVI3ZUw1UmNIaWtaZk5sR250VmVjU25veGZkcHZwZmp6dFRGUUFPcktQb1FYeFNUUm1UUQ?oc=5",
+   "d": "2026-12-29",
+   "s": "gnews-a",
+   "x": "Health Ministry warns against use of weight-loss drug retatrutide: '2 women hospitalized' Ynetnews",
+   "c": "Industry"
+  },
+  {
    "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
    "d": "2026-12-28",
@@ -112,11 +136,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Health Canada warns against unauthorized peptides after bacteria found in samples - pharma.economictimes.indiatimes.com",
+   "t": "Health Canada warns against unauthorized peptides after bacteria found in samples - ETPharma",
    "l": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxON1hKUDIwWkJkOWN3T0xjMUJxVW1KX1NDYTloRmpFZ21tbnV4QXB5ZHNIN3RCVkJMNGNmWnUxWTdxZkE3RUUyUHFJVmpSeUxwcjhPdUlTSG5hc21iajI5WnM3X2Z4WlFpbzBaTUN0V2M3WXhEQVZIb045UVd3NjZKTjF0NDZiTHVNQlhUQ1hqWVVQdl9CdDZ0OHBaRlFKMlA0QnVIczBtcGh0TG4xTGlPSWRVaTZBb2MtYmVXYXRieDFNTmh6MDlhZTBGUjZwZjFEN2JNNnRkMVlDWXhHQXdyV2FOd3dlOVRUdlp3U9IB8gFBVV95cUxQVkpIODVTZjJ1WDV5X2FKd0ZMODlRSy14Q1dPNmpNcU91RU1CTVA0OVh4NmJkTktlMTdXY1IwTU1DcUROend5Ty1wWVBZdXRBSXhFdk1Bb3dyU2taZ0xfbFRtUmxUemFKNFRfdVVHckZwNE1FRjR4Ynk2Wl9IZUVtUUZKUDRxMFc1V2xER21ublBJUHNxWExmNk9CZ2JnaElIZnp2Q1MxRV8xaHBLWTRYLWR2R0FPTU9xU3RGdGlnZFZGRUo4cHluTDE3Wkk4VUo5VzJUbWZhLXgxV19zM0ZGYTNlRUVOZUVtaGhBMHBYNXktUQ?oc=5",
    "d": "2026-12-28",
    "s": "gnews-a",
-   "x": "Health Canada warns against unauthorized peptides after bacteria found in samples pharma.economictimes.indiatimes.com",
+   "x": "Health Canada warns against unauthorized peptides after bacteria found in samples ETPharma",
    "c": "Industry"
   },
   {
@@ -168,6 +192,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "2026: The year AI played God, peptides promised youth and the world lost the plot - Dailyhunt",
+   "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSnlJTlMxWVVRbWpJMVQ1YjlWWTJFVThuTTItSWE1Zml4OV9JV0RWbm5EUTIyUEVzWDI4bERnZGk2RzJ5XzBsSXFxdTVYYVlFeU9CSVBJbWpBZGNMeHpLb0FTbXVpdTdZdUdZMDFwT1BGdU1Eck95bXdydDE1X1B0VkhVYXRYN0EtYlFfLXdlNUFqSkFiT1oybVgxZThUTUR4cmo3T29jdjYtZm1xSVNLMGowTm9ES2JsdWwxT3p5NWE4VEpkbE44MDNodHFjZWtZZmNwX0VQemVDM1JtMFE2NWhsNHYwT1NGSGxOdVZtTUt1a2RBWHFJajViMkk?oc=5",
+   "d": "2026-12-27",
+   "s": "gnews-a",
+   "x": "2026: The year AI played God, peptides promised youth and the world lost the plot Dailyhunt",
+   "c": "Industry"
+  },
+  {
    "t": "New Year’s resolution rush for GLP-1 ‘fat jabs’ sparks black market warning – the telltale signs you’re being misled - www.the-sun.com",
    "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTlFuVVhyalZFZF9ISk53WEVYdlh0U0VWNWkyTXgtWE16QzdDZDdDUlVOTjVhVlFGWl9JQ2tsaDZHS1MtRXFDSVJGSWVOZE1mRFlZR3lhQWg2Nk93T3BQNGYwaUZoZkVPeWVtRV9wR0psNzZrUm5aaDAtbVB0RHk4MFFwUlkydU4wZmxJdHRuWTQ0M1U?oc=5",
    "d": "2026-12-26",
@@ -192,27 +224,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "2026: The year AI played God, peptides promised youth and the world lost the plot - Dailyhunt",
-   "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSnlJTlMxWVVRbWpJMVQ1YjlWWTJFVThuTTItSWE1Zml4OV9JV0RWbm5EUTIyUEVzWDI4bERnZGk2RzJ5XzBsSXFxdTVYYVlFeU9CSVBJbWpBZGNMeHpLb0FTbXVpdTdZdUdZMDFwT1BGdU1Eck95bXdydDE1X1B0VkhVYXRYN0EtYlFfLXdlNUFqSkFiT1oybVgxZThUTUR4cmo3T29jdjYtZm1xSVNLMGowTm9ES2JsdWwxT3p5NWE4VEpkbE44MDNodHFjZWtZZmNwX0VQemVDM1JtMFE2NWhsNHYwT1NGSGxOdVZtTUt1a2RBWHFJajViMkk?oc=5",
-   "d": "2026-12-26",
-   "s": "gnews-a",
-   "x": "2026: The year AI played God, peptides promised youth and the world lost the plot Dailyhunt",
-   "c": "Industry"
-  },
-  {
    "t": "Peptides are booming while regulators scramble to keep consumers safe - NewsBreak: Local News & Alerts",
    "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdnBOMkc3S2RWc0dQRWo3bEY2NTc5YmJUYXdGeExjRE50RUJ4dkZxajBSd1U2eEFoNk1OTXVXQXFGbnotRE9TRlhJa3pjNTE0U0NaaWp2bW5sU0t5Vy1HOFd3ZUJjWjFmZjhuejF3UVFQSUhoLXpyWWNFb3hoamVVN1BBZ0lWdWxzV2M4dlM5WGdMUDRpVmswRmtiVDktU1VKV2pkalFZOUNoWVFCWkZXa3JGZVVQTThPc0hUaVYwaUdUZW9aNjM5N0V4Nko5UQ?oc=5",
    "d": "2026-12-26",
    "s": "gnews-a",
    "x": "Peptides are booming while regulators scramble to keep consumers safe NewsBreak: Local News & Alerts",
-   "c": "Industry"
-  },
-  {
-   "t": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? - ABC News - Breaking News, Latest News and Videos",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0JqS2lhR293UDllbDRWTkpwNkdiSjN5MkpCeUtSME5oTUR5WmMzSnpmRmZTUG8wWVVxQlJidEd3ZU5fWUNBbmdYZ3lnbFJyOUUwZnNUUUNtUUhvZXphNGpMV2EwMElSSUEtNVVjRFNjQlpJYXV6bEswSGV6NWpoeTJTbkFYOFRNQ09FOHg4aHJXUm1qTzl30gGcAUFVX3lxTFA0dnZEd3pIbXJlZHVsRWlJVFVjMUk5U2N5NmFIQ1VvVzl3Qk45b0owZkJqUklqalF5cXJ5QUhoRlYwNzQ2bFkxVEc4dTR1VDNGY3YzbXJ6YV9YTmRLZDI5QWNkVld2aUx1QXNFTXBvQTdEMXpYVGJSY1daLW1VQ3JiSGdodkRCUHBBY0s2N2lHUXlJT1RaUE9oblp1Ug?oc=5",
-   "d": "2026-12-25",
-   "s": "gnews-gh",
-   "x": "FDA advisers narrowly vote to add 6 peptides to a drug compounding list. What's next? ABC News - Breaking News, Latest News and Videos",
    "c": "Industry"
   },
   {
@@ -488,22 +504,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Labor mulls regulated marketplace for peptides - Capital Brief",
-   "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZDAwa1k2d0o2QTVqLTVHUVJaSGdsY0dybnQ0UUJjemxGUzR6MXpwT09FbWozSjUwNWNUcm9uT1dDbGw1ZTN6c2w1MEJzdUkySlo4a1FNUl9PX3B5bUhDTUR2MzJDQTVDajgwazBpWVZRRWRkRXhCQlhIODJQeUhkbnFqalpDMWZHSlpUYkNOUlp4ejRyN29lMmFPWlUzWmxRSXo4UDhtbjR3MkpFdjl2YUxTRm9oN3RMZnZYZVZn?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "Labor mulls regulated marketplace for peptides Capital Brief",
-   "c": "Industry"
-  },
-  {
-   "t": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition - Legal 500",
-   "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRXJoSDM3dkFKR3JubXI1Z0d3bFk4eDZKWXRWUzhKZVBuTzFPekpPMjVpUGI4MVJtM0lNZUNsSGJBaFJDUjZzLVBPWUQ2YzhPdVRXQUt5eEt1Wl9DN1NIQkx5RG5oakQzYmpTVVlGTTBLbWFZYTVjUUwtbzRjZnpad0xRMkd1LWc2Q0Y5eHY2ZWNLaVk5Qy1PRlg0MzJta3ZNa0UzZG9yZjd1S3F1RW1ockZGYnZLQmZuTEpxdGVMZHduRWliNnZVWlhJODdQZ2hhTFpwLUpQcEZ6eVhndzROSXc2X3BTSEJY?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition Legal 500",
-   "c": "Industry"
-  },
-  {
    "t": "Metabolic dysfunction-associated steatotic liver disease: epidemiology, risk factors, pathophysiology, clinical features, diagnosis and management.",
    "l": "https://doi.org/10.1038/s41392-026-03130-4",
    "d": "2026-12-21",
@@ -589,6 +589,14 @@ window.FEED_ART={
    "d": "2026-12-17",
    "s": "epmc",
    "x": "Anal Sci Adv · Alhalabi H, Peters I, Naumann N, Thomas A, Thevis M.",
+   "c": "Research"
+  },
+  {
+   "t": "Reduced Electron Transport Chain Supercomplexes in Pulmonary Hypertension-Induced Right Ventricular Dysfunction.",
+   "l": "https://doi.org/10.1016/j.jacbts.2026.101792",
+   "d": "2026-12-17",
+   "s": "epmc",
+   "x": "JACC Basic Transl Sci · Ma W, Zhang P, Vang A, Owusu-Sarfo J, Zimmer A, Silvia SM, Nicely P, Wang E, Mancini TJ, Bazinet LF, Cavarsan CF, Belevych AE, Campbell KS, Terentyev D, Choudhary G, Clements RT.",
    "c": "Research"
   },
   {
@@ -1037,14 +1045,6 @@ window.FEED_ART={
    "d": "2026-12-02",
    "s": "epmc",
    "x": "Neuron · Wang R, Barone C, Cooke S, Hu D, Wang E, Wang Q, Xu R, Sun X, Ferreira R, Li Q, Miranda H, Surewicz W, Barmada S, Pieper A, Qi X.",
-   "c": "Research"
-  },
-  {
-   "t": "TDP43 dysfunction and mitochondrial ATAD3A loss form a neurodegenerative feedback loop in amyotrophic lateral sclerosis.",
-   "l": "https://doi.org/10.1016/j.neuron.2026.11.002",
-   "d": "2026-12-02",
-   "s": "epmc",
-   "x": "Neuron · Wang R, Barone C, Cooke S, Hu D, Wang EJ, Wang Q, Xu R, Sun X, Ferreira RS, Li Q, Miranda HC, Surewicz WK, Barmada SJ, Pieper AA, Qi X.",
    "c": "Research"
   },
   {
