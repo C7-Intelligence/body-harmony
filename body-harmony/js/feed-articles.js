@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2027-01-01T07:10Z",
+ "generated": "2027-01-01T19:59Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2027-01-01T07:10Z",
+   "checked": "2027-01-01T19:59Z",
    "ok": true,
-   "new": 123,
-   "seen": 154,
-   "lastOk": "2027-01-01T07:10Z"
+   "new": 120,
+   "seen": 152,
+   "lastOk": "2027-01-01T19:59Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2027-01-01T07:10Z",
+   "checked": "2027-01-01T19:59Z",
    "ok": true,
-   "new": 20,
+   "new": 21,
    "seen": 45,
-   "lastOk": "2027-01-01T07:10Z"
+   "lastOk": "2027-01-01T19:59Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2027-01-01T07:10Z",
+   "checked": "2027-01-01T19:59Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2027-01-01T07:10Z"
+   "lastOk": "2027-01-01T19:59Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2027-01-01T07:10Z",
+   "checked": "2027-01-01T19:59Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2027-01-01T07:10Z"
+   "lastOk": "2027-01-01T19:59Z"
   },
   {
    "id": "gnews-gh",
@@ -55,14 +55,30 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2027-01-01T07:10Z",
+   "checked": "2027-01-01T19:59Z",
    "ok": true,
    "new": 0,
-   "seen": 6,
-   "lastOk": "2027-01-01T07:10Z"
+   "seen": 5,
+   "lastOk": "2027-01-01T19:59Z"
   }
  ],
  "items": [
+  {
+   "t": "Key facts: Lilly raises 2026 outlook; retatrutide tops Zepbound in trial; launches Foundayo - TradingView",
+   "l": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQa21OaHR4Skg4Y0VwSTdxWl82SjIzRU5KekNRMHZ4UWw1RTd0SjhSa2ZHRS1pWFh2Qm1rRlVpbDFZRGtIZGhtQ3JoU2VWN01xT3BOeGp2UVhQODV2ZUQ5X19hMFNuYmZJWTVNYk9maFFmRmJXcXpHcS1ZbWdFYmVpRGE5a2wxTEdoU1g0RGk2VncxdzZ0UXdtVTVaekt5UnFkN2U3ZVA0LTdZNG5yZGRFQzVWdU13ZnhLb2xLUDNsc01CZF9BWHlOcTVEMHY3Y2JWSHlacHZoa1NjN3JPMGRWVHdfdlc?oc=5",
+   "d": "2027-01-01",
+   "s": "gnews-a",
+   "x": "Key facts: Lilly raises 2026 outlook; retatrutide tops Zepbound in trial; launches Foundayo TradingView",
+   "c": "Industry"
+  },
+  {
+   "t": "HIMS Stock Snaps 3-Day Slump On Peptide Hopes: Trump Administration Reviews Plan That Could Unlock $2.2B Market - Stocktwits",
+   "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEE1bnVZRm1iZTJoOHR4bEZGbGJkemZZWUdaQnNpQV9MUDJ3YWc5TDdGSnQ3aWxzbG9FVV9FdTRGOENRN3UtMkdxNThMVEk1ajlLYnFQY21SUlNBa0xtOGk1MHFLcGd1SHFQTGdIOXdyZFBKQlFYU3dBdVNqX0QwbGQ4T0hrLXZ3QnR0TDg0SEF3dWdJbkFGY2s2dzhNVUNFSm1JX0hoeHprVTBiTndKMWN0bGdCaWZSSzJnaDZSYkxnZEU2M0hCdFRzdEJQM0VsMmc?oc=5",
+   "d": "2027-01-01",
+   "s": "gnews-a",
+   "x": "HIMS Stock Snaps 3-Day Slump On Peptide Hopes: Trump Administration Reviews Plan That Could Unlock $2.2B Market Stocktwits",
+   "c": "Industry"
+  },
   {
    "t": "RFK Jr.'s HHS Is Easing Peptide Restrictions. Many Users Are Still Stuck in the Gray Market. - Reason Magazine",
    "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGxFMEpqb0pRY2p0a3VKZlFweXZvZ3cwT21FQW5SZWlKV19kSENFUUxFUFpTNmk3NkFNNm1mOHh2dWNMTmk3THhSbEY3SzNRUzMtMHJxLTNVb3MxMWVNenFMVEZSOFB1Mk5ZbEkyVmxNSXhrY0M3bnN2LW9ueEI3c3JSbExFWXNoMG1FT09fR2gybnhKZVdtY3YxQ01DTmh3a2NSZWpYNjZZLVlSYk45UnJiQ1JCclRPXzlwTA?oc=5",
@@ -86,6 +102,14 @@ window.FEED_ART={
    "s": "gnews-a",
    "x": "Can I Still Order From Arcane Peptides? Returning Buyer's Guide The Hype Magazine",
    "c": "Industry"
+  },
+  {
+   "t": "SIRT5 Deficiency Promotes Fibroblast NID1 Secretion to Induce EMT and Aggravate Pulmonary Fibrosis in Rats.",
+   "l": "https://doi.org/10.1002/advs.202502059",
+   "d": "2026-12-31",
+   "s": "epmc",
+   "x": "Adv Sci (Weinh) · Zhang L, Wang J, Qu Y, Liu Y, Jiang M, Xiong A, Ran Q, Li X, He X, Xu X, Wang Y, Zhang D, Ma N, Law BYK, Li S, Li G, Wong VKW.",
+   "c": "Research"
   },
   {
    "t": "'I have the energy of a 21-year-old': The peptide wellness boom taking over your social media - NZ Herald",
@@ -453,22 +477,6 @@ window.FEED_ART={
    "d": "2026-12-22",
    "s": "stat",
    "x": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
-   "c": "Industry"
-  },
-  {
-   "t": "What are peptides? - American Medical Association | AMA",
-   "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeUNDTF9qaG1kVTg0aWFmODBScXBPSGxpekJNc2I3UWx3OUFZYTBTTzltYzdfZEpjZWppblJFWmVocDJvaUVYMElCa244cTJkRGVvZ2E2cXkxZEpkM2dQV2NtR0ViZFhyRGQ0bFA0OFN4OHF0OHpmb2NUenlWRno1ZjlqX0plbnM?oc=5",
-   "d": "2026-12-22",
-   "s": "gnews-a",
-   "x": "What are peptides? American Medical Association | AMA",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptides are booming while regulators scramble to keep consumers safe - The Lund Report",
-   "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFJfVWRLZmN6aUEyS3djMlBzX0ZZRUkzQUZ4LU9teW5LTmRlUEdNa2I4M1pvNGtpNmNVeUFoR2NzZHl4ZWVQSlh3aUhxZTNoYlRRdDcxYzZHcVQ0YjJpVlJzYTQ1OHJycFJzN1NXcXhyOTJ2Z3JfWlB0aW5jZG5DNlNKTUJ0d3RyOHd6Q25WdmZJRUVyUVVFM2NoVmFRYTVtMDN3dkhuNA?oc=5",
-   "d": "2026-12-22",
-   "s": "gnews-a",
-   "x": "Peptides are booming while regulators scramble to keep consumers safe The Lund Report",
    "c": "Industry"
   },
   {
@@ -1037,14 +1045,6 @@ window.FEED_ART={
    "d": "2026-12-02",
    "s": "epmc",
    "x": "Res Sq",
-   "c": "Research"
-  },
-  {
-   "t": "TDP43 dysfunction and mitochondrial ATAD3A loss form a neurodegenerative feedback loop in amyotrophic lateral sclerosis",
-   "l": "https://europepmc.org/article/PMC/PMC13861392",
-   "d": "2026-12-02",
-   "s": "epmc",
-   "x": "Neuron · Wang R, Barone C, Cooke S, Hu D, Wang E, Wang Q, Xu R, Sun X, Ferreira R, Li Q, Miranda H, Surewicz W, Barmada S, Pieper A, Qi X.",
    "c": "Research"
   },
   {
