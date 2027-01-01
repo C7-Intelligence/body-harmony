@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2026-12-31T19:57Z",
+ "generated": "2027-01-01T07:10Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
-   "new": 103,
-   "seen": 135,
-   "lastOk": "2026-12-31T19:57Z"
+   "new": 123,
+   "seen": 154,
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
-   "new": 21,
+   "new": 20,
    "seen": 45,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 6,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   }
  ],
  "items": [
@@ -69,6 +69,22 @@ window.FEED_ART={
    "d": "2026-12-31",
    "s": "gnews-a",
    "x": "RFK Jr.'s HHS Is Easing Peptide Restrictions. Many Users Are Still Stuck in the Gray Market. Reason Magazine",
+   "c": "Industry"
+  },
+  {
+   "t": "‘2026’s snake oil’: Illicit peptides drive surge in needle demand - PharmacyToday.co.nz",
+   "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDE5VmRCXzlRaktIWUtsSWhETHBGX216dzVFTlZ5QTlTX3ZIOXd6M2JQMEtwbHY4cFctZ2NQODhiamh6RzR2UEEyVllyQVplcWdMc2pRVlVITFdSblAtTFFmcG9tSFFZRl91X0V5b2MtT0lCSllHRjVZYm9RQW8wTVdIeHRBbUo5VWZpVWNkblFfOUdSeVFRb2VVRTRTM21yOTZPWmhpVGg?oc=5",
+   "d": "2026-12-31",
+   "s": "gnews-a",
+   "x": "‘2026’s snake oil’: Illicit peptides drive surge in needle demand PharmacyToday.co.nz",
+   "c": "Industry"
+  },
+  {
+   "t": "Can I Still Order From Arcane Peptides? Returning Buyer's Guide - The Hype Magazine",
+   "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYm9pNjFuUnlZd3BhaDNtSTJxS3cyaklaTzdFcy0yZjl3NTBtUGx6X3pSRXpFbjJXN3pENEFxQXlPcXVueUxvNTZpWldqYURDLTFLY2tLNTk0eHYyNkFPS2Z3SGdLcFFwU3RpZjV3QXUtMk45eG40dnJKMGdXT00yUU9qNlBZNGdieHc?oc=5",
+   "d": "2026-12-31",
+   "s": "gnews-a",
+   "x": "Can I Still Order From Arcane Peptides? Returning Buyer's Guide The Hype Magazine",
    "c": "Industry"
   },
   {
@@ -128,6 +144,30 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "Health Warning: Retatrutide Use Linked to Severe Side Effects Ministry of Health - GOV.IL",
+   "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9paUlHU19CbVdmU0xOY3J0RHVlRkc0VDc4WFo3emE3blo0a1c1YTdWbkpyMzVhR2FjSEQ2U2JBa2JFcVd0ZmhvMUVjQVVtc210?oc=5",
+   "d": "2026-12-29",
+   "s": "gnews-a",
+   "x": "Health Warning: Retatrutide Use Linked to Severe Side Effects Ministry of Health GOV.IL",
+   "c": "Industry"
+  },
+  {
+   "t": "Beyond the green light: What HHS’ peptide policy means for pharmacies and patients - pharmaphorum",
+   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmRteEp6TlVpVmtGaHV1RkwweTdNc2RsUXY2SC05NEhYcnBMV0tTemkwNVV3S093YmlPaU5MX1BTLTZJQUs1cWtvNGQ4b1Z5a0x4N1liMnljbVZSMXRPZVJIUEtGMHBuYmlqcVRNMkFZX1NHdEdGTXlZcHhYX0lOWDBoeU04SmF6YkEtTVZSVm1kNTRoenFwWXNrbi1JS2xMNVE?oc=5",
+   "d": "2026-12-29",
+   "s": "gnews-a",
+   "x": "Beyond the green light: What HHS’ peptide policy means for pharmacies and patients pharmaphorum",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides in the UK: Why Independent Lab Testing Is Becoming the Standard in Peptide Research - Big News Network.com",
+   "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZG8xZjFyNEtpRFg1dFdqWm5NYVVyZWI4ZVdFblhBX0JBTHVvcXdWSld3RzJFUDZ4RUlmMFZhRXQ1MHRDR0FaRTR4MkNvY1NLR1E3SXdLS0dNNzJnYVNraV9vcW5UT19pdThYakNGTnFJYzBXUEktLWlDSFk0UEpzSk9ZdDgtN2U5NDNFRDVzRVY5SGIzODJqODVPQzNDTDlvQnRPU2hTZzVfWnRmYjNYTmdWMkQtRFI3XzZjV0E3NG1rMm1lcF9iZ1hMOE9sbFpVSU5z?oc=5",
+   "d": "2026-12-29",
+   "s": "gnews-a",
+   "x": "Peptides in the UK: Why Independent Lab Testing Is Becoming the Standard in Peptide Research Big News Network.com",
+   "c": "Industry"
+  },
+  {
    "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
    "d": "2026-12-28",
@@ -181,6 +221,14 @@ window.FEED_ART={
    "d": "2026-12-28",
    "s": "gnews-gh",
    "x": "The Science of Aging Well | Renewl | Rochester Hills, MI City Lifestyle",
+   "c": "Industry"
+  },
+  {
+   "t": "Buy Peptides UK: 7 Peptide Serums Compared and What Else Is Sold - Nerdly.co.uk",
+   "l": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKRm1MNXJpQjc3enpUdG5vdkMtWW1HWDNpeWhQU2I1YUFQTDdHeC02ci1LYnhRQUx0N0NVeUhHUloxZkhtZk9nemdQT2lVUQ?oc=5",
+   "d": "2026-12-28",
+   "s": "gnews-a",
+   "x": "Buy Peptides UK: 7 Peptide Serums Compared and What Else Is Sold Nerdly.co.uk",
    "c": "Industry"
   },
   {
@@ -368,6 +416,14 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
+   "t": "What Australians Should Know About Peptides: The Science, the Hype and the Reality - Ocean Road Magazine",
+   "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOVhmaElHZk5TNGlxWlo0UFZWY1kxeU9TSFQxaUlqSm11eEpRTXFEWnJfQks3WHowSnVMZHpXSEJ3Q0U3UF9kX2hOZU9GVEQyWUJ0SHVPQTVmTEkwRFVwd1NlMk1XVUNxZnlpZGV2bVNFMXltV1ZMNVg4YnpGUVFQWXhXSF9LUks4SkpJWFRPQmx2YnZjU29iMEhSUXFyVlpnc2FvQktDd1JjX3huLXBlcENFaG5nRWZYWVE?oc=5",
+   "d": "2026-12-23",
+   "s": "gnews-a",
+   "x": "What Australians Should Know About Peptides: The Science, the Hype and the Reality Ocean Road Magazine",
+   "c": "Industry"
+  },
+  {
    "t": "Owner of London shop says his peptide products were seized by Health Canada - CBC",
    "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbC1EZzU2VVdRQ2gzR1h6czJJeng1YWJ2WjFEQXI0QTFpYUFjV3Y4Vk5FdjRnYUZEcExiaS1zSm5xZS14MGs1VV9rd3RReVBjR3NrU3BSdElYOGR2aEhZUElsdU13bi0yYTRPWGVtQVdTdWJfd3RELWdCTEVQZi1fbk9rcGR4SHE4d3hTTVVR?oc=5",
    "d": "2026-12-22",
@@ -416,22 +472,6 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "The Peptide Pitchman Brigham Buhler Finds an Ally in Kennedy - The New York Times",
-   "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQckRYblNCUG9fWk82UTREVURvN1E0b1llaVpscHVlZnVEV0RUV1MzNm5Od2NUM0hxZnljRU9CVW1zbUFKMnZKaDFhNU83TWRxanlCMVQ1NE1HRU5DZkphSDh6S01QRkZtRW9tcEpOQ2s0dVFyVWd2cUl0UldSQUE1QkMwekVkdU0?oc=5",
-   "d": "2026-12-22",
-   "s": "gnews-a",
-   "x": "The Peptide Pitchman Brigham Buhler Finds an Ally in Kennedy The New York Times",
-   "c": "Industry"
-  },
-  {
-   "t": "What BPC-157 Reveals About One of the Biggest Challenges in Peptide Research - ZME Science",
-   "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWms3Zjlab0FKZjYxXzMtc3hnTkhBeDk0Si03Zk9oMVlKRUxtNDd2aFcxVDA3UjBYcGduaE4xcFQwNThVUFpBeHMxMVQ5aVNCc1VvWEtsZ0NQb2RkTDJlb0IzNjUxd1JSYWtEbW90T3ZYdkVRaTBRVFh1NWRJUHhmdmpHdXYwbkVmY2RYSHpiTmxNdWpRdWt6OVFOamV4eDUtQVBzdWNUWk83ajNTdkVFWWRMdWJraVlJazllbWRlRQ?oc=5",
-   "d": "2026-12-22",
-   "s": "gnews-a",
-   "x": "What BPC-157 Reveals About One of the Biggest Challenges in Peptide Research ZME Science",
-   "c": "Industry"
-  },
-  {
    "t": "Targeting mitochondria-ER contact integrity with MOTS-c protects against cigarette smoke-driven skeletal muscle dysfunction.",
    "l": "https://doi.org/10.1016/j.metabol.2026.156907",
    "d": "2026-12-22",
@@ -456,51 +496,11 @@ window.FEED_ART={
    "c": "Research"
   },
   {
-   "t": "Certified Compounds Launches New Research Peptides Website: See the Lab Report for Your Exact Batch Before You Buy - The Manila Times",
-   "l": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQYkNoUUc5cXJpd2tFQjZQcEVtTGdqM0owOWVidDRTeWlIZVdGQTV0VkE0OFA3dnhMOHJ3aWpBYS1SOXE0cXpJRTZ6QjBRZnFKUGJuc2NBWlZmSC10TEhsYURneV82ZWt5LU9UTWlVOGRjc1BmY3RMbmQxN2lqbUpiWmxOSkdDdWpQY1VTM0FLM0JJNWNYTlJicW9vZ2RLaGsxS0ZRT0V0Q2xnNUxUV2c0M1V6RTlxakdyWU9XUFhyWDBjZWlfV1Q1cHlWMnVETGZkLTNVTUdpdnVCUDNiaUtQckcwamFubGFFbHQ4NEFzdWpjdkh4VXJQTWZNYURVMzNDOHpKMU0xdm40bW1waGU5cVV4YzEyQdIBmwJBVV95cUxOaUVOblY0T2xPWWxoSnlDV3NaWW5EUlczTnBMR0w2c2xFX0kyN3RwZFFqa0tKcENaRUxSUUdYdWc1aFBSRjY3US1jdWpBaHlieGVBdmFZbGY3WkwxcXRoWjdxYzlXN05tWDM0YjN5c0g5ZWRJOF9SOUpqZkR5b3R0cksydGVSUzlLYzE3S3FlbTI3V29pRkY5VVU0NXBQUnpjaXdlR2QyY2pVZkRlVXdieTNkOXBCcTlhenQ3UVAyeFlWMnJ1cmJOQldtSHNEUjNlaVVPNHpwNDFqdUpNVjM2Wjh5blo3ZzRDSGpLd08yaWFURjh1TUtTMDJGSVhpa1dVcENlUWpib18ta2NmTGc3c2Vxb2JSTmcwNkNV?oc=5",
-   "d": "2026-12-22",
-   "s": "gnews-a",
-   "x": "Certified Compounds Launches New Research Peptides Website: See the Lab Report for Your Exact Batch Before You Buy The Manila Times",
-   "c": "Industry"
-  },
-  {
-   "t": "Certified Compounds Launches New Research Peptides Website: See the Lab Report for Your Exact Batch Before You Buy - Yahoo Finance",
-   "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2t4S2pLMFg2WkQxZ0VabDhrT3F6SUptXzRLNE1jTDlCQ09zdWtHektnLXV1T2d4SXZPUjJWY29uQVk5ZnhyclhVamRST3B3ZGQ4Yk1iRjMtRmZwOVl6RU83WjlTT2xzWnVLYlRfZlBNR2w5WkFfTEl5UFNaV3U1M1MycFRacmM4REx2Q0E5T2hxajFnWUU2a2YzUUN6UzhvQnZKZDk4aFlsWGc?oc=5",
-   "d": "2026-12-22",
-   "s": "gnews-a",
-   "x": "Certified Compounds Launches New Research Peptides Website: See the Lab Report for Your Exact Batch Before You Buy Yahoo Finance",
-   "c": "Industry"
-  },
-  {
-   "t": "Millions of dollars' worth of unapproved peptides stopped at the border - RNZ",
-   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXFaTElPUklXalVTaFFjWnhJanQtOFF0Um81RDZtV0pSUkg3UG40aUc0dWtyeDAwRHo2bUYzU1dEQmszZ0ZNWWhOWUJ1b1hsVHktb19odWZtUTRsMVROSmNEcURnNFRNNWVVQlJjYlp1OG1BbXRBVHY4Rnp0bF8tY0ZYVERfSzVISmNiR2VmaEFjWDRUYXZlcmJCZWpyTmNOZjF1YzJxc3I1alBNb0FVUmNn?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "Millions of dollars' worth of unapproved peptides stopped at the border RNZ",
-   "c": "Industry"
-  },
-  {
    "t": "Vitamin Drip: The science behind IV nutrient therapy - American Council on Science and Health",
    "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWVpQMFFycnYtbmdVREdobWJDYzJ1WFZMVTUxdGNaSzU4cEVwaENUbDMtNFZnamRKbEZkb2VaekIyYVFtbGg4ME5NRTZ5YThfOVpvY2oxdGxxY05UMlhOR3ItaUpXZVFjWkxIOGxSWVdQekRCTGdHVVppTlcwVlNjSTI0VEowZ01Obmd6c2Y4RXVoak9T?oc=5",
    "d": "2026-12-21",
    "s": "gnews-gh",
    "x": "Vitamin Drip: The science behind IV nutrient therapy American Council on Science and Health",
-   "c": "Industry"
-  },
-  {
-   "t": "AI Model Better Recovers Recorded Anticancer Peptide Tissue Targets - Bioengineer.org",
-   "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHpPMkRLSUVVZjIxSG1SN244dk4temhrRkhhdUZ1Z0hRYTR3VndHZDVOWHg4TnBleGJMQU5qQng4NTFiNHRvWVFlN3ptNVVwdjVmamlNQkFCUWE1X2VNSTNpYzEwYzVDS1dJczk1emIwajVuUTNyTDJ3dzBvMDZvd014aUJ1TDNsZTNCS2ItSk1BYmJDdmFR?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "AI Model Better Recovers Recorded Anticancer Peptide Tissue Targets Bioengineer.org",
-   "c": "Industry"
-  },
-  {
-   "t": "Retatrutide May Be the Next Big Player in the Treatment of Steatotic Liver Disease - Verywell Health",
-   "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00UjZyNVRyMjhXUVloVFJuS3hEMXRBZmNsVDV2VmVDRjlIUEFrdlE3WkpMS1hpaVpvRUlpVFJacDlTbldXdEt1WFBlWVhuRDhvbUFyeEo1T0VkTWpNUXEyczBZSWV0WGhuQ2ZMWWRTSVNXTkFUQ0pkZ0UtOVU?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-a",
-   "x": "Retatrutide May Be the Next Big Player in the Treatment of Steatotic Liver Disease Verywell Health",
    "c": "Industry"
   },
   {

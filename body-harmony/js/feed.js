@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2026-12-31T19:57Z",
+ "generated": "2027-01-01T07:10Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,11 +7,11 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "fda-drugs",
@@ -19,11 +19,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 4,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "fda-medwatch",
@@ -31,11 +31,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "fr-fda",
@@ -43,11 +43,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +55,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "fierce",
@@ -67,7 +67,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +80,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 163,
    "seen": 192,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "fda-recalls",
@@ -92,11 +92,11 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "fda-consumer",
@@ -104,7 +104,7 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "new": 0,
@@ -116,11 +116,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +128,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "doj",
@@ -140,11 +140,11 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "usada",
@@ -152,11 +152,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "mhra",
@@ -164,11 +164,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +176,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
-   "new": 2,
-   "seen": 11,
-   "lastOk": "2026-12-31T19:57Z"
+   "new": 0,
+   "seen": 13,
+   "lastOk": "2027-01-01T07:10Z"
   },
   {
    "id": "gnews-anab",
@@ -188,14 +188,22 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2026-12-31T19:57Z",
+   "checked": "2027-01-01T07:10Z",
    "ok": true,
    "new": 0,
    "seen": 10,
-   "lastOk": "2026-12-31T19:57Z"
+   "lastOk": "2027-01-01T07:10Z"
   }
  ],
  "items": [
+  {
+   "t": "What's New Related to Drugs",
+   "l": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+   "d": "2026-12-31",
+   "s": "fda-drugs",
+   "x": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
+   "c": "Regulation"
+  },
   {
    "t": "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee - 07/23/2026",
    "l": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
@@ -203,6 +211,14 @@ window.FEED={
    "s": "fda-drugs",
    "x": "On July 23-24, 2026, the Committee will discuss bulk drug substances being considered for inclusion on the 503A Bulks List.",
    "c": "Regulation"
+  },
+  {
+   "t": "Peptides Face an Uncertain Future in 2027 - MedPage Today",
+   "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FR2FqbElwRlB2alpNSmdSS1lwSlI3bE9FWlRjdUtWbTgxd2Nrclk3RlZPbktaRUtjWWRuQXZuMmhIZ1dDMGhyMVI1RThEbWtGa0RWdDQ1V3lGSGZEQU9ITVFuZU8tMXNqOVUzQ3lUMm42ZVE?oc=5",
+   "d": "2026-12-30",
+   "s": "gnews",
+   "x": "Peptides Face an Uncertain Future in 2027 MedPage Today",
+   "c": "Industry"
   },
   {
    "t": "Registered Outsourcing Facilities",
@@ -475,14 +491,6 @@ window.FEED={
    "s": "gnews-anab",
    "x": "CFMEU member charged with drug trafficking Yahoo News Australia",
    "c": "Safety"
-  },
-  {
-   "t": "What's New Related to Drugs",
-   "l": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-   "d": "2026-12-21",
-   "s": "fda-drugs",
-   "x": "Want to know what's new on drugs from FDA? This page provides quick links to the latest on a variety of topics including: drug approvals, safety warnings, drug shortages, etc.",
-   "c": "Regulation"
   },
   {
    "t": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition - Legal 500",
@@ -1418,14 +1426,6 @@ window.FEED={
    "d": "2026-11-17",
    "s": "gnews",
    "x": "‘Selling and marketing snake oil’: The debate over compounded GLP-1s Healthcare Dive",
-   "c": "Industry"
-  },
-  {
-   "t": "Are Peptides Legal Now? What the New HHS Policy Really Means - Hone Health",
-   "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82WUUxQi1rc1k1VlhGOWJKRTFIOXpPbGhLVDJUcW5SVVBVMVk5WDRubWxTazBCOFZLWFpNQWd5ZDJfMjNselF3UzN6dGRrQjMyU3VxS3NteDlTc1U?oc=5",
-   "d": "2026-11-16",
-   "s": "gnews",
-   "x": "Are Peptides Legal Now? What the New HHS Policy Really Means Hone Health",
    "c": "Industry"
   },
   {
