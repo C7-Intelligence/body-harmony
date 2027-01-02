@@ -1,5 +1,5 @@
 window.FEED_ART={
- "generated": "2027-01-01T19:59Z",
+ "generated": "2027-01-02T06:42Z",
  "sources": [
   {
    "id": "gnews-a",
@@ -7,11 +7,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
-   "new": 120,
-   "seen": 152,
-   "lastOk": "2027-01-01T19:59Z"
+   "new": 114,
+   "seen": 145,
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "epmc",
@@ -19,11 +19,11 @@ window.FEED_ART={
    "home": "https://europepmc.org",
    "type": "epmc",
    "cat": "Research",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
-   "new": 21,
+   "new": 20,
    "seen": 45,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "stat",
@@ -31,11 +31,11 @@ window.FEED_ART={
    "home": "https://www.statnews.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 0,
    "seen": 1,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "bpd",
@@ -43,11 +43,11 @@ window.FEED_ART={
    "home": "https://www.biopharmadive.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "gnews-gh",
@@ -55,11 +55,11 @@ window.FEED_ART={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
-   "new": 0,
-   "seen": 5,
-   "lastOk": "2027-01-01T19:59Z"
+   "new": 1,
+   "seen": 6,
+   "lastOk": "2027-01-02T06:42Z"
   }
  ],
  "items": [
@@ -77,6 +77,22 @@ window.FEED_ART={
    "d": "2027-01-01",
    "s": "gnews-a",
    "x": "HIMS Stock Snaps 3-Day Slump On Peptide Hopes: Trump Administration Reviews Plan That Could Unlock $2.2B Market Stocktwits",
+   "c": "Industry"
+  },
+  {
+   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
+   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
+   "d": "2027-01-01",
+   "s": "gnews-a",
+   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
+   "c": "Industry"
+  },
+  {
+   "t": "Dumped by Your Weight Loss App? California Trim Clinic Says 2027 Goals Are Still On - PR Underground",
+   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS0ZjZUlPR091MFdnLU51aWRKQ3JfU0EtLUtoem1uNTFjengzVHZEazJCcFFQQjFHNFFZbGVaQVFvM21GeS1aYnlGN01iMkxQazYwS1U1bGJxa3hSQ3dOR1ZqNXVtNnJYSlo1NDVDTjRBVmw0RzFMUTA1N2tCODdYYWlQTUlPTUF2dzZ1cjh6RzZxaHhqQzFfeUdCRjJsRUwzd29tNE5JRk5tb3kzTjBKSkxGQXpMajlFNkZMcUJHb3JpMEhVVXNLbTNUelQ?oc=5",
+   "d": "2027-01-01",
+   "s": "gnews-gh",
+   "x": "Dumped by Your Weight Loss App? California Trim Clinic Says 2027 Goals Are Still On PR Underground",
    "c": "Industry"
   },
   {
@@ -176,11 +192,11 @@ window.FEED_ART={
    "c": "Industry"
   },
   {
-   "t": "Beyond the green light: What HHS’ peptide policy means for pharmacies and patients - pharmaphorum",
+   "t": "Beyond the green light: What HHS’ peptide policy means for pharmacies and patients - Pharmaphorum",
    "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmRteEp6TlVpVmtGaHV1RkwweTdNc2RsUXY2SC05NEhYcnBMV0tTemkwNVV3S093YmlPaU5MX1BTLTZJQUs1cWtvNGQ4b1Z5a0x4N1liMnljbVZSMXRPZVJIUEtGMHBuYmlqcVRNMkFZX1NHdEdGTXlZcHhYX0lOWDBoeU04SmF6YkEtTVZSVm1kNTRoenFwWXNrbi1JS2xMNVE?oc=5",
    "d": "2026-12-29",
    "s": "gnews-a",
-   "x": "Beyond the green light: What HHS’ peptide policy means for pharmacies and patients pharmaphorum",
+   "x": "Beyond the green light: What HHS’ peptide policy means for pharmacies and patients Pharmaphorum",
    "c": "Industry"
   },
   {
@@ -189,14 +205,6 @@ window.FEED_ART={
    "d": "2026-12-29",
    "s": "gnews-a",
    "x": "Peptides in the UK: Why Independent Lab Testing Is Becoming the Standard in Peptide Research Big News Network.com",
-   "c": "Industry"
-  },
-  {
-   "t": "Peptides: What Family Physicians Need to Know - American Academy Of Family Physicians | AAFP",
-   "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY2t5TmtPMUl4MXIzcjZRcFRSak44VmZ5UDRxNEJ4VzhjT2ZMc1ItQmsyZWNMdFZaazc1N1JDLUgtbzZyZjN5MFIyLWpiVW4wX2hEQk01X2gxaUFoX0dPVWpCV3Q?oc=5",
-   "d": "2026-12-28",
-   "s": "gnews-a",
-   "x": "Peptides: What Family Physicians Need to Know American Academy Of Family Physicians | AAFP",
    "c": "Industry"
   },
   {
@@ -1061,14 +1069,6 @@ window.FEED_ART={
    "d": "2026-12-01",
    "s": "gnews-gh",
    "x": "Longevity Clinics Market Size, Share & Trends Report, 2035 Grand View Research",
-   "c": "Industry"
-  },
-  {
-   "t": "Oral Peptide Approvals and Specialty Drug Demand Drive 6.9% - openPR.com",
-   "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYkxVcElKQUp6ZXRNaTQtSVpnbXdSX0xYNGppanZsenZOU2RaV2NhR2htRzg3WVBfZGpxeDBTc2tvZFU5cDNCZ2QxMGJyNXg1a0x1bFVYMlgtRWIwS0g0bWtSNUF0SFpZLU54bXVTUGM3Z2VzR2I1VG1CSkVLUVR3SG1CVW0xYUIwcGo0RTl2YVprcWxKV21Zbkx3?oc=5",
-   "d": "2026-12-01",
-   "s": "gnews-gh",
-   "x": "Oral Peptide Approvals and Specialty Drug Demand Drive 6.9% openPR.com",
    "c": "Industry"
   },
   {

@@ -1,5 +1,5 @@
 window.FEED={
- "generated": "2027-01-01T19:59Z",
+ "generated": "2027-01-02T06:42Z",
  "sources": [
   {
    "id": "fda-press",
@@ -7,8 +7,9 @@ window.FEED={
    "home": "https://www.fda.gov/news-events/fda-newsroom/press-announcements",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2027-01-01T19:59Z",
-   "ok": true,
+   "checked": "2027-01-02T06:42Z",
+   "ok": false,
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
    "seen": 0,
    "lastOk": "2027-01-01T19:59Z"
@@ -19,10 +20,11 @@ window.FEED={
    "home": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2027-01-01T19:59Z",
-   "ok": true,
+   "checked": "2027-01-02T06:42Z",
+   "ok": false,
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
-   "seen": 4,
+   "seen": 0,
    "lastOk": "2027-01-01T19:59Z"
   },
   {
@@ -31,8 +33,9 @@ window.FEED={
    "home": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2027-01-01T19:59Z",
-   "ok": true,
+   "checked": "2027-01-02T06:42Z",
+   "ok": false,
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
    "seen": 0,
    "lastOk": "2027-01-01T19:59Z"
@@ -43,11 +46,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/food-and-drug-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 14,
    "seen": 48,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "fr-cbp",
@@ -55,11 +58,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "fierce",
@@ -67,7 +70,7 @@ window.FEED={
    "home": "https://www.fiercepharma.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "new": 0,
@@ -80,11 +83,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Industry",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 163,
    "seen": 192,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "fda-recalls",
@@ -92,8 +95,9 @@ window.FEED={
    "home": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2027-01-01T19:59Z",
-   "ok": true,
+   "checked": "2027-01-02T06:42Z",
+   "ok": false,
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
    "seen": 0,
    "lastOk": "2027-01-01T19:59Z"
@@ -104,9 +108,9 @@ window.FEED={
    "home": "https://www.fda.gov/consumers/consumer-updates",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
    "seen": 0
   },
@@ -116,11 +120,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/drug-enforcement-administration",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 18,
    "seen": 33,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "fr-hhs",
@@ -128,11 +132,11 @@ window.FEED={
    "home": "https://www.federalregister.gov/agencies/health-and-human-services-department",
    "type": "fr_api",
    "cat": "Regulation",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 0,
    "seen": 8,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "doj",
@@ -140,8 +144,9 @@ window.FEED={
    "home": "https://www.justice.gov/news",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2027-01-01T19:59Z",
-   "ok": true,
+   "checked": "2027-01-02T06:42Z",
+   "ok": false,
+   "error": "HTTP Error 401: Unauthorized",
    "new": 0,
    "seen": 0,
    "lastOk": "2027-01-01T19:59Z"
@@ -152,11 +157,11 @@ window.FEED={
    "home": "https://www.usada.org/news/",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 0,
    "seen": 9,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "mhra",
@@ -164,11 +169,11 @@ window.FEED={
    "home": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 0,
    "seen": 0,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "gnews-state",
@@ -176,11 +181,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Regulation",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 0,
-   "seen": 11,
-   "lastOk": "2027-01-01T19:59Z"
+   "seen": 12,
+   "lastOk": "2027-01-02T06:42Z"
   },
   {
    "id": "gnews-anab",
@@ -188,11 +193,11 @@ window.FEED={
    "home": "https://news.google.com",
    "type": "rss",
    "cat": "Safety",
-   "checked": "2027-01-01T19:59Z",
+   "checked": "2027-01-02T06:42Z",
    "ok": true,
    "new": 0,
    "seen": 11,
-   "lastOk": "2027-01-01T19:59Z"
+   "lastOk": "2027-01-02T06:42Z"
   }
  ],
  "items": [
@@ -341,6 +346,14 @@ window.FEED={
    "c": "Safety"
   },
   {
+   "t": "US finalizes policy easing curbs on compounding of unapproved peptides - ETPharma",
+   "l": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGFrX1Rqc2tkcDFGVlU3dGNPdHZIZkZqc1RNN2c1bDh3WDlmMmkyZnhad3ZSTDVyNmJyQWYtS0JNSTluaGRROURqVmdJb1V1b1RIMWx1RkpJb3ZfUHpfSXF5NWJaVDBHOHdJQ1lHRXlENW9JTmFxZkRLNGo5SEVUa3VBNFRZWE9MRWxJM2hxaWhXSmJqeUV5STF6VFpGVXptVVo4Y2xhV1lBbnJPN0pELXhGYUd3UW0tazJiektLRmlqRXMwUlI3RHhla3E3MGpwSHNMelRDTXFhb2RRRFHSAeMBQVVfeXFMT2V3ZTZXX2p6RHhHRnZwTkVQbG1xbDFTRVVuODdaZHh3R0VDSHRZUVRpNzRPNVRnQjQ0UnR4VmtuMEZCb1N0ZzdYZVpQaTFqNm1nb3VhY3lNdHNaUWE3a0o0d1RmYnJLUkh3bXJoM1Y1X1VnWTRTMER2cTdzcGwyS0FFOUxzRlBsa0dZM0NwZnhJU2xtMzVGelZUZUIyUlBvZ3FBRmphTUNMNUw5ZVhnVmdESDVlQUhlWmRqTnczaWVyUVFHR1V3UFk3c0s3SzQxeUFQWFJKd3hlRWdBR2dEVzZEOHM?oc=5",
+   "d": "2026-12-24",
+   "s": "gnews",
+   "x": "US finalizes policy easing curbs on compounding of unapproved peptides ETPharma",
+   "c": "Industry"
+  },
+  {
    "t": "7 Best Tirzepatide Providers for 2027: FDA-Approved and Compounded Options Compared - The Ritz Herald",
    "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbEx1MzhMOFJzcXRnNXBONnVJLThDWFRET1otaXh3RVFFS1pwLXlNTkJHdDFDdWI0SFlsSldNTWpCbVFtMGRtWncxVGRlU2VDNHBOLWdNeXBVeTY5eUxWMWVPMzBybXI5cWFZRFNZVHV1WEhuVHFSaWlUV1BEaEVqVmJ3Z0xlUDA4c1ViVmhQcExtbDlidHFTU3FUZDNrazM3aFV1dktsLWxMUQ?oc=5",
    "d": "2026-12-23",
@@ -485,14 +498,6 @@ window.FEED={
    "c": "Regulation"
   },
   {
-   "t": "CFMEU member charged with drug trafficking - Yahoo News Australia",
-   "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNF8ySFJPWFRPS0xyMHVOLUJwUWhRc2tJQkZSYnVQN2lxQ2F4SXhFWmNaWVRwdkh1MmpyWUtTTXBKSHFqLXZVNWc4Y085b0YzWk1JVnk5TjRyNkdlLVJpMFVXSncySnVoYjZuMTVsMGdjcHQ5VEJwME9EUzMtTU1YMkwtc1c?oc=5",
-   "d": "2026-12-21",
-   "s": "gnews-anab",
-   "x": "CFMEU member charged with drug trafficking Yahoo News Australia",
-   "c": "Safety"
-  },
-  {
    "t": "FDA Targets Compounded GLP-1 Marketing Amid Leadership Transition - Legal 500",
    "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRXJoSDM3dkFKR3JubXI1Z0d3bFk4eDZKWXRWUzhKZVBuTzFPekpPMjVpUGI4MVJtM0lNZUNsSGJBaFJDUjZzLVBPWUQ2YzhPdVRXQUt5eEt1Wl9DN1NIQkx5RG5oakQzYmpTVVlGTTBLbWFZYTVjUUwtbzRjZnpad0xRMkd1LWc2Q0Y5eHY2ZWNLaVk5Qy1PRlg0MzJta3ZNa0UzZG9yZjd1S3F1RW1ockZGYnZLQmZuTEpxdGVMZHduRWliNnZVWlhJODdQZ2hhTFpwLUpQcEZ6eVhndzROSXc2X3BTSEJY?oc=5",
    "d": "2026-12-21",
@@ -546,6 +551,14 @@ window.FEED={
    "d": "2026-12-21",
    "s": "gnews-anab",
    "x": "CFMEU member charged with drug trafficking The Weekly Times",
+   "c": "Safety"
+  },
+  {
+   "t": "CFMEU member charged with drug trafficking - Yahoo News Australia",
+   "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNF8ySFJPWFRPS0xyMHVOLUJwUWhRc2tJQkZSYnVQN2lxQ2F4SXhFWmNaWVRwdkh1MmpyWUtTTXBKSHFqLXZVNWc4Y085b0YzWk1JVnk5TjRyNkdlLVJpMFVXSncySnVoYjZuMTVsMGdjcHQ5VEJwME9EUzMtTU1YMkwtc1c?oc=5",
+   "d": "2026-12-20",
+   "s": "gnews-anab",
+   "x": "CFMEU member charged with drug trafficking Yahoo News Australia",
    "c": "Safety"
   },
   {
@@ -1410,14 +1423,6 @@ window.FEED={
    "d": "2026-11-18",
    "s": "gnews",
    "x": "AMA opposes HHS proposal to expand access to unapproved peptides American Medical Association | AMA",
-   "c": "Industry"
-  },
-  {
-   "t": "Hims & Hers is launching five compounded peptide treatments not approved by the FDA - Quartz",
-   "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uSDhyQVB2MkNPMXV5MzNuSWdKV1U0NlFDOVZYWU94ejk3NnhiSGZZT1RpajZNaGZNdGc3eFE2aDJ5UXl2b3ZjN3BpVXBkekNDckE1eFVEaUR0eTQ4ZWpNeG1qamlrckdsaTVSeUI3WDRST08xdnFNdEo5WQ?oc=5",
-   "d": "2026-11-18",
-   "s": "gnews",
-   "x": "Hims & Hers is launching five compounded peptide treatments not approved by the FDA Quartz",
    "c": "Industry"
   },
   {
